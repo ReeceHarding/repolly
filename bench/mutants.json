@@ -1,63 +1,125 @@
 {
   "excalidraw": {
     "number": {
-      "noticed": 384,
-      "unsure": 37,
-      "missed": 7
+      "noticed": 398,
+      "unsure": 38,
+      "missed": 2
     },
     "method": {
-      "noticed": 131,
-      "unsure": 23,
-      "missed": 23
+      "noticed": 129,
+      "unsure": 19,
+      "missed": 13
     },
     "sums": {
-      "noticed": 337,
-      "unsure": 17,
-      "missed": 2
+      "noticed": 345,
+      "unsure": 18,
+      "missed": 1
+    },
+    "?.": {
+      "noticed": 20,
+      "unsure": 3,
+      "missed": 5
+    },
+    "text": {
+      "noticed": 189,
+      "unsure": 30,
+      "missed": 4
     },
     "and, or": {
       "noticed": 173,
-      "unsure": 39,
-      "missed": 7
-    },
-    "text": {
-      "noticed": 187,
-      "unsure": 29,
-      "missed": 4
+      "unsure": 33,
+      "missed": 2
     },
     "equal or not": {
-      "noticed": 192,
-      "unsure": 25,
+      "noticed": 197,
+      "unsure": 20,
       "missed": 0
     },
     "one off": {
-      "noticed": 110,
-      "unsure": 20,
-      "missed": 15
+      "noticed": 108,
+      "unsure": 19,
+      "missed": 12
     },
     "pattern": {
-      "noticed": 23,
+      "noticed": 27,
       "unsure": 4,
       "missed": 2
     },
     "guard left out": {
-      "noticed": 109,
-      "unsure": 23,
+      "noticed": 110,
+      "unsure": 24,
       "missed": 5
     },
     "not": {
-      "noticed": 69,
-      "unsure": 12,
+      "noticed": 70,
+      "unsure": 11,
       "missed": 0
     },
-    "?.": {
-      "noticed": 18,
-      "unsure": 3,
-      "missed": 5
+    "step left out": {
+      "noticed": 10,
+      "unsure": 1,
+      "missed": 0
+    }
+  },
+  "cline": {
+    "number": {
+      "noticed": 183,
+      "unsure": 21,
+      "missed": 2
+    },
+    "and, or": {
+      "noticed": 233,
+      "unsure": 42,
+      "missed": 25
+    },
+    "not": {
+      "noticed": 151,
+      "unsure": 19,
+      "missed": 0
+    },
+    "text": {
+      "noticed": 406,
+      "unsure": 54,
+      "missed": 2
+    },
+    "guard left out": {
+      "noticed": 213,
+      "unsure": 32,
+      "missed": 4
+    },
+    "one off": {
+      "noticed": 49,
+      "unsure": 12,
+      "missed": 4
+    },
+    "method": {
+      "noticed": 157,
+      "unsure": 33,
+      "missed": 15
     },
     "step left out": {
-      "noticed": 8,
-      "unsure": 1,
+      "noticed": 88,
+      "unsure": 15,
+      "missed": 2
+    },
+    "?.": {
+      "noticed": 91,
+      "unsure": 6,
+      "missed": 2
+    },
+    "pattern": {
+      "noticed": 55,
+      "unsure": 4,
+      "missed": 4
+    },
+    "equal or not": {
+      "noticed": 294,
+      "unsure": 23,
+      "missed": 1
+    },
+    "sums": {
+      "noticed": 47,
+      "unsure": 9,
       "missed": 1
     }
   }

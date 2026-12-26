@@ -1,6 +1,8 @@
 # Read one by one
 
-`npm run bench:doubt` asks every flock 20,000 more questions. That finds a wrong flock only if some question can find it, so it says little about the kinds of question that nobody thought of. Reading does.
+`npm run bench:doubt` asks every flock 20,000 more questions. Of the 3,146 flocks in the 30 projects three fell apart: over a point whose height is `NaN`, over [an error with a property called `json`](https://github.com/datonefeed/repolly/issues/11), and over 659706316958623.25, which `toFixed(1)` rounds up and `String` does not. One more, `Math.hypot` against `Math.sqrt`, only differs in the last digits, and one took too long to finish.
+
+That finds a wrong flock only if some question can find it, so it says little about the kinds of question that nobody thought of. Reading does.
 
 So we took projects one after the other and read the code of every flock whose functions are written in more than one way. The others only differ in layout, so there is little to get wrong. The reading was done by Claude, the AI that also wrote most of this code, and not by a person. If you find a wrong one it did not see, [please send it](../CONTRIBUTING.md).
 
@@ -55,6 +57,17 @@ Every one of these is a question now, and a test in `test/engine.test.mjs`. The 
 ## Projects it was tuned on
 
 Before that, the same was done with VS Code, LobeChat, n8n and Payload while the questions were still being worked out: about 730 flocks read, 28 of them wrong. Those are the tests called "does not fall again for what it once got wrong in …".
+
+## Changing one small thing
+
+`npm run bench:mutants` goes the other way round. It changes one small thing in a function, a `<` into a `<=` or a 5 into a 6, and looks whether repolly still calls it the same as before.
+
+| | changes | noticed | not sure | missed |
+|---|--:|--:|--:|--:|
+| Cline | 2,299 | 86% | 12% | 3% |
+| Excalidraw | 2,042 | 87% | 11% | 2% |
+
+"Not sure" means that it would say "seems to do the same", mostly because part of the code never ran. We read the 108 changes it missed. Most of them change nothing: `list ?? []` and `list || []` are the same, because a list is never false. About fifteen do change something, like `<` instead of `<=` for a model that needs exactly as much memory as there is.
 
 ## What we let pass
 

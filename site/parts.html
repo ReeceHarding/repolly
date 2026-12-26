@@ -134,7 +134,7 @@ const project = async (r) => {
   if (!loaded.has(r.id)) loaded.set(r.id, fetch(`data/${r.id}.json`).then((x) => { if (!x.ok) throw new Error(x.status); return x.json() }))
   try {
     start({ ...(await loaded.get(r.id)), name: r.name, place: `in ${r.name.replaceAll(' ', '\u00a0')}`, brand: 'repolly' })
-    document.title = 'repolly: this function already exists'
+    document.title = 'repolly: find duplicate functions in JavaScript and TypeScript'
   } catch { loaded.delete(r.id); $('head').textContent = `Could not load ${r.name}. Everything else on this page works.` }
 }
 const show = (r) => { history.replaceState(null, '', '#' + r.id); project(r) }

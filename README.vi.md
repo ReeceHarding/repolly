@@ -108,7 +108,7 @@ Trả lời giống nhau là bằng chứng mạnh, không phải chứng minh. 
 
 Chúng tôi thử bắt lỗi nó bằng hai cách:
 
-- **Hỏi thêm.** Mỗi đàn trong 3.146 đàn bị hỏi thêm 20.000 câu ngẫu nhiên. Một đàn bị vỡ, vì một điểm có chiều cao là `NaN`.
+- **Hỏi thêm.** Mỗi đàn trong 3.146 đàn bị hỏi thêm 20.000 câu ngẫu nhiên. Ba đàn bị vỡ: vì một điểm có chiều cao là `NaN`, vì một số có 16 chữ số, và vì [một lỗi có thêm thuộc tính tên `json`](https://github.com/datonefeed/repolly/issues/11).
 - **Đọc code.** Chúng tôi đọc 961 đàn ở những dự án repolly chưa gặp bao giờ, đàn nào cũng có ít nhất hai cách viết. 21 đàn sai, tức 1 trên 46, và luôn ở trường hợp hiếm: một từ tiếng Hy Lạp, một gia đình emoji, một số có 33 chữ số. Mỗi lỗi giờ là một bài test. [Chi tiết từng lỗi](bench/review.md)
 
 Hãy đọc code trước khi gộp hai hàm. Có khi hôm nay chúng chỉ tình cờ giống nhau.

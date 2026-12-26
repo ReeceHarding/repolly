@@ -183,7 +183,7 @@ Same answers are strong evidence, not a proof. repolly calls two functions copie
 
 We tried to prove it wrong in two ways:
 
-- **By asking more.** Every one of the 3,146 flocks got 20,000 more random questions. One fell apart, over a point whose height is `NaN`.
+- **By asking more.** Every one of the 3,146 flocks got 20,000 more random questions. Three fell apart: over a point whose height is `NaN`, over a number with 16 digits, and over [an error that has a property called `json`](https://github.com/datonefeed/repolly/issues/11).
 - **By reading.** We read the code of 961 flocks in projects repolly had never seen, all of them written in more than one way. 21 were wrong, which is 1 in 46, and always for something rare: a Greek word, a family of emoji, a number with 33 digits. Each of them is a test now. [What was wrong with them](bench/review.md)
 
 Read the code before you merge two functions. Sometimes they only happen to agree today.
