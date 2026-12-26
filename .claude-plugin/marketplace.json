@@ -1,0 +1,14 @@
+{
+  "name": "repolly",
+  "description": "Runs the functions in your repo and compares their answers.",
+  "owner": { "name": "Phạm Thành Đạt", "url": "https://github.com/datonefeed" },
+  "plugins": [
+    {
+      "name": "repolly",
+      "source": "./plugin",
+      "description": "Finds the function you were about to write again, copies that drifted apart, and what a change really changed.",
+      "license": "MIT",
+      "homepage": "https://datonefeed.github.io/repolly/"
+    }
+  ]
+}

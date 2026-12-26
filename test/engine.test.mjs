@@ -1,0 +1,332 @@
+// Runs everything on test/fixture and looks at the result. Each test stands for a mistake that was really made.
+import assert from 'node:assert/strict'
+import { mkdtempSync, readdirSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { test } from 'node:test'
+import { fileURLToPath } from 'node:url'
+
+const REPO = fileURLToPath(new URL('./fixture', import.meta.url))
+const cache = mkdtempSync(join(tmpdir(), 'repolly-test-'))
+process.env.REPOLLY_CACHE = cache
+process.on('exit', () => rmSync(cache, { recursive: true, force: true }))
+
+const { build } = await import('../lib/index.mjs')
+const started = performance.now()
+const ix = await build(REPO)
+const seconds = (performance.now() - started) / 1000
+
+const by = new Map(ix.fns.map((f) => [f.i, f]))
+const ran = new Set(ix.fns.map((f) => f.name))
+const names = (ids = []) => ids.map((i) => by.get(i).name)
+const flockOf = (name, list) => list.find((g) => names(g.fns).includes(name))
+// 'certain', 'maybe' or 'no'
+const verdict = (...all) => {
+  for (const n of all) assert.ok(ran.has(n), `${n} should run`)
+  const together = (g) => all.every((n) => names(g.fns).includes(n))
+  return ix.flocks.some(together) ? 'certain' : ix.maybe.some(together) ? 'maybe' : 'no'
+}
+const drifted = (name) => ix.apart.find((q) => q.versions.flat().every((i) => by.get(i).name === name))
+
+test('puts functions together that do the same, however they are written', () => {
+  assert.equal(verdict('isRecord', 'isPlainObject', 'isDict', 'isPayload'), 'certain')
+  assert.equal(verdict('clip', 'shorten'), 'certain')
+  assert.equal(verdict('slugify', 'makeSlug'), 'certain')
+  assert.equal(verdict('provider', 'resolveProvider'), 'certain')
+  assert.equal(verdict('isSafeScheme', 'safeScheme'), 'certain')
+})
+test('compares functions on different types, as long as they read the same things', () => {
+  assert.equal(verdict('fullName', 'memberName'), 'certain')
+  assert.equal(verdict('fullName', 'lastFirst'), 'no')
+  assert.equal(verdict('cityOf', 'town'), 'certain')
+  assert.equal(verdict('sumItems', 'orderTotal'), 'certain')
+  assert.equal(verdict('priceLine', 'priceRow'), 'certain')
+})
+test('reads types all the way down, so that no possible value is forgotten', () => {
+  assert.equal(verdict('isLinear', 'hasPoints'), 'certain')
+  assert.equal(verdict('isLinear', 'isArrow'), 'no')
+})
+test('sees that cut(text, max = 50) and cut(text, max) are the same', () => {
+  assert.equal(verdict('head', 'top'), 'certain')
+  assert.equal(verdict('head', 'firstThree'), 'certain')
+  assert.equal(verdict('top', 'firstThree'), 'no', 'neither can take the place of the other')
+  assert.equal(verdict('openWith', 'openAs'), 'no')
+  assert.equal(verdict('replyLoose', 'replyTight'), 'no', 'not the same when the option is left out')
+})
+test('loads files that need a missing package, and finds a copy in another package', () => {
+  assert.equal(verdict('formatVnd', 'toMoney'), 'certain')
+})
+test('works out what untyped code takes', () => {
+  assert.equal(verdict('clientAddress', 'whoIsThere'), 'certain')
+  assert.equal(verdict('clientAddress', 'proxyAddress'), 'no')
+})
+test('loads files with classes that need more than we have', () => {
+  assert.ok(ran.has('besideClass'))
+})
+test('reads files with require and module.exports', () => {
+  assert.equal(verdict('initialsOf', 'capitals'), 'certain')
+  assert.equal(verdict('shortName', 'cutName'), 'certain')
+  assert.ok(ran.has('paddedName'), 'a constant and a helper from the file next to it')
+})
+test('leaves code alone that a program wrote', () => {
+  assert.ok(!ix.fns.some((f) => f.file.endsWith('api/client.ts')))
+})
+test('loads files that blow up on import', () => {
+  assert.ok(ran.has('plural'))
+})
+test('does not mind how the JavaScript engine words an error', () => {
+  assert.equal(verdict('nameOf', 'readName'), 'certain')
+})
+test('keeps pairs apart that only differ in a corner', () => {
+  assert.equal(verdict('isRecord', 'isObjectLike'), 'no')
+  assert.equal(verdict('clip', 'clipAtZero'), 'no')
+  assert.equal(verdict('dayUtc', 'dayLocal'), 'no', 'only the same on UTC')
+  assert.equal(verdict('isQueued', 'isShipped'), 'no', 'saying no to everything is not being the same')
+  assert.equal(verdict('colorA', 'colorB'), 'no', 'one entry in a table')
+  assert.equal(verdict('longArrows', 'longArrowsOutside'), 'no', 'only between quotes')
+  assert.equal(verdict('extension', 'suffix'), 'no', 'only with a slash at the end')
+  assert.equal(verdict('insideEvenOdd', 'insideNonZero'), 'no', 'only for shapes that cross themselves')
+  assert.equal(verdict('onSite', 'onSiteSignedIn'), 'no', 'only for one page of the site')
+  assert.equal(verdict('samePoint', 'nearlySamePoint'), 'no', 'only for points that nearly touch')
+  assert.equal(verdict('tidy', 'tidyShort'), 'no', 'only after 2,000 characters')
+  assert.equal(verdict('pickA', 'pickIfSet'), 'no', '{ a: undefined } is not {}')
+  assert.equal(verdict('toPort', 'parsePort'), 'no', 'other words in the error')
+})
+test('asks first about what only one of two functions mentions', () => {
+  assert.equal(verdict('isDataFile', 'isConfigFile'), 'no', 'one alternative in a pattern made of parts')
+  assert.equal(verdict('isDataFile', 'isPlainData'), 'certain', 'the same pattern, written another way')
+  assert.equal(verdict('toneOf', 'colorTone'), 'no', 'one entry in a long table')
+  assert.equal(verdict('sizeName', 'screenName'), 'no', 'one of five limits')
+})
+test('knows where functions usually differ', () => {
+  assert.equal(verdict('trimAscii', 'trimCodes'), 'no', 'a letter written as its code')
+  assert.equal(verdict('isMathSign', 'isOperator'), 'no', 'one character in a set')
+  assert.equal(verdict('isBelowZero', 'isBadSize'), 'no', 'only for infinity')
+  assert.equal(verdict('firstTen', 'firstTwenty'), 'no', 'only for long lists')
+  assert.equal(verdict('teaser', 'preview'), 'no', 'only for long texts')
+  assert.equal(verdict('nodeName', 'exportName'), 'no', 'only for a node with a strange name')
+  assert.equal(verdict('isText', 'isAnyText'), 'no', 'only for new String()')
+  assert.equal(verdict('dropLast', 'dropAll'), 'no', 'only for two lines that fit')
+  assert.equal(verdict('isPair', 'isTwoNumbers'), 'certain', 'a list of two numbers comes up often enough')
+  assert.equal(verdict('isPair', 'isFinitePair'), 'no', 'only for a pair with infinity in it')
+  assert.equal(verdict('withCommas', 'withSeparators'), 'no', 'only on a computer that speaks English')
+  assert.equal(verdict('lower', 'lowerHere'), 'no', 'not in Turkey')
+  assert.equal(verdict('joined', 'joinedPosix'), 'no', 'not on Windows')
+  assert.equal(verdict('joined', 'joinedAgain'), 'certain')
+  assert.equal(verdict('isUnder', 'isUnderPosix'), 'no', 'not on Windows')
+})
+test('knows what a check hopes to get', () => {
+  assert.equal(verdict('isWaiting', 'isPromised'), 'certain')
+  for (const [a, b] of [
+    ['isSymbolInfo', 'isCompletion'],
+    ['isCompletion', 'isFrame'],
+    ['isFrame', 'isWaiting'],
+  ])
+    assert.equal(verdict(a, b), 'no', `${a} and ${b}`)
+})
+test('lets every function in a crowd be asked about its own words', () => {
+  assert.equal(verdict('sameName', 'sameNameToo'), 'certain')
+  for (const name of ['sameType', 'sameSlash', 'sameTool'])
+    assert.equal(verdict('sameName', name), 'no', name)
+})
+test('looks closely at functions that mostly hand back what they get', () => {
+  assert.equal(verdict('withoutColors', 'stripColors'), 'certain')
+  assert.equal(verdict('withoutColors', 'stripFirstColor'), 'no', 'only the first one')
+})
+test('does not fall again for what it once got wrong in VS Code', () => {
+  for (const [a, b, why] of [
+    ['isText', 'isNotice', 'only for 8,001 characters'],
+    ['isTokenCount', 'isPositiveInteger', 'only for numbers beyond 2 ** 53'],
+    ['isEfforts', 'isAliases', 'only for lists of 9 to 16'],
+    ['omitTwo', 'omitPrefix', 'only for other keys with that prefix'],
+    ['valueAt', 'nestedKey', 'only for a path into a list'],
+    ['plainId', 'idOrLink', 'only for an id inside a link'],
+    ['squeeze', 'squeezeCommand', 'a pattern handed to a helper as text'],
+    ['isVertical', 'isOver', 'two enums with the same numbers'],
+    ['atPath', 'atPathIfAny', 'only for an empty key'],
+  ])
+    assert.equal(verdict(a, b), 'no', why)
+  assert.notEqual(verdict('sameFile', 'isRotated'), 'certain', 'app.1.log and app.log')
+})
+test('does not fall again for what it once got wrong in LobeChat', () => {
+  for (const [a, b, why] of [
+    ['lowerOrUnknown', 'lowerIfAny', 'only without a value'],
+    ['isoOrNull', 'isoIfAny', 'only for undefined'],
+    ['fieldOf', 'ownField', 'only for an error with a cause'],
+    ['filledField', 'spokenField', 'only for a blank text'],
+    ['parsedFrame', 'parsedBody', 'only with a byte order mark in front'],
+    ['limitFrom', 'safeLimitFrom', 'only for "9007199254740993"'],
+    ['cutAt', 'cutUnless', 'only for an option of 77 and a longer text'],
+    ['sameContext', 'sameRoute', 'only for an option that is given as undefined'],
+    ['trimmedField', 'trimmedFieldOrSet', 'only for something inside of "set"'],
+    ['wasDeleted', 'sameLabel', 'one takes one thing, the other takes two'],
+  ])
+    assert.equal(verdict(a, b), 'no', why)
+})
+test('does not fall again for what it once got wrong in n8n', () => {
+  for (const [a, b, why] of [
+    ['hashable', 'hashableSame', 'only for letters that normalize() changes'],
+    ['isData', 'isBareObject', 'only for a list or a date, which the type object allows'],
+    ['pageFrom', 'channelFrom', 'only for a cursor that is written in base64'],
+    ['rootCause', 'unwrapped', 'only for two errors that cause each other'],
+    ['isDay', 'isRealDay', 'only before the year 100'],
+    ['toSign', 'toHost', 'only for a word that is in one of the tables'],
+    ['hasOwnKey', 'hasListedKey', 'only for the length of a list'],
+  ])
+    assert.equal(verdict(a, b), 'no', why)
+})
+test('does not fall again for what it once got wrong in Twenty and Strapi', () => {
+  for (const [a, b, why] of [
+    ['inEnglish', 'inAnyLanguage', 'only in another language'],
+    ['cutPoints', 'cutSigns', 'only for a long row of families'],
+    ['isWithinCutoff', 'isWithinLead', 'only between 10 and 15 minutes before'],
+    ['replaceById', 'mergeById', 'only when there is more in it than the type says'],
+  ])
+    assert.equal(verdict(a, b), 'no', why)
+})
+test('does not fall again for what it once got wrong in Novu and Medusa', () => {
+  for (const [a, b, why] of [
+    ['inMoney', 'inShortMoney', 'only for Canadian dollars and the like'],
+    ['sameJson', 'sameOrSameJson', 'only for something JSON cannot write'],
+    ['objectIn', 'objectInJsonc', 'only for JSON with comments or a comma too many'],
+    ['sameArgs', 'sameKeys', 'only for NaN'],
+  ])
+    assert.equal(verdict(a, b), 'no', why)
+})
+test('does not fall again for what it once got wrong in Playwright, Storybook, Next.js, Grafana, Mermaid and Backstage', () => {
+  for (const [a, b, why] of [
+    ['decodeAll', 'decodeEach', 'only when a sign is cut in two'],
+    ['groupedLoose', 'groupedStrict', 'only for a group called "constructor"'],
+    ['hexOf', 'hexShort', 'only for bytes below 16'],
+    ['plainByParent', 'plainByName', 'only for "arguments" and for Math'],
+    ['mockedItem', 'listItem', 'only for a property more than the type says'],
+    ['hasDots', 'hasPlainDots', 'only for dots that are written as %2e'],
+    ['jsonCopy', 'jsonFrozen', 'only when somebody changes what came back'],
+  ])
+    assert.equal(verdict(a, b), 'no', why)
+  assert.equal(verdict('hexOf', 'hexToo'), 'certain')
+})
+test('looks into errors, patterns and search parameters', () => {
+  assert.equal(verdict('toErr', 'wrapErr'), 'no')
+  assert.equal(verdict('startsRe', 'endsRe'), 'no')
+  assert.equal(verdict('query', 'queryTrim'), 'no')
+})
+test('counts what a function logs as part of its answer', () => {
+  assert.equal(verdict('count', 'countLoudly'), 'no')
+})
+test('judges a missing value only between those that accept one', () => {
+  assert.equal(verdict('copyOrEmpty', 'copyOrNothing'), 'no')
+  const g = flockOf('copyAlways', ix.flocks)
+  assert.equal(g?.fns.length, 2, 'copyAlways goes along with one of them')
+})
+test('says maybe when the evidence is not complete', () => {
+  assert.equal(verdict('initials', 'firstLetter'), 'maybe', 'a branch never ran')
+  assert.equal(verdict('squareMemo', 'square'), 'maybe', 'remembers things between calls')
+  assert.equal(verdict('money', 'cash'), 'maybe', 'an object with a private field')
+  assert.equal(verdict('writeAs', 'writeFor'), 'maybe', 'half of it needs a package that is not installed')
+  assert.equal(verdict('markRetry', 'markRefused'), 'maybe', 'they write into different books')
+  assert.equal(verdict('localeName', 'nameOnceSettled'), 'maybe', 'another function changes the table')
+  assert.equal(
+    verdict('readToken', 'readHead'),
+    'maybe',
+    'the code after a call that throws was never reached',
+  )
+})
+test('does not judge functions that only ever throw', () => {
+  assert.equal(verdict('openToken', 'peekToken'), 'no')
+  assert.equal(verdict('leftOf', 'rightOf'), 'no', 'nothing or a crash')
+})
+test('does not report functions that hand back their input', () => {
+  assert.equal(verdict('same', 'keep'), 'no')
+})
+test('does not count a function that only calls another one as a copy', () => {
+  const g = flockOf('clip', ix.flocks)
+  assert.deepEqual(names(g.wraps), ['clipTitle'])
+  assert.equal(g.copies, g.fns.length - 1)
+})
+test('finds functions with the same name that no longer agree', () => {
+  for (const name of ['isInside', 'isBlank', 'formatCount']) assert.ok(drifted(name), name)
+  const q = drifted('formatCount')
+  const [ask, answers] = q.show[0]
+  assert.notDeepEqual(answers[0], answers[1])
+  assert.ok(ask[0] >= 1000)
+})
+test('finds the right question for functions that say nothing to almost everything', () => {
+  assert.equal(verdict('repoAddress', 'remoteToHttps'), 'certain')
+})
+test('does not fall again for what 20,000 more questions found in VS Code', () => {
+  assert.equal(verdict('isClaudeSchema', 'isCodexSchema'), 'no', 'only for a list with a second word in it')
+  assert.equal(verdict('tierLoose', 'tierStrict'), 'no', 'only for "constructor"')
+})
+test('does not fall again for what 20,000 more questions found in Mermaid', () => {
+  assert.equal(verdict('fontNames', 'fontStack'), 'no', "only for a space between 'Arial' and ;")
+  assert.equal(verdict('linesCross', 'linesMeet'), 'certain', 'nobody passes NaN')
+  assert.equal(verdict('boxesMeet', 'boxesNear'), 'certain', '0.5 - 0.4 is not quite 0.1')
+  assert.equal(verdict('growBy', 'growAround'), 'certain', '0 and -0 are the same')
+})
+test('does not fall again for what 20,000 more questions found in n8n and LobeChat', () => {
+  assert.equal(verdict('follow', 'followOwn'), 'no', 'only for "constructor" and the like')
+  assert.equal(verdict('followOwn', 'followNumbers'), 'no', "only for '0' on the way into a list")
+  assert.equal(verdict('sameBytes', 'bytesEqual'), 'certain', 'a text is no Uint8Array')
+  assert.equal(verdict('isEmptyItem', 'areCredentials'), 'no', 'only when every value in it is right')
+  assert.equal(verdict('areCredentials', 'areCredentialsToo'), 'certain')
+  assert.equal(verdict('isSafe', 'isExact'), 'no', 'only for the largest safe integer')
+  assert.equal(verdict('errorText', 'plainErrorText'), 'no', 'only for a list with the right thing in it')
+  assert.equal(verdict('errorTextToo', 'plainErrorText'), 'no', 'the same, written another way')
+  assert.equal(verdict('isTimeoutError', 'isTimeout'), 'certain')
+  assert.equal(verdict('isWebUrl', 'isWebLink'), 'no', 'only for a space that does not break the line')
+  assert.equal(verdict('isLinearServer', 'isLinearSegment'), 'certain')
+})
+test('knows a copy from the thing itself, but does not call them drifted', () => {
+  assert.equal(verdict('listOf', 'freshListOf'), 'no')
+  assert.equal(verdict('sameInside', 'newInside'), 'no')
+  const apart = ix.apart.flatMap((q) => q.versions.flat().map((i) => by.get(i).name))
+  for (const n of ['listOf', 'freshListOf', 'sameInside', 'newInside']) assert.ok(!apart.includes(n), n)
+})
+test('is not fooled by files that fail to load', () => {
+  assert.equal(verdict('packagePath', 'rootPath'), 'no', 'both know which folder they are in')
+  assert.ok(!ran.has('brokenPath') && !ran.has('brokenToo'), 'both need settings that are not there')
+  assert.ok(ran.has('stillHere'), 'one bad line does not cost the whole file')
+})
+test('does not take a stand-in for a missing package for an answer', () => {
+  assert.ok(ran.has('allShades'))
+  assert.equal(drifted('allShades'), undefined)
+  assert.equal(flockOf('allShades', ix.flocks), undefined, 'never certain')
+})
+test('does not compare functions that never say the same thing twice', () => {
+  assert.ok(ran.has('pickOne'))
+  assert.equal(drifted('pickOne'), undefined)
+})
+test('skips functions that reach outside, and nothing they did is left behind', () => {
+  for (const n of [
+    'writeFile',
+    'runShell',
+    'pokeProcess',
+    'viaBuiltin',
+    'callHome',
+    'printIt',
+    'forever',
+    'eatMemory',
+  ])
+    assert.ok(!ran.has(n), `${n} should not count as run`)
+  for (const d of [process.cwd(), REPO, join(REPO, 'src'), ix.dir])
+    assert.deepEqual(
+      readdirSync(d).filter((f) => f.startsWith('PWNED')),
+      [],
+      `a file was written in ${d}`,
+    )
+  assert.ok(seconds < 90, `took ${seconds.toFixed(0)} seconds, so the endless loop was not cut short`)
+})
+test('gives the same result every time', async () => {
+  const again = await build(REPO)
+  const but = (key, value) => (key === 'dir' ? undefined : value)
+  const shape = (x) => JSON.stringify([x.fns, x.flocks, x.maybe, x.apart, x.count], but)
+  assert.ok(shape(again) === shape(ix)) // not assert.equal: it would print both
+})
+test('makes a page that needs nothing from the internet', async () => {
+  const { page, pageData } = await import('../lib/report.mjs')
+  const html = page(pageData(ix))
+  assert.match(html, /isRecord/)
+  assert.doesNotMatch(html, /(src|href)="https?:\/\/(?!github\.com)/)
+  assert.doesNotMatch(html, /@import|url\((?!data:)/)
+})

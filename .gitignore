@@ -1,0 +1,8 @@
+node_modules/
+bench/.repos/
+bench/.history/
+launch/
+PROGRESS.md
+*.log
+.DS_Store
+scratch/

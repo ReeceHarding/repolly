@@ -1,0 +1,54 @@
+# Read one by one
+
+`npm run bench:doubt` asks every flock 20,000 more questions. That finds a wrong flock only if some question can find it, so it says little about the kinds of question that nobody thought of. Reading does.
+
+So we took projects one after the other and read the code of every flock whose functions are written in more than one way. The others only differ in layout, so there is little to get wrong. The reading was done by Claude, the AI that also wrote most of this code, and not by a person. If you find a wrong one it did not see, [please send it](../CONTRIBUTING.md).
+
+A flock counts as wrong when there is anything its types allow on which two of its functions give different answers, however unlikely it is that somebody passes it.
+
+## Projects nobody had looked at before
+
+What was wrong was fixed before the next group.
+
+| | read | wrong |
+|---|--:|--:|
+| Twenty, Strapi, Supabase, Cal.com, Immich | 128 | 4 |
+| Directus, Medusa, Novu, AFFiNE | 141 | 4 |
+| webpack, Playwright, Storybook, Next.js | 96 | 3 |
+| Grafana | 52 | 2 |
+| Mermaid, Remotion, Vite, Hono, Prettier, Continue, Dub, Outline and three small ones | 182 | 1 |
+| Backstage, Sentry, Home Assistant, Signal | 77 | 3 |
+| **Together** | **676** | **17** |
+
+That is 1 in 40 of the flocks that are written in more than one way. Expect about the same in yours. The number does not go down much from group to group, because every project does something the others do not.
+
+## What was wrong with them
+
+The two functions gave the same answer, except
+
+- for the order of two words in another language than English
+- for a long row of family emoji, where one cuts through the middle of a family and the other does not
+- for a meeting that starts in 10 to 15 minutes
+- for an object with a property that its type does not mention, which one keeps and the other drops (twice)
+- for an amount in Canadian dollars, `CA$` for one and `$` for the other
+- for something JSON cannot write, like a function or an object that contains itself
+- for JSON with comments, or with a comma too many
+- for `NaN` inside a list of arguments
+- for a letter that arrives cut in half, in two chunks of bytes
+- for a group that is called `constructor`
+- for `Math` and `arguments`, which are plain objects to one and not to the other
+- for YAML: the package that writes it was not installed, and repolly had not noticed that it never heard this part
+- for two boxes that just touch, because 0.5 - 0.4 is a little less than 0.1 (we would let this one pass today, see below)
+- for `..` written as `%2e%2e`, which only one of them saw through
+- when somebody changes what came back, because one of them hands out a frozen object
+- always, but a file with settings had failed to load, so both of them only ever crashed
+
+Every one of these is a question now, and a test in `test/engine.test.mjs`. The next project will have others.
+
+## Projects it was tuned on
+
+Before that, the same was done with VS Code, LobeChat, n8n and Payload while the questions were still being worked out: about 730 flocks read, 28 of them wrong. Those are the tests called "does not fall again for what it once got wrong in …".
+
+## What we let pass
+
+Some things tell many of these functions apart, and nobody passes them on purpose or cares: functions and lists with extra properties, `NaN` where the type says `number` and the code never mentions it, half of a surrogate pair, 0 and -0, and the last digits of a number that had to be rounded. We do not count those.

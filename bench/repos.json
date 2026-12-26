@@ -1,0 +1,212 @@
+[
+  {
+    "id": "vscode",
+    "name": "VS Code",
+    "repo": "microsoft/vscode",
+    "sha": "bec937b615796a34883bad40427d3127aabb484d",
+    "license": "MIT"
+  },
+  {
+    "id": "next.js",
+    "name": "Next.js",
+    "repo": "vercel/next.js",
+    "sha": "bc742d672dece384d5b9dbbc00121f3c2b7b26e9",
+    "license": "MIT"
+  },
+  {
+    "id": "storybook",
+    "name": "Storybook",
+    "repo": "storybookjs/storybook",
+    "sha": "6d462d75cebc8b5cd281d6315a50a397437de03e",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright",
+    "name": "Playwright",
+    "repo": "microsoft/playwright",
+    "sha": "7b024dac676c720c80178b46844a92347ce83f21",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "mermaid",
+    "name": "Mermaid",
+    "repo": "mermaid-js/mermaid",
+    "sha": "ef22d26f0e006097633e95145c004f625708b6da",
+    "license": "MIT"
+  },
+  {
+    "id": "backstage",
+    "name": "Backstage",
+    "repo": "backstage/backstage",
+    "sha": "61555f3f9fadf8f239936b88f7e99d9ed4a7dd53",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "webpack",
+    "name": "webpack",
+    "repo": "webpack/webpack",
+    "sha": "e6613356edfb84f032ca95666c401af9435440b9",
+    "license": "MIT"
+  },
+  {
+    "id": "prettier",
+    "name": "Prettier",
+    "repo": "prettier/prettier",
+    "sha": "7daf52eaa21350924c6ad5a72c614cc887edd34e",
+    "license": "MIT"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "repo": "supabase/supabase",
+    "sha": "98246072d25f51d0f61ce7e229fab00fab4fb0c0",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "strapi",
+    "name": "Strapi",
+    "repo": "strapi/strapi",
+    "sha": "7e5b6ac8b3c1f835d63aec1e935b19ab56f21590",
+    "license": "MIT"
+  },
+  {
+    "id": "lobe-chat",
+    "name": "LobeChat",
+    "repo": "lobehub/lobe-chat",
+    "sha": "3ca627522d14cc952420685b334c9c42c35db336",
+    "license": "LobeHub Community License"
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "repo": "n8n-io/n8n",
+    "sha": "af2ecf24a5ce86e19e071f9ea6a17fb75439818e",
+    "license": "Sustainable Use License"
+  },
+  {
+    "id": "grafana",
+    "name": "Grafana",
+    "repo": "grafana/grafana",
+    "sha": "135da22061b1e665b8e7871186b179b2923ca87d",
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": "twenty",
+    "name": "Twenty",
+    "repo": "twentyhq/twenty",
+    "sha": "75c1d469ff675f4ad24eae6a8db27b14163def11",
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": "payload",
+    "name": "Payload",
+    "repo": "payloadcms/payload",
+    "sha": "c3bb921197a77055b2870b1f63206c935adb3893",
+    "license": "MIT"
+  },
+  {
+    "id": "cline",
+    "name": "Cline",
+    "repo": "cline/cline",
+    "sha": "9989d14323e87ca176c90916100e9437751b9129",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "formbricks",
+    "name": "Formbricks",
+    "repo": "formbricks/formbricks",
+    "sha": "e92872ebb847c593989710a51a38a2c4230981a3",
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": "assistant-ui",
+    "name": "assistant-ui",
+    "repo": "assistant-ui/assistant-ui",
+    "sha": "fb198e62a9a5a7a000012bf6b584cfa2aad13b2a",
+    "license": "MIT"
+  },
+  {
+    "id": "opencode",
+    "name": "opencode",
+    "repo": "sst/opencode",
+    "sha": "16cf4bee32b7d609fbd7e6116464d10e2fff60dc",
+    "license": "MIT"
+  },
+  {
+    "id": "langfuse",
+    "name": "Langfuse",
+    "repo": "langfuse/langfuse",
+    "sha": "55f7e1053b71db24a712d01f58a1ace1cd9585d0",
+    "license": "MIT"
+  },
+  {
+    "id": "ai",
+    "name": "Vercel AI SDK",
+    "repo": "vercel/ai",
+    "sha": "5c5b6c36ce27dcc1ef5fbe9b3120d04bbdd6abfa",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "inbox-zero",
+    "name": "Inbox Zero",
+    "repo": "elie222/inbox-zero",
+    "sha": "58b995bbc11758f3b9219618cd979b44311a3e66",
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": "trigger.dev",
+    "name": "Trigger.dev",
+    "repo": "triggerdotdev/trigger.dev",
+    "sha": "33ff850594f22d5bb0303c45cc9a5be500c6e039",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "better-auth",
+    "name": "Better Auth",
+    "repo": "better-auth/better-auth",
+    "sha": "7c1e9f9e669d0637004d2711d5866a10ab3d9916",
+    "license": "MIT"
+  },
+  {
+    "id": "astro",
+    "name": "Astro",
+    "repo": "withastro/astro",
+    "sha": "828cedfc8053dff8adc671cd2b62734de5cfa228",
+    "license": "MIT"
+  },
+  {
+    "id": "typescript-sdk",
+    "name": "MCP TypeScript SDK",
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "sha": "09a097deb995baa66467bf044d21b62c1f9a0eef",
+    "license": "MIT"
+  },
+  {
+    "id": "tldraw",
+    "name": "tldraw",
+    "repo": "tldraw/tldraw",
+    "sha": "4ef85f2787670b6eaaf5e4f94786dac1bac9bd93",
+    "license": "tldraw license"
+  },
+  {
+    "id": "goose",
+    "name": "Goose",
+    "repo": "block/goose",
+    "sha": "250d77def390b48065d22aa8841e1404361b69d8",
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "excalidraw",
+    "name": "Excalidraw",
+    "repo": "excalidraw/excalidraw",
+    "sha": "c2afe49b0c37eef1983e65fc6a4a15d873a1fd0c",
+    "license": "MIT"
+  },
+  {
+    "id": "documenso",
+    "name": "Documenso",
+    "repo": "documenso/documenso",
+    "sha": "1af80278910157ec04783552cfeafd2ce017fbad",
+    "license": "AGPL-3.0"
+  }
+]

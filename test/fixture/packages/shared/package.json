@@ -1,0 +1,1 @@
+{ "name": "@sample/shared", "type": "module", "exports": { ".": "./dist/index.js" } }

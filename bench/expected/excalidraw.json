@@ -1,0 +1,80 @@
+{
+ "flocks": [
+  [
+   "canHaveArrowheads packages/element/src/comparisons.ts:67",
+   "isBindingElementType packages/element/src/typeChecks.ts:195",
+   "toolIsArrow packages/element/src/comparisons.ts:65"
+  ],
+  [
+   "line packages/math/src/line.ts:11",
+   "lineSegment packages/math/src/segment.ts:28",
+   "rectangle packages/math/src/rectangle.ts:6"
+  ],
+  [
+   "_shouldKeepAspectRatio packages/excalidraw/components/Stats/Dimension.tsx:39",
+   "isImageElement packages/element/src/typeChecks.ts:43"
+  ],
+  [
+   "areSamePoints packages/sloppy/src/hachure.ts:43",
+   "gridAddressesEqual packages/element/src/elbowArrow.ts:2469"
+  ],
+  [
+   "countMatches packages/excalidraw/components/TTDDialog/utils/mermaidAutoFix.ts:351",
+   "countMatches packages/excalidraw/components/TTDDialog/utils/mermaidError.ts:144"
+  ],
+  [
+   "degToRad packages/sloppy/src/pathData/normalize.ts:139",
+   "degreesToRadians packages/math/src/angle.ts:29"
+  ],
+  [
+   "distanceSq packages/math/src/pointsOnCurve.ts:12",
+   "pointDistanceSq packages/math/src/point.ts:211"
+  ],
+  [
+   "escapeRegExp packages/excalidraw/components/TTDDialog/utils/mermaidAutoFix.ts:64",
+   "escapeRegExp packages/excalidraw/components/TTDDialog/utils/mermaidError.ts:100"
+  ],
+  [
+   "getEditDistance packages/excalidraw/components/TTDDialog/utils/mermaidAutoFix.ts:443",
+   "getEditDistance packages/excalidraw/fonts/google/index.ts:347"
+  ],
+  [
+   "getNormalizedGridSize packages/excalidraw/scene/normalize.ts:11",
+   "getNormalizedGridStep packages/excalidraw/scene/normalize.ts:15"
+  ],
+  [
+   "isFixedPoint packages/element/src/binding.ts:3303",
+   "isValidPoint packages/math/src/point.ts:257"
+  ],
+  [
+   "isPoint packages/math/src/point.ts:89",
+   "isVector packages/math/src/vector.ts:73"
+  ],
+  [
+   "lineLength packages/sloppy/src/geometry.ts:14",
+   "segmentLength packages/element/src/bucketFill.ts:224"
+  ],
+  [
+   "rangeInclusive packages/math/src/range.ts:10",
+   "vector packages/math/src/vector.ts:10"
+  ],
+  [
+   "round packages/excalidraw/components/Stats/Arc.tsx:44",
+   "round2 packages/excalidraw/pointerBatcher.ts:71"
+  ],
+  [
+   "vectorFromPoint packages/math/src/vector.ts:28",
+   "vectorSubtract packages/math/src/vector.ts:102"
+  ]
+ ],
+ "drifted": [
+  [
+   "areRoughlyEqual packages/excalidraw/snapping.ts:194",
+   "isCloseTo packages/math/src/utils.ts:32"
+  ],
+  [
+   "clamp packages/laser-pointer/src/math.ts:81",
+   "clamp packages/math/src/utils.ts:3"
+  ]
+ ]
+}

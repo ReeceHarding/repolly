@@ -1,0 +1,385 @@
+// The kind of values real people type. All of them are valid for the declared type.
+export const NOW = Date.UTC(2026, 11, 25, 12, 0, 0)
+const S = 1000,
+  M = 60 * S,
+  H = 60 * M,
+  D = 24 * H
+const uniq = (a) => [...new Map(a.map((x) => [typeof x + ':' + (Object.is(x, -0) ? '-0' : x), x])).values()]
+const B = [
+  10,
+  100,
+  1e3,
+  1e4,
+  1e5,
+  1e6,
+  1e7,
+  1e9,
+  1e12,
+  1024,
+  1024 ** 2,
+  1024 ** 3,
+  1024 ** 4,
+  60,
+  3600,
+  86400,
+  604800,
+  2592000,
+  31536000,
+  M,
+  H,
+  D,
+  7 * D,
+  30 * D,
+  365 * D,
+  7,
+  12,
+  24,
+  30,
+  365,
+]
+export const SWEEP = (() => {
+  const a = []
+  for (let i = 0; i <= 130; i++) a.push(i)
+  for (const b of B)
+    for (const m of [1, 2, 3, 10, 24, 59, 60]) {
+      const x = b * m
+      a.push(x - 1, x, x + 1)
+      for (const e of [1e-6, 1e-5, 1e-4, 5e-4, 1e-3, 4e-3, 8e-3])
+        a.push(Math.round(x * (1 - e)), Math.round(x * (1 - e) * 100) / 100)
+    }
+  a.push(
+    0.1,
+    0.5,
+    0.05,
+    0.005,
+    1.005,
+    1.5,
+    2.5,
+    2.675,
+    0.30000000000000004,
+    9.99,
+    9.995,
+    99.5,
+    99.9,
+    99.95,
+    99.99,
+    99.995,
+    999.5,
+    999.95,
+    999.99,
+    59.4,
+    59.5,
+    59.94,
+    59.95,
+    59.99,
+    59.999,
+    119.5,
+    119.99,
+  )
+  let s = 7
+  for (let i = 0; i < 400; i++) {
+    s = (s * 48271) % 2147483647
+    a.push(Math.floor(10 ** ((s / 2147483647) * 12)))
+  }
+  return uniq(a.filter((x) => x >= 0)).sort((p, q) => p - q)
+})()
+const LONG =
+  'The quick brown fox jumps over the lazy dog while the engineering team ships another release on Friday afternoon without running the test suite, and everybody quietly hopes that nothing important is going to break before Monday morning comes around again.'
+export const TEXT = [
+  'Hello world',
+  'Hello',
+  'a',
+  'hello-world',
+  'hello_world_again',
+  'helloWorldAgain',
+  'Hello, World!',
+  LONG,
+  'Đà Nẵng',
+  'Nguyễn Thị Ánh',
+  'José García',
+  'Müller Straße',
+  'Łukasz',
+  '李小龙',
+  '日本語のタイトル',
+  'محمد علي',
+  'Привет мир',
+  'हिन्दी',
+  '🎉 Launch party',
+  'Ship it 🚀🚀🚀 today',
+  '👨‍👩‍👧‍👦 Family',
+  '🎉🎊🎈🎁🎂🎄🎅🤶🧑‍🎄🎉🎊🎈🎁🎂🎄🎅🤶🧑‍🎄🎉🎊🎈🎁🎂🎄🎅🤶🧑‍🎄🎉🎊🎈🎁🎂🎄🎅🤶🧑‍🎄',
+  "O'Brien",
+  'C++',
+  'What (now',
+  'a [b] c',
+  '100%',
+  '50% off',
+  '$5.00',
+  'cost $& more $1',
+  'line one\nline two',
+  '  padded  ',
+  'a  b',
+  'AT&T',
+  '"quoted"',
+  '<b>bold</b>',
+  'constructor',
+  '__proto__',
+  '2024',
+  '🇻🇳',
+]
+export const EMPTYISH = ['', ' ', '\n']
+export const PATHS = [
+  'file.txt',
+  '/home/dat/file.tar.gz',
+  '.env',
+  'README',
+  'src/index.ts',
+  'C:\\Users\\dat\\file.txt',
+  'my file (1).pdf',
+  'a/b/',
+  'ảnh đại diện.png',
+  '100%.txt',
+  'archive.',
+  '/',
+]
+export const URLS = [
+  'https://example.com/path?q=1#h',
+  'http://localhost:3000',
+  'https://example.com',
+  'example.com',
+  'https://example.com/a%20b',
+  'https://example.com/100%',
+  'https://user:pw@example.com:8080/x',
+  '/relative/path',
+  'https://例え.jp/パス',
+  'https://example.com/?a=1&a=2',
+  'mailto:a@b.co',
+]
+export const EMAILS = [
+  'user@example.com',
+  'first.last+tag@sub.example.co.uk',
+  "o'brien@example.com",
+  'User@Example.COM',
+]
+export const DATES = [
+  '2026-12-25',
+  '2026-01-01',
+  '2024-02-29',
+  '2026-12-25T00:00:00.000Z',
+  '2026-12-25T10:00:00+07:00',
+  '2026-12-31T23:59:59.999Z',
+  '12/25/2026',
+  '2000-02-29',
+  '1900-02-29',
+  '2026-02-29',
+  '2026-04-31',
+  '2026-13-01',
+]
+export const COLORS = [
+  '#fff',
+  '#FFFFFF',
+  '#ff0000',
+  '#ff000080',
+  'fff',
+  'rgb(255, 0, 0)',
+  'rgba(0,0,0,0.5)',
+  'red',
+  'hsl(0, 100%, 50%)',
+  'transparent',
+]
+export const NUMSTR = [
+  '0',
+  '12',
+  '3.14',
+  '-5',
+  '1e3',
+  '1,234',
+  '1.234,56',
+  '007',
+  '1.0.0',
+  '1.10.0',
+  'v2.0.0',
+  '1.0.0-beta.1',
+]
+// github.com is the name of a server, index.ts is not.
+export const isHost = (w) =>
+  /^([\w-]+\.)+(com|org|net|io|dev|app|ai|co|cloud|run|edu|gov|me|so|to|xyz|us|uk|de|eu|info|local|internal)$/i.test(
+    w,
+  )
+// What else the type `object` allows.
+export const ANY_OBJECT = [
+  [],
+  [1, 2],
+  ['a'],
+  [{ a: 1 }],
+  { $err: { message: 'boom' } },
+  { $set: ['a'] },
+  { $map: [['a', 1]] },
+  { $fn: 1 },
+]
+// normalize() changes these, and what NFC and NFKC make of them is not the same.
+export const COMPOSED = [
+  'e\u0301',
+  '\ufb01n',
+  '\uff21bc',
+  '\u2460',
+  '\u00bd',
+  'D\u0323a\u0300 Na\u0306\u0303ng',
+  '\uff76\uff9e',
+]
+// Texts that Number, parseInt and parseFloat do not agree about, and numbers at the edges.
+export const ODD_NUMSTR = [
+  ' 42 ',
+  '+7',
+  '-0',
+  '0x1f',
+  '.5',
+  '5.',
+  '12px',
+  '1e21',
+  '9007199254740993',
+  'Infinity',
+  'NaN',
+  '1_000',
+  '\u0665',
+]
+// Things that are the same as themselves, for some.
+export const TWICE = [
+  { $nan: 1 },
+  [{ $nan: 1 }],
+  [null],
+  [{ $u: 1 }],
+  { $big: 1 },
+  { $fn: 1 },
+  { $date: 0 },
+  { a: { $nan: 1 } },
+  { a: { b: [1] } },
+  [[1], [2]],
+  { a: { $u: 1 } },
+  { $set: [1] },
+  { $map: [['a', 1]] },
+  { $re: 1 },
+  { $bare: 1 },
+]
+// Pairs that come in another order in another language, or when somebody only looks at the code of the letters.
+export const SORTED = [
+  ['Ib', 'ia'],
+  ['\u0131', 'i'],
+  ['cz', '\u00e7a'],
+  ['a', 'B'],
+  ['A', 'a'],
+  ['z', '\u00e4'],
+  ['resume', 'r\u00e9sum\u00e9'],
+  ['2', '10'],
+  ['co-op', 'coop'],
+  ['a b', 'ab'],
+]
+// Years that Date.UTC takes for something else, and half dates.
+export const ODD_DATES = [
+  '0050-01-01',
+  '+010000-01-01',
+  '2026-12',
+  '2026',
+  '20261225',
+  '2026-12-25 10:00',
+  '2026-1-5',
+]
+// Where one thing leads to the next.
+export const LINKS = [
+  'cause',
+  'parent',
+  'next',
+  'prev',
+  'previous',
+  'error',
+  'originalError',
+  'inner',
+  'child',
+  'reason',
+]
+// trim() takes away more than JSON.parse() puts up with.
+// Some also take JSON the way people write it.
+export const LOOSE_JSON = ['{"a":1,}', '{"a":1 /* x */}', '// x\n{"a":1}', "{'a':1}", '{a:1}', '[1,2,]']
+// Signs that depend on the country, and the ones without cents or with three digits of them.
+export const CURRENCIES = ['CAD', 'EUR', 'JPY', 'KWD', 'INR', 'usd', 'XXX']
+export const ODD_JSON = [
+  '\ufeff{"a":1}',
+  '\u00a0{"a":1}',
+  ' {"a":1}\n',
+  ' [1]',
+  'null',
+  '"x"',
+  '5',
+  '{}',
+  '[]',
+]
+export const MISC = [
+  '{"a":1}',
+  '[1,2,3]',
+  '{bad json',
+  'true',
+  'null-ish',
+  'en',
+  'en-US',
+  'vi-VN',
+  'USD',
+  'VND',
+  'application/json',
+  'image/png',
+  'SELECT * FROM t',
+  '550e8400-e29b-41d4-a716-446655440000',
+  '# Heading\n\nText with `code` and **bold**',
+  '```js\nlet a = 1\n',
+  'key=value',
+  'a,b,c',
+  'a;b',
+]
+export const DATE_OBJ = [
+  0,
+  1 * S,
+  2 * S,
+  30 * S,
+  59 * S,
+  59.6 * S,
+  59.999 * S,
+  M,
+  61 * S,
+  90 * S,
+  2 * M,
+  59 * M,
+  59.5 * M,
+  59.99 * M,
+  H,
+  1.5 * H,
+  2 * H,
+  23 * H,
+  23.6 * H,
+  23.99 * H,
+  D,
+  1.5 * D,
+  2 * D,
+  6 * D,
+  6.6 * D,
+  7 * D,
+  8 * D,
+  13 * D,
+  14 * D,
+  27 * D,
+  29 * D,
+  29.6 * D,
+  30 * D,
+  31 * D,
+  45 * D,
+  60 * D,
+  180 * D,
+  350 * D,
+  359 * D,
+  361 * D,
+  364 * D,
+  365 * D,
+  366 * D,
+  400 * D,
+  730 * D,
+  3650 * D,
+].map((x) => NOW - x)
+export const DATE_FUT = [1 * S, 2 * S, 30 * S, 5 * M, H, D, 2 * D, 30 * D].map((x) => NOW + x)

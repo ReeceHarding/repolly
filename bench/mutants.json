@@ -1,0 +1,64 @@
+{
+  "excalidraw": {
+    "number": {
+      "noticed": 384,
+      "unsure": 28,
+      "missed": 16
+    },
+    "method": {
+      "noticed": 131,
+      "unsure": 19,
+      "missed": 27
+    },
+    "sums": {
+      "noticed": 338,
+      "unsure": 14,
+      "missed": 5
+    },
+    "and, or": {
+      "noticed": 173,
+      "unsure": 34,
+      "missed": 12
+    },
+    "text": {
+      "noticed": 187,
+      "unsure": 20,
+      "missed": 13
+    },
+    "equal or not": {
+      "noticed": 192,
+      "unsure": 16,
+      "missed": 9
+    },
+    "one off": {
+      "noticed": 110,
+      "unsure": 14,
+      "missed": 21
+    },
+    "pattern": {
+      "noticed": 23,
+      "unsure": 3,
+      "missed": 3
+    },
+    "guard left out": {
+      "noticed": 109,
+      "unsure": 17,
+      "missed": 11
+    },
+    "not": {
+      "noticed": 69,
+      "unsure": 10,
+      "missed": 2
+    },
+    "?.": {
+      "noticed": 18,
+      "unsure": 3,
+      "missed": 5
+    },
+    "step left out": {
+      "noticed": 8,
+      "unsure": 0,
+      "missed": 2
+    }
+  }
+}

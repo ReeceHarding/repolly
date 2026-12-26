@@ -1,0 +1,279 @@
+// The commands, run the way people run them, in a small repository made for the occasion.
+import assert from 'node:assert/strict'
+import { spawn, spawnSync } from 'node:child_process'
+import {
+  cpSync,
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readdirSync,
+  readFileSync,
+  renameSync,
+  rmSync,
+  symlinkSync,
+  writeFileSync,
+} from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { test } from 'node:test'
+import { fileURLToPath } from 'node:url'
+
+const BIN = fileURLToPath(new URL('../bin/repolly.mjs', import.meta.url))
+const temp = mkdtempSync(join(tmpdir(), 'repolly-cli-'))
+process.on('exit', () => rmSync(temp, { recursive: true, force: true }))
+const repo = join(temp, 'shop')
+const cache = join(temp, 'cache')
+cpSync(fileURLToPath(new URL('./fixture', import.meta.url)), repo, { recursive: true })
+// The file "somebody just wrote" is not committed yet.
+renameSync(join(repo, 'src', 'new-file.ts'), join(temp, 'new-file.ts'))
+rmSync(join(repo, 'src', 'hostile.ts'))
+const git = (...args) => {
+  const r = spawnSync(
+    'git',
+    [
+      '-C',
+      repo,
+      '-c',
+      'user.name=test',
+      '-c',
+      'user.email=test@example.com',
+      '-c',
+      'commit.gpgsign=false',
+      ...args,
+    ],
+    { encoding: 'utf8' },
+  )
+  assert.equal(r.status, 0, r.stderr)
+}
+git('init', '-q')
+git('add', '-A')
+git('commit', '-qm', 'first')
+
+test('the plugin asks for this very version', () => {
+  const read = (file) => readFileSync(fileURLToPath(new URL('../' + file, import.meta.url)), 'utf8')
+  const { version } = JSON.parse(read('package.json'))
+  assert.equal(JSON.parse(read('plugin/.claude-plugin/plugin.json')).version, version)
+  for (const file of ['plugin/hooks/hooks.json', 'plugin/skills/repolly/SKILL.md', 'plugin/README.md']) {
+    const asked = [...read(file).matchAll(/npx -y repolly(@[\d.]*\d)?/g)].map((m) => m[1])
+    assert.deepEqual([...new Set(asked)], ['@' + version], file)
+  }
+})
+
+const run = (args, { input, cwd = repo, env } = {}) => {
+  const r = spawnSync(process.execPath, [BIN, ...args], {
+    cwd,
+    input,
+    encoding: 'utf8',
+    env: { ...process.env, REPOLLY_CACHE: cache, NO_COLOR: '1', ...env },
+  })
+  return { code: r.status, out: r.stdout, err: r.stderr }
+}
+const json = (...args) => {
+  const r = run([...args, '--json'])
+  return { ...r, data: JSON.parse(r.out) }
+}
+const edit = (file, from, to) => {
+  const path = join(repo, file)
+  const text = readFileSync(path, 'utf8')
+  assert.ok(text.includes(from), `${file} has "${from}"`)
+  writeFileSync(path, text.replace(from, to))
+}
+
+test('without arguments it reports copies and drifted versions, and writes a page', () => {
+  const r = run([])
+  assert.equal(r.code, 0, r.err)
+  assert.match(r.out, /functions answered [\d,]+ questions/)
+  assert.match(r.out, /are copies: same answer as another function/)
+  assert.match(r.out, /isRecord, isPlainObject, isDict, isPayload/)
+  assert.match(r.out, /no longer agree/)
+  const page = r.out.match(/side by side: (.+)/)[1]
+  assert.ok(existsSync(page))
+})
+test('does not ask again when nothing has changed', () => {
+  const again = run([])
+  assert.match(again.out, /Nothing has changed since/)
+  assert.match(again.out, /are copies: same answer as another function/)
+  assert.doesNotMatch(run(['--fresh']).out, /Nothing has changed since/)
+  writeFileSync(join(repo, 'src', 'extra.ts'), 'export const half = (n: number) => n / 2\n')
+  assert.doesNotMatch(run([]).out, /Nothing has changed since/, 'a new file')
+  rmSync(join(repo, 'src', 'extra.ts'))
+  assert.doesNotMatch(run([]).out, /Nothing has changed since/, 'a file less')
+  assert.match(run([]).out, /Nothing has changed since/)
+})
+test('--json has everything the text has', () => {
+  const { data, code } = json()
+  assert.equal(code, 0)
+  const flock = data.flocks.find((g) => g.functions.some((f) => f.name === 'slugify'))
+  assert.equal(flock.certain, true)
+  assert.equal(flock.keep.exported, true)
+  assert.ok(flock.examples.length > 0)
+  assert.equal(data.counts.flocks, data.flocks.length)
+  assert.ok(data.drifted.some((d) => d.versions.flat().some((f) => f.name === 'formatCount')))
+})
+test('find looks for a function by example', () => {
+  const r = run(['find', 'Đà Nẵng', 'da-nang'])
+  assert.equal(r.code, 0)
+  assert.match(r.out, /= (slugify|makeSlug)\("Đà Nẵng"\)/)
+  assert.equal(
+    json('find', '{"firstName":"Ada","lastName":"Lovelace"}', 'Ada Lovelace').data.hits[0].exact,
+    true,
+  )
+  const counts = json('find', '1500', '2k').data.hits
+  assert.equal(counts[0].name, 'formatCount')
+  assert.equal(counts[0].exact, true)
+  assert.equal(counts.find((h) => !h.exact)?.answer, '"2K"', 'close, but not the same')
+  assert.match(
+    json('find', '[10, 255]', '0aff').data.hits[0].name,
+    /^hex(Of|Too)$/,
+    'a list for a Uint8Array',
+  )
+  assert.match(json('find', 'hi', '6869').data.hits[0].name, /^hex(Of|Too|Short)$/, 'and a text as well')
+  assert.equal(run(['find', 'Hello', 'no function says this']).code, 1)
+})
+test('same proves it, or shows where two functions part ways', () => {
+  const yes = run(['same', 'slugify', 'makeSlug'])
+  assert.equal(yes.code, 0)
+  assert.match(yes.out, /The same\. [\d,]+ questions/)
+  const no = run(['same', 'clip', 'src/text.ts:clipAtZero'])
+  assert.equal(no.code, 1)
+  assert.match(no.out, /Not the same/)
+  assert.match(run(['same', 'formatCount', 'clip']).err, /Which formatCount\?/)
+  const copy = run(['same', 'listOf', 'freshListOf'])
+  assert.equal(copy.code, 1)
+  assert.match(copy.out, /Not quite the same/)
+  assert.match(copy.out, /the very one it was given/)
+})
+test('show tells which copy to keep', () => {
+  const r = run(['show', 'formatVnd'])
+  assert.equal(r.code, 0)
+  assert.match(r.out, /keep formatVnd\s+packages\/shared\/src\/index\.ts/)
+})
+test('check finds the copy in what somebody just wrote, and leaves new things alone', () => {
+  assert.match(run(['check']).out, /No new or changed function/)
+  renameSync(join(temp, 'new-file.ts'), join(repo, 'src', 'new-file.ts'))
+  const r = run(['check'])
+  assert.equal(r.code, 1)
+  assert.match(r.out, /cutLabel .*does the same as/)
+  assert.doesNotMatch(r.out, /shout/)
+  const one = json('check', 'src/new-file.ts')
+  assert.equal(one.data.copies[0].certain, true)
+  assert.equal(one.data.copies[0].function.name, 'cutLabel')
+})
+test('the hook speaks up once, and only when there is something to say', () => {
+  const call = (file) =>
+    run(['hook'], {
+      input: JSON.stringify({ tool_name: 'Write', cwd: repo, tool_input: { file_path: join(repo, file) } }),
+    })
+  const first = call('src/new-file.ts')
+  assert.equal(first.code, 2)
+  assert.match(first.err, /cutLabel in src\/new-file\.ts:2 does the same as/)
+  assert.equal(call('src/new-file.ts').code, 0, 'not twice')
+  assert.equal(call('src/boom.ts').code, 0, 'nothing changed there')
+  assert.equal(call('package.json').code, 0, 'not code')
+  assert.equal(run(['hook'], { input: 'nonsense' }).code, 0, 'never gets in the way')
+  assert.equal(run(['hook'], { input: 'nonsense' }).err, '')
+})
+test('diff shows answers that changed, also in functions nobody touched', () => {
+  git('add', '-A')
+  git('commit', '-qm', 'second')
+  assert.match(run(['diff']).out, /./)
+  edit(
+    'packages/shared/src/index.ts',
+    "currency: 'VND' }).format(amount)",
+    "currency: 'VND' }).format(Math.round(amount / 1000) * 1000)",
+  )
+  edit('src/record.ts', 'if (!v || typeof v', 'if (v === null || v === undefined || typeof v')
+  edit(
+    'src/text.ts',
+    'export const clipTitle = (title: string, max: number) => clip(title, max)',
+    '// nothing but a comment\nexport const clipTitle = (title: string, max: number) => clip(title, max)',
+  )
+  const { data } = json('diff')
+  const changed = Object.fromEntries(data.changed.map((c) => [c.name, c]))
+  assert.equal(changed.formatVnd?.edited, true)
+  assert.equal(changed.priceTag?.edited, false, 'nobody touched it, but it uses formatVnd')
+  assert.equal(changed.toMoney, undefined, 'has a formatter of its own')
+  assert.notEqual(changed.formatVnd.examples[0].before, changed.formatVnd.examples[0].after)
+  assert.ok(
+    data.same.some((f) => f.name === 'isPlainObject'),
+    'written differently, still the same',
+  )
+  assert.equal(changed.clipTitle, undefined)
+  const r = run(['diff'])
+  assert.match(r.out, /you edited gives other answers/)
+  assert.match(r.out, /you did not touch changed too/)
+  git('checkout', '-q', '.')
+})
+test('two runs at once do not get in the way of each other', async () => {
+  const env = { ...process.env, REPOLLY_CACHE: join(temp, 'shared'), NO_COLOR: '1' }
+  const both = await Promise.all(
+    [0, 300].map(async (wait) => {
+      await new Promise((r) => setTimeout(r, wait))
+      const p = spawn(process.execPath, [BIN, '--json'], { cwd: repo, env })
+      let out = ''
+      p.stdout.setEncoding('utf8').on('data', (d) => (out += d))
+      await new Promise((r) => p.on('close', r))
+      return JSON.parse(out)
+    }),
+  )
+  const flocks = (x) => x.flocks.map((g) => g.functions.map((f) => f.name + f.file).sort())
+  assert.ok(both[0].flocks.length > 5)
+  assert.deepEqual(flocks(both[0]), flocks(both[1]))
+  const slots = readdirSync(join(temp, 'shared')).flatMap((d) => readdirSync(join(temp, 'shared', d)))
+  assert.ok(slots.filter((f) => f.startsWith('main-')).length <= 2)
+  assert.deepEqual(
+    slots.filter((f) => /^(job|index)-/.test(f)),
+    [],
+  )
+})
+test('works behind a symlink, like the temp folder on a Mac', (t) => {
+  const link = join(temp, 'detour')
+  try {
+    symlinkSync(repo, link, 'junction')
+    mkdirSync(join(temp, 'real-cache'))
+    symlinkSync(join(temp, 'real-cache'), join(temp, 'cache-link'), 'junction')
+  } catch {
+    return t.skip('symlinks are not allowed here')
+  }
+  const r = run([link, '--json'], { env: { REPOLLY_CACHE: join(temp, 'cache-link') } })
+  assert.equal(r.code, 0, r.err)
+  assert.ok(JSON.parse(r.out).flocks.length > 5)
+})
+test('works without git', () => {
+  const plain = join(temp, 'no-git')
+  mkdirSync(plain)
+  writeFileSync(join(plain, 'a.js'), 'export const up = (s) => s.trim().toUpperCase()\n')
+  writeFileSync(join(plain, 'b.js'), 'export function loud(text) {\n  return text.toUpperCase().trim()\n}\n')
+  const r = run([plain, '--json'], { cwd: temp })
+  assert.equal(r.code, 0, r.err)
+  assert.equal(JSON.parse(r.out).flocks.length, 1)
+})
+test('says so when there is nothing to find', () => {
+  const lonely = join(temp, 'lonely')
+  mkdirSync(lonely)
+  writeFileSync(join(lonely, 'README.md'), '# Hello\n')
+  assert.match(run([lonely]).out, /no function that can be asked/)
+  writeFileSync(join(lonely, 'a.js'), 'export const twice = (n) => n * 2\n')
+  assert.match(run([lonely]).out, /No two of them do the same/)
+})
+test('wrong use gives one clear line, no stack trace', () => {
+  for (const args of [
+    ['nonsense'],
+    ['find'],
+    ['find', 'x'],
+    ['same', 'clip'],
+    ['same', 'clip', 'nobody'],
+    ['check', 'missing.ts'],
+    ['show'],
+    ['show', 'nobody'],
+    ['diff', 'no-such-branch'],
+    ['--nonsense'],
+  ]) {
+    const r = run(args)
+    assert.equal(r.code, 1, args.join(' '))
+    assert.ok(r.err.trim(), args.join(' '))
+    assert.doesNotMatch(r.out + r.err, /\n\s+at .*:\d+:\d+/, args.join(' '))
+  }
+  assert.equal(run(['--help']).code, 0)
+  assert.match(run(['--version']).out, /^\d+\.\d+\.\d+/)
+})

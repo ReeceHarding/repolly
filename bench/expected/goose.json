@@ -1,0 +1,83 @@
+{
+ "flocks": [
+  [
+   "isRecord ui/desktop/src/acp/adapter/shared.ts:170",
+   "isRecord ui/desktop/src/acp/capabilities.ts:60",
+   "isRecord ui/desktop/src/acp/errors.ts:93",
+   "isRecord ui/desktop/src/acp/recipe.ts:26",
+   "isRecord ui/desktop/src/acp/schedules.ts:29",
+   "isRecord ui/desktop/src/utils/conversionUtils.ts:39"
+  ],
+  [
+   "formatBytes ui/desktop/src/components/onboarding/LocalModelPicker.tsx:91",
+   "formatBytes ui/desktop/src/components/settings/dictation/LocalModelManager.tsx:62",
+   "formatBytes ui/desktop/src/components/settings/localInference/LocalInferenceSettings.tsx:154"
+  ],
+  [
+   "availableToolsConfig ui/desktop/src/components/settings/extensions/utils.ts:142",
+   "availableToolsProps ui/desktop/src/components/recipes/shared/RecipeExtensionSelector.tsx:41"
+  ],
+  [
+   "availableToolsOrUndefined ui/desktop/src/acp/extensions.ts:28",
+   "availableToolsOrUndefined ui/desktop/src/components/settings/extensions/utils.ts:138"
+  ],
+  [
+   "elicitationRequestKey ui/desktop/src/acp/elicitationRequests.ts:126",
+   "permissionRequestKey ui/desktop/src/acp/permissionRequests.ts:127"
+  ],
+  [
+   "errorMessage ui/desktop/src/gooseServe.ts:272",
+   "errorText ui/desktop/src/remoteBackends.ts:174"
+  ],
+  [
+   "extractToolName ui/desktop/src/utils/toolIconMapping.tsx:105",
+   "getToolName ui/desktop/src/components/ToolCallWithResponse.tsx:498"
+  ],
+  [
+   "getSessionActivityTime ui/desktop/src/utils/projectSessions.ts:10",
+   "sessionActivityAt ui/desktop/src/utils/dateUtils.ts:9"
+  ],
+  [
+   "isJsonRecord ui/desktop/src/components/SessionActionsHeader.tsx:175",
+   "isRecord ui/desktop/src/acp/mcp-apps.ts:22"
+  ],
+  [
+   "nameToKey ui/desktop/src/components/settings/extensions/utils.ts:13",
+   "normalizeExtensionName ui/desktop/src/components/settings/extensions/subcomponents/ExtensionList.tsx:140"
+  ],
+  [
+   "powershellQuote ui/desktop/src/utils/githubUpdater.ts:68",
+   "quote ui/desktop/scripts/sign-windows-installer.js:25"
+  ],
+  [
+   "yamlString ui/desktop/scripts/generate-mac-update-manifest.js:62",
+   "yamlString ui/desktop/scripts/generate-windows-update-manifest.js:53"
+  ]
+ ],
+ "drifted": [
+  [
+   "appendErrorTail ui/desktop/src/gooseServe.ts:125",
+   "appendTail ui/desktop/src/startupDiagnostics.ts:39"
+  ],
+  [
+   "clamp ui/desktop/src/components/ImagePreview.tsx:33",
+   "clamp ui/desktop/src/components/McpApps/PipWindow.tsx:123"
+  ],
+  [
+   "errorMessage ui/desktop/src/gooseServe.ts:272",
+   "errorMessage ui/desktop/src/utils/conversionUtils.ts:15"
+  ],
+  [
+   "extractCommand ui/desktop/src/components/ExtensionInstallModal.tsx:137",
+   "extractCommand ui/desktop/src/components/settings/extensions/utils.ts:334"
+  ],
+  [
+   "formatBytes ui/desktop/src/components/onboarding/LocalModelPicker.tsx:91",
+   "formatBytes ui/desktop/src/components/settings/localInference/HuggingFaceModelSearch.tsx:75"
+  ],
+  [
+   "isRecord ui/desktop/src/acp/adapter/shared.ts:170",
+   "isRecord ui/desktop/src/acp/mcp-apps.ts:22"
+  ]
+ ]
+}

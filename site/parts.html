@@ -1,0 +1,146 @@
+<!--PART:HERO-->
+<style>
+.hero{padding-block:clamp(24px,4vw,56px) 0;display:grid;gap:18px}
+.hero nav{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;font-weight:700}
+.hero nav a{min-height:44px;display:inline-flex;align-items:center}
+.hero .cmd{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.hero .cmd code{display:flex;align-items:center;min-height:52px;padding:8px 20px;background:var(--ink);color:var(--sky);border-radius:8px;font-size:20px;font-weight:700}
+.hero .cmd button{min-height:52px}
+#repos{display:flex;flex-wrap:wrap;gap:8px;padding-top:14px}
+#repos button{min-height:44px;padding:8px 14px;border:2px solid currentColor;border-radius:999px;background:none;font-weight:700}
+#repos button[aria-pressed=true]{background:var(--ink);color:var(--sky);border-color:var(--ink)}
+@media(max-width:600px){#repos{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}#repos button{flex:none}}
+#title{padding-top:clamp(20px,3vw,32px)!important}#title .top #repo{display:none}#title #snap{display:none}#title .top{display:none}
+#title p{font-size:17px}
+</style>
+<div class="in hero">
+<nav><span>repolly</span><a href="https://github.com/datonefeed/repolly">GitHub</a></nav>
+<h1>This function already exists</h1>
+<p>repolly runs the functions in your JavaScript or TypeScript repo and compares their answers. It finds the ones that were written twice, the copies that no longer agree, and the answers your last change changed.</p>
+<div class="cmd"><code>npx repolly</code><button class="press" id="copy" type="button">Copy</button></div>
+<p>Here is what it finds in projects you may know:</p>
+<div id="repos" role="group" aria-label="Pick a project"></div>
+</div>
+<!--PART:ASK-->
+<section id="ask">
+<style>
+#ask{background:var(--drift);color:#fff;border-top:3px solid var(--ink)}
+#ask .in{padding-block:clamp(32px,5vw,64px);display:grid;gap:18px}
+#ask p{color:var(--softdrift)}
+#ask :focus-visible{outline-color:#ffc81a}
+#jobs{display:flex;flex-wrap:wrap;gap:8px}
+#jobs button{min-height:44px;padding:8px 14px;border:2px solid #ffffff66;border-radius:999px;background:none;color:#fff;font-weight:700}
+#jobs button[aria-pressed=true]{background:#ffc81a;color:#1e1407;border-color:#ffc81a}
+#ask form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+#ask label{display:grid;gap:4px;font-weight:700;flex:1 1 260px;max-width:460px;align-items:start}
+#ask input{height:auto;width:100%;min-height:52px;padding:8px 14px;border:0;border-radius:8px;background:#fff;color:#1e1407;font:700 20px "JetBrains Mono",monospace}
+#pre{display:flex;flex-wrap:wrap;gap:8px}
+#pre button{min-height:44px;padding:6px 12px;border:0;border-radius:8px;background:#ffffff24;color:#fff;font:400 15px "JetBrains Mono",monospace}
+#ask #verdict{font-family:"Dela Gothic One","Arial Black",sans-serif;font-size:clamp(20px,3.2vw,30px);line-height:1.2;color:#fff;max-width:none}
+#row{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}@media(max-width:600px){#row{grid-template-columns:repeat(auto-fill,minmax(108px,1fr))}}
+.v{display:grid;grid-row:span 3;grid-template-rows:subgrid;justify-items:center;text-align:center}
+.say{align-self:end;position:relative;background:#fff;color:#1e1407;border-radius:12px;padding:8px 10px;margin:0 6px 12px;font:700 15px/1.35 "JetBrains Mono",monospace;font-variant-ligatures:none;overflow-wrap:anywhere;white-space:pre-wrap;max-width:calc(100% - 12px);min-width:66px}
+.say::after{content:"";position:absolute;left:58%;top:100%;border:8px solid transparent;border-top-color:#fff;border-bottom:0}
+.v svg{width:84px;height:110px;display:block}
+.who{width:100%;border-top:9px solid #6d3f1c;padding:8px 6px 30px;font-size:13px;line-height:1.35;color:var(--softdrift);overflow-wrap:anywhere}
+.who code{display:block;color:#fff;font-weight:700}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="polly" viewBox="0 0 100 131">
+<path d="M37 84 28 131h9l7-22-2 22h9l10-41z" fill="var(--t)"/>
+<path d="M54 14C32 16 22 40 25 68c2 22 17 36 31 31 17-7 22-31 18-55C71 24 66 13 54 14z" fill="var(--c)"/>
+<path d="M33 42c-10 14-11 40 3 60 12-8 20-26 17-46-3-14-13-20-20-14z" fill="var(--t)"/>
+<path d="M30 74c1 10 3 19 7 27 5-4 9-9 12-16-7-1-14-5-19-11z" fill="var(--w)"/>
+<path d="M60 11c12 0 20 8 20 19S72 49 61 49 44 41 44 30s6-19 16-19z" fill="var(--c)"/>
+<path d="M68 19c7 0 11 5 11 11s-5 11-12 11-10-5-10-11 4-11 11-11z" fill="#fff"/>
+<circle cx="67" cy="27" r="3.4" fill="#17110a"/><circle cx="68.2" cy="25.8" r="1.1" fill="#fff"/>
+<path d="M76 20c12 0 16 14 7 27-1-7-6-8-9-13z" fill="#2a221b"/>
+<path d="M50 97v9m9-10v9" stroke="#2a221b" stroke-width="4" stroke-linecap="round"/>
+</symbol></svg>
+<div class="in">
+<h2>Ask one question, hear them all</h2>
+<p>These functions in Cline are meant for the same job. Their real code runs right here on this page. Parrots of one colour give the same answer.</p>
+<div id="jobs" role="group" aria-label="Pick a job"></div>
+<form id="qf"><label><span id="ql"></span><input id="q" autocomplete="off" spellcheck="false"></label><div id="pre"></div></form>
+<p id="verdict" aria-live="polite"></p>
+<div id="row"></div>
+</div>
+</section>
+<!--PART:TABLE-->
+<section id="table">
+<style>
+#table{background:var(--page)}
+#table .in{padding-block:clamp(32px,5vw,64px);display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){#table .in{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.bars{display:grid;gap:7px;margin-top:18px}
+.bars span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bars div{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.bars i{display:block;height:22px;background:var(--hot);min-width:2px;border-radius:2px}
+.bars span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bars.n i{background:light-dark(#1b44b5,#6fa8ff)}
+#table p{margin-top:12px}
+</style>
+<div class="in">
+<div><h2 id="yard"></h2>
+<p>How many of the functions that ran are copies of another one in the same project. These are good projects. Yours probably looks the same.</p>
+<div class="bars" id="b1"></div></div>
+<div><h2>Written most often</h2>
+<p>Functions that are part of a flock, by name, in all of these projects together.</p>
+<div class="bars n" id="b2"></div></div>
+</div>
+</section>
+<!--PART:SCRIPT-->
+// ---------- the website: more than one project, and functions to talk to ----------
+const LIVE = /*LIVE*/[]
+const ALL = /*ALL*/[]
+const JOBS = {
+  slug: { t: 'Name to slug', l: 'Type a name', v: 'Đà Nẵng', p: ['Đà Nẵng', 'O\'Brien & Sons', 'C++', '李小龙'], a: (s) => [s] },
+  token: { t: 'Token count', l: 'Type a number of tokens', v: '999999', p: ['999999', '1047527', '1500', '950'], a: (s) => [Number(s)], n: 1 },
+  time: { t: 'Duration', l: 'Type a number of milliseconds', v: '5400000', p: ['5400000', '59999', '3600000', '900'], a: (s) => [Number(s)], n: 1 },
+  cost: { t: 'Price', l: 'Type an amount in dollars', v: '-1', p: ['-1', '1234567', '0.004', '1.5'], a: (s) => [Number(s)], n: 1 },
+  cut: { t: 'Cut to 10 characters', l: 'Type some text', v: '👨‍👩‍👧‍👦 Family', p: ['👨‍👩‍👧‍👦 Family', 'Hello world', 'Merry Christmas'], a: (s) => [s, 10] },
+}
+const PLUME = [['#ffc81a', '#1f56d8', '#fff1b8'], ['#f0364a', '#a81226', '#ffc81a'], ['#ffffff', '#b9c6e6', '#f0364a'], ['#2fc27c', '#12804c', '#ffc81a'], ['#ff8a1e', '#b9530a', '#ffe08a'], ['#8fd0ff', '#3b86c8', '#ffffff'], ['#ff9cc2', '#c94f83', '#ffffff'], ['#c7b3ff', '#7d62cf', '#ffc81a'], ['#c8e84a', '#7f9d14', '#ffffff'], ['#d9a066', '#8c5a27', '#fff1b8'], ['#7fe3d6', '#2a9a8b', '#ffffff']]
+for (const f of LIVE) try { f.fn = new Function(f.js + '\nreturn ' + f.name)() } catch {}
+let job
+const CLINE = ALL.find((r) => r.id === 'cline')
+const parrot = ([c, t, w]) => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('aria-hidden', 'true'); s.style.cssText = `--c:${c};--t:${t};--w:${w}`; const u = document.createElementNS('http://www.w3.org/2000/svg', 'use'); u.setAttribute('href', '#polly'); s.append(u); return s }
+const hear = () => {
+  const j = JOBS[job], raw = $('q').value, list = LIVE.filter((f) => f.k === job && f.fn)
+  if (j.n && (raw.trim() === '' || Number.isNaN(Number(raw)))) { $('verdict').textContent = 'This one needs a number.'; return }
+  const said = Map.groupBy(list, (f) => { try { return String(f.fn(...j.a(raw))) } catch (e) { return 'throws ' + e.message } })
+  const groups = [...said].sort((a, b) => b[1].length - a[1].length)
+  $('verdict').textContent = groups.length === 1 ? `${list.length} functions, one answer.` : `${list.length} functions, ${groups.length} different answers.`
+  // On a phone one parrot speaks for everybody who says the same.
+  const small = matchMedia('(max-width:600px)').matches
+  $('row').replaceChildren(...groups.flatMap(([a, fs], i) => (small ? fs.slice(0, 1) : fs).map((f) => el('div', { className: 'v' }, el('div', { className: 'say', textContent: a === '' ? '(silence)' : a.toWellFormed?.() ?? a }), parrot(PLUME[i % PLUME.length]), el('div', { className: 'who' }, el('code', { textContent: f.name }), el('a', { href: `https://github.com/cline/cline/blob/${CLINE?.sha ?? 'main'}/${f.file}#L${f.line}`, textContent: f.file.split('/').slice(-2).join('/') }), small && fs.length > 1 && el('div', { textContent: `and ${fs.length - 1} more` }))))))
+}
+const setJob = (k) => {
+  job = k
+  const j = JOBS[k]
+  $('ql').textContent = j.l; $('q').value = j.v; $('q').inputMode = j.n ? 'decimal' : 'text'
+  $('pre').replaceChildren(...j.p.map((p) => el('button', { type: 'button', textContent: p, onclick: () => { $('q').value = p; hear() } })))
+  for (const b of $('jobs').children) b.setAttribute('aria-pressed', b.dataset.k === k)
+  hear()
+}
+$('jobs').append(...Object.entries(JOBS).map(([k, j]) => { const b = el('button', { type: 'button', textContent: j.t, onclick: () => setJob(k) }); b.dataset.k = k; return b }))
+$('q').oninput = hear
+$('qf').onsubmit = (e) => { e.preventDefault(); hear() }
+setJob('slug')
+
+$('copy').onclick = async () => { try { await navigator.clipboard.writeText('npx repolly'); $('copy').textContent = 'Copied' } catch { $('copy').textContent = 'Press Ctrl+C' } setTimeout(() => ($('copy').textContent = 'Copy'), 1600) }
+const loaded = new Map()
+const project = async (r) => {
+  for (const b of $('repos').children) b.setAttribute('aria-pressed', b.textContent === r.name)
+  if (!loaded.has(r.id)) loaded.set(r.id, fetch(`data/${r.id}.json`).then((x) => { if (!x.ok) throw new Error(x.status); return x.json() }))
+  try {
+    start({ ...(await loaded.get(r.id)), name: r.name })
+    document.title = 'repolly: this function already exists'
+    $('head').textContent = `${num(D.copies)} functions in ${r.name} already existed`
+  } catch { loaded.delete(r.id); $('head').textContent = `Could not load ${r.name}`; $('lead').textContent = 'Everything else on this page works.' }
+}
+$('repos').append(...ALL.filter((r) => r.copies).map((r) => el('button', { type: 'button', textContent: r.name, onclick: () => project(r) })))
+const bars = (box, rows, text) => { const top = Math.max(...rows.map((r) => r[1])); box.append(...rows.map(([name, n, extra]) => el('div', {}, el('span', { textContent: name }), Object.assign(el('i'), { style: `width:${(100 * n) / top}%` }), el('span', { textContent: text(n, extra) })))) }
+$('yard').textContent = `${ALL.length} projects, one yardstick`
+bars($('b1'), ALL.filter((r) => r.ran >= 200).map((r) => [r.name, (100 * r.copies) / r.ran, r.copies]).sort((a, b) => b[1] - a[1]), (n, copies) => `${n.toFixed(1)}%, ${num(copies)}`)
+bars($('b2'), /*NAMES*/[], (n, repos) => `${num(n)}, ${many(repos, 'project')}`)
+if (ALL.length) project(ALL[0])

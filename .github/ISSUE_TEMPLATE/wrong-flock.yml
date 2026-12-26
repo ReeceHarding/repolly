@@ -1,0 +1,21 @@
+name: Two functions were called the same, but they are not
+description: The worst kind of bug here. Thank you for telling us.
+labels: [wrong flock]
+body:
+  - type: textarea
+    id: code
+    attributes:
+      label: The two functions
+      description: Paste both, with the helpers they use. Rename things if you have to.
+      render: ts
+    validations: { required: true }
+  - type: textarea
+    id: question
+    attributes:
+      label: An input for which they differ, and what each one gives
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: repolly --version, node --version, operating system
+    validations: { required: true }

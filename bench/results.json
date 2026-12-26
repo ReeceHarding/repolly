@@ -1,0 +1,38 @@
+{
+  "typescript-sdk": {
+    "files": 315,
+    "named": 955,
+    "askable": 669,
+    "ran": 514,
+    "asked": 550978,
+    "copies": 22,
+    "flocks": 9,
+    "reworded": 4,
+    "drifted": 1,
+    "seconds": 9
+  },
+  "goose": {
+    "files": 520,
+    "named": 1420,
+    "askable": 778,
+    "ran": 469,
+    "asked": 334861,
+    "copies": 17,
+    "flocks": 12,
+    "reworded": 6,
+    "drifted": 6,
+    "seconds": 8
+  },
+  "excalidraw": {
+    "files": 625,
+    "named": 2245,
+    "askable": 1113,
+    "ran": 898,
+    "asked": 159906,
+    "copies": 18,
+    "flocks": 16,
+    "reworded": 14,
+    "drifted": 2,
+    "seconds": 14
+  }
+}

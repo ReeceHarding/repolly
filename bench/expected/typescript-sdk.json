@@ -1,0 +1,59 @@
+{
+ "flocks": [
+  [
+   "isJsonObject packages/core-internal/src/shared/elicitation.ts:25",
+   "isObject packages/server/src/ext/events/registry.ts:46",
+   "isPlainObject packages/client/src/ext/skills/verify.ts:1",
+   "isPlainObject packages/core-internal/src/shared/clientCapabilityRequirements.ts:52",
+   "isPlainObject packages/core-internal/src/shared/envelope.ts:32",
+   "isPlainObject packages/core-internal/src/shared/inboundClassification.ts:665",
+   "isPlainObject packages/core-internal/src/shared/inputRequiredEngine.ts:29",
+   "isPlainObject packages/core-internal/src/shared/protocol.ts:2391",
+   "isPlainObject packages/core-internal/src/wire/rev2025-11-25/codec.ts:39",
+   "isPlainObject packages/core-internal/src/wire/rev2026-07-28/codec.ts:47",
+   "isPlainObject packages/core-internal/src/wire/rev2026-07-28/encodeContract.ts:120",
+   "isRecord packages/server/src/ext/tasks/tasksExtension.ts:95"
+  ],
+  [
+   "describeError packages/client/src/client/probeClassifier.ts:344",
+   "errorText packages/server/src/ext/skills/catalogBuild.ts:67",
+   "errorText packages/server/src/ext/skills/catalogSource.ts:14",
+   "messageOf packages/client/src/ext/events/recovery.ts:123"
+  ],
+  [
+   "toError packages/server/src/ext/events/webhookEngine.ts:287",
+   "toError packages/server/src/server/createMcpHandler.ts:303",
+   "toError packages/server/src/server/serveStdio.ts:842"
+  ],
+  [
+   "comparableResource packages/server-legacy/src/auth/middleware/bearerAuth.ts:32",
+   "comparableResource packages/server/src/server/middleware/bearerAuth.ts:86"
+  ],
+  [
+   "constantTimeTagEqual packages/server/src/server/requestStateCodec.ts:93",
+   "timingSafeEqualString packages/core-internal/src/ext/events/webhookSignature.ts:90"
+  ],
+  [
+   "echoableRequestId packages/middleware/node/src/toNodeHandler.ts:380",
+   "echoableRequestId packages/server/src/server/createMcpHandler.ts:276"
+  ],
+  [
+   "hasRequestMethod2026 packages/core-internal/src/wire/rev2026-07-28/registry.ts:70",
+   "hasResultMethod2026 packages/core-internal/src/wire/rev2026-07-28/registry.ts:80"
+  ],
+  [
+   "resolveMaxRequestBodySize packages/middleware/node/src/toNodeHandler.ts:44",
+   "resolveMaxRequestBodySize packages/server/src/server/requestBody.ts:17"
+  ],
+  [
+   "sameResource packages/server-legacy/src/auth/middleware/bearerAuth.ts:39",
+   "sameResource packages/server/src/server/middleware/bearerAuth.ts:93"
+  ]
+ ],
+ "drifted": [
+  [
+   "getOAuthProtectedResourceMetadataUrl packages/server-legacy/src/auth/router.ts:249",
+   "getOAuthProtectedResourceMetadataUrl packages/server/src/server/middleware/oauthMetadata.ts:91"
+  ]
+ ]
+}

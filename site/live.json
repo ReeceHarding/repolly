@@ -1,0 +1,352 @@
+[
+ {
+  "k": "token",
+  "name": "formatTokenCount",
+  "file": "apps/cli/src/tui/components/model-selector/model-selector.tsx",
+  "line": 49,
+  "js": "function formatTokenCount(tokens) {\n    if (tokens >= 1_000_000)\n        return `${(tokens / 1_000_000).toFixed(tokens % 1_000_000 === 0 ? 0 : 1)}M`;\n    if (tokens >= 1_000)\n        return `${Math.round(tokens / 1_000)}K`;\n    return String(tokens);\n}"
+ },
+ {
+  "k": "token",
+  "name": "formatTokenCount",
+  "file": "apps/cli/src/tui/utils/compaction-status.ts",
+  "line": 53,
+  "js": "function formatTokenCount(count) {\n    if (count < 1_000) {\n        return `${count}`;\n    }\n    if (count < 1_000_000) {\n        return `${(count / 1_000).toFixed(1).replace(/\\.0$/, \"\")}k`;\n    }\n    return `${(count / 1_000_000).toFixed(1).replace(/\\.0$/, \"\")}M`;\n}"
+ },
+ {
+  "k": "token",
+  "name": "formatTokenCount",
+  "file": "apps/vscode/webview-ui/src/components/chat/CompactionRow.tsx",
+  "line": 6,
+  "js": "function formatTokenCount(count) {\n    if (count < 1_000) {\n        return `${count}`;\n    }\n    if (count < 1_000_000) {\n        return `${(count / 1_000).toFixed(1).replace(/\\.0$/, \"\")}k`;\n    }\n    return `${(count / 1_000_000).toFixed(1).replace(/\\.0$/, \"\")}M`;\n}"
+ },
+ {
+  "k": "token",
+  "name": "formatCompactNumber",
+  "file": "apps/cline-hub/src/webview/src/App.tsx",
+  "line": 285,
+  "js": "function formatCompactNumber(value) {\n    if (typeof value !== \"number\" || !Number.isFinite(value))\n        return undefined;\n    return new Intl.NumberFormat(undefined, {\n        notation: \"compact\",\n        maximumFractionDigits: 1,\n    }).format(value);\n}"
+ },
+ {
+  "k": "token",
+  "name": "formatCount",
+  "file": "apps/vscode/webview-ui/src/components/chat/SubagentStatusRow.tsx",
+  "line": 56,
+  "js": "const formatCount = (value) => {\n    if (!Number.isFinite(value)) {\n        return \"0\";\n    }\n    return Intl.NumberFormat(\"en-US\").format(value || 0);\n};"
+ },
+ {
+  "k": "token",
+  "name": "formatCompactContext",
+  "file": "apps/vscode/webview-ui/src/components/settings/common/ModelInfoView.tsx",
+  "line": 118,
+  "js": "const formatCompactContext = (contextWindow) => {\n    if (!contextWindow) {\n        return \"N/A\";\n    }\n    if (contextWindow >= 1_000_000) {\n        return `${(contextWindow / 1_000_000).toFixed(contextWindow % 1_000_000 === 0 ? 0 : 1)}M`;\n    }\n    return `${Math.round(contextWindow / 1000)}K`;\n};"
+ },
+ {
+  "k": "token",
+  "name": "formatLargeNumber",
+  "file": "apps/vscode/webview-ui/src/utils/format.ts",
+  "line": 3,
+  "js": "function formatLargeNumber(num) {\n    if (num >= 1e9) {\n        return (num / 1e9).toFixed(1) + \"b\";\n    }\n    if (num >= 1e6) {\n        return (num / 1e6).toFixed(1) + \"m\";\n    }\n    if (num >= 1e3) {\n        return (num / 1e3).toFixed(1) + \"k\";\n    }\n    return num.toString();\n}"
+ },
+ {
+  "k": "token",
+  "name": "formatCompactTokens",
+  "file": "sdk/packages/ui/components/agent-context-usage.tsx",
+  "line": 169,
+  "js": "function formatCompactUnit(value) {\n    return value.toFixed(1).replace(/\\.0$/, \"\");\n}\nfunction formatCompactTokens(value) {\n    if (value >= 1_000_000) {\n        return `${(value / 1_000_000).toFixed(1)}M`;\n    }\n    if (value >= 1_000) {\n        return `${formatCompactUnit(value / 1_000)}k`;\n    }\n    return value.toLocaleString();\n}"
+ },
+ {
+  "k": "time",
+  "name": "formatUptime",
+  "file": "apps/cline-hub/src/server/utils.ts",
+  "line": 83,
+  "js": "function formatUptime(ms) {\n    const total = Math.max(0, Math.floor(ms / 1000));\n    const d = Math.floor(total / 86_400);\n    const h = Math.floor((total % 86_400) / 3_600);\n    const m = Math.floor((total % 3_600) / 60);\n    const s = total % 60;\n    if (d > 0)\n        return `${d}d ${h}h`;\n    if (h > 0)\n        return `${h}h ${m}m`;\n    if (m > 0)\n        return `${m}m ${s}s`;\n    return `${s}s`;\n}"
+ },
+ {
+  "k": "time",
+  "name": "formatUptime",
+  "file": "sdk/packages/shared/src/parse/time.ts",
+  "line": 23,
+  "js": "function formatUptime(ms) {\n    const totalSeconds = Math.max(0, Math.floor(ms / 1000));\n    const days = Math.floor(totalSeconds / 86_400);\n    const hours = Math.floor((totalSeconds % 86_400) / 3_600);\n    const minutes = Math.floor((totalSeconds % 3_600) / 60);\n    const seconds = totalSeconds % 60;\n    if (days > 0) {\n        return `${days}d ${hours}h`;\n    }\n    if (hours > 0) {\n        return `${hours}h ${minutes}m`;\n    }\n    if (minutes > 0) {\n        return `${minutes}m ${seconds}s`;\n    }\n    return `${seconds}s`;\n}"
+ },
+ {
+  "k": "time",
+  "name": "formatDuration",
+  "file": "apps/cline-hub/src/webview/src/components/ai-elements/test-results.tsx",
+  "line": 36,
+  "js": "const formatDuration = (ms) => {\n    if (ms < 1000) {\n        return `${ms}ms`;\n    }\n    return `${(ms / 1000).toFixed(2)}s`;\n};"
+ },
+ {
+  "k": "time",
+  "name": "formatDuration",
+  "file": "sdk/packages/core/src/cron/reports/cron-report-writer.ts",
+  "line": 107,
+  "js": "function formatDuration(ms) {\n    if (ms < 1000)\n        return `${ms}ms`;\n    const seconds = ms / 1000;\n    if (seconds < 60)\n        return `${seconds.toFixed(1)}s`;\n    const roundedSeconds = Math.round(seconds);\n    const minutes = Math.floor(roundedSeconds / 60);\n    const rest = roundedSeconds % 60;\n    return `${minutes}m ${rest}s`;\n}"
+ },
+ {
+  "k": "time",
+  "name": "formatWorkDuration",
+  "file": "sdk/packages/ui/components/agent-chat/index.tsx",
+  "line": 838,
+  "js": "function formatWorkDuration(durationMilliseconds) {\n    const totalSeconds = Math.max(1, Math.round(durationMilliseconds / 1000));\n    const hours = Math.floor(totalSeconds / 3600);\n    const minutes = Math.floor((totalSeconds % 3600) / 60);\n    const seconds = totalSeconds % 60;\n    if (hours > 0)\n        return minutes > 0 ? `${hours}h ${minutes}m` : `${hours}h`;\n    if (minutes > 0)\n        return seconds > 0 ? `${minutes}m ${seconds}s` : `${minutes}m`;\n    return `${seconds}s`;\n}"
+ },
+ {
+  "k": "cost",
+  "name": "formatCost",
+  "file": "apps/cli/src/tui/components/status-bar.tsx",
+  "line": 43,
+  "js": "function formatCost(cost) {\n    return `$${cost.toFixed(2)}`;\n}"
+ },
+ {
+  "k": "cost",
+  "name": "formatCost",
+  "file": "apps/cline-hub/src/webview/src/App.tsx",
+  "line": 293,
+  "js": "function formatCost(value) {\n    if (typeof value !== \"number\" || !Number.isFinite(value))\n        return undefined;\n    return new Intl.NumberFormat(undefined, {\n        style: \"currency\",\n        currency: \"USD\",\n        minimumFractionDigits: value > 0 && value < 0.01 ? 4 : 2,\n        maximumFractionDigits: value > 0 && value < 0.01 ? 4 : 2,\n    }).format(value);\n}"
+ },
+ {
+  "k": "cost",
+  "name": "formatCost",
+  "file": "apps/vscode/webview-ui/src/components/chat/SubagentStatusRow.tsx",
+  "line": 64,
+  "js": "const formatCost = (value) => {\n    const normalized = Number.isFinite(value) ? Math.max(0, value || 0) : 0;\n    const maximumFractionDigits = normalized >= 0.01 ? 2 : 4;\n    return Intl.NumberFormat(\"en-US\", {\n        style: \"currency\",\n        currency: \"USD\",\n        minimumFractionDigits: 2,\n        maximumFractionDigits,\n    }).format(normalized);\n};"
+ },
+ {
+  "k": "cost",
+  "name": "formatPrice",
+  "file": "apps/vscode/webview-ui/src/components/settings/utils/pricingUtils.ts",
+  "line": 6,
+  "js": "const formatPrice = (price) => {\n    return new Intl.NumberFormat(\"en-US\", {\n        style: \"currency\",\n        currency: \"USD\",\n        minimumFractionDigits: 2,\n        maximumFractionDigits: 2,\n    }).format(price);\n};"
+ },
+ {
+  "k": "cut",
+  "name": "truncateEnd",
+  "file": "apps/cli/src/tui/components/autocomplete-dropdown.tsx",
+  "line": 108,
+  "js": "function truncateEnd(str, max) {\n    if (str.length <= max)\n        return str;\n    return `${str.slice(0, max - 1)}\\u2026`;\n}"
+ },
+ {
+  "k": "cut",
+  "name": "truncateEnd",
+  "file": "apps/cli/src/tui/components/status-bar.tsx",
+  "line": 138,
+  "js": "function truncateEnd(text, max) {\n    return text.length > max ? `${text.slice(0, Math.max(0, max - 3))}...` : text;\n}"
+ },
+ {
+  "k": "cut",
+  "name": "truncate",
+  "file": "apps/cli/src/tui/components/dialogs/command-palette.tsx",
+  "line": 16,
+  "js": "function truncate(value, maxWidth) {\n    if (maxWidth <= 0)\n        return \"\";\n    if (value.length <= maxWidth)\n        return value;\n    if (maxWidth <= 3)\n        return value.slice(0, maxWidth);\n    return `${value.slice(0, maxWidth - 3)}...`;\n}"
+ },
+ {
+  "k": "cut",
+  "name": "truncate",
+  "file": "sdk/packages/ui/components/agent-chat/tool-summary/index.ts",
+  "line": 228,
+  "js": "function truncate(text, maxLen) {\n    const collapsed = text.replace(/\\s+/g, \" \").trim();\n    if (collapsed.length <= maxLen)\n        return collapsed;\n    return `${collapsed.slice(0, Math.max(1, maxLen - 1)).trimEnd()}…`;\n}"
+ },
+ {
+  "k": "cut",
+  "name": "truncateText",
+  "file": "sdk/packages/core/src/extensions/context/budget-projection/project.ts",
+  "line": 325,
+  "js": "function truncateText(text, maxChars) {\n    if (maxChars <= 0) {\n        return \"\";\n    }\n    if (text.length <= maxChars) {\n        return text;\n    }\n    if (maxChars <= 16) {\n        return text.slice(0, Math.max(1, maxChars));\n    }\n    const estimateMarker = `\\n...[truncated ${text.length - maxChars} chars]`;\n    const keep = Math.max(1, maxChars - estimateMarker.length);\n    const marker = `\\n...[truncated ${text.length - keep} chars]`;\n    return `${text.slice(0, keep)}${marker}`;\n}"
+ },
+ {
+  "k": "cut",
+  "name": "truncateText",
+  "file": "sdk/packages/core/src/extensions/context/compaction-shared.ts",
+  "line": 86,
+  "js": "function truncateText(text, limit) {\n    if (text.length <= limit) {\n        return text;\n    }\n    return `${text.slice(0, limit)}\\n...[truncated ${text.length - limit} chars]`;\n}"
+ },
+ {
+  "k": "cut",
+  "name": "truncateText",
+  "file": "sdk/packages/core/src/extensions/tools/team/team-tools.ts",
+  "line": 83,
+  "js": "function truncateText(value, maxLength) {\n    const normalized = value.replace(/\\s+/g, \" \").trim();\n    if (normalized.length <= maxLength) {\n        return normalized;\n    }\n    return `${normalized.slice(0, Math.max(0, maxLength - 3)).trimEnd()}...`;\n}"
+ },
+ {
+  "k": "cut",
+  "name": "truncateText",
+  "file": "sdk/packages/core/src/runtime/host/history.ts",
+  "line": 248,
+  "js": "function truncateText(text, limit) {\n    if (text.length <= limit) {\n        return text;\n    }\n    return `${text.slice(0, Math.max(0, limit - 3)).trimEnd()}...`;\n}"
+ },
+ {
+  "k": "cut",
+  "name": "truncateStr",
+  "file": "sdk/packages/shared/src/parse/string.ts",
+  "line": 12,
+  "js": "function truncateStr(str, maxLen) {\n    if (str.length <= maxLen)\n        return str;\n    return `${str.slice(0, maxLen - 1)}…`;\n}"
+ },
+ {
+  "k": "cut",
+  "name": "truncateTelemetryString",
+  "file": "sdk/packages/shared/src/services/telemetry.ts",
+  "line": 439,
+  "js": "function truncateTelemetryString(value, limit) {\n    const normalizedLimit = Math.max(1, Math.floor(limit));\n    return value.length > normalizedLimit\n        ? value.substring(0, normalizedLimit)\n        : value;\n}"
+ },
+ {
+  "k": "cut",
+  "name": "capText",
+  "file": "sdk/packages/ui/components/agent-chat/tool-summary/index.ts",
+  "line": 270,
+  "js": "function capText(text, maxChars) {\n    if (text === undefined)\n        return undefined;\n    if (text.length <= maxChars)\n        return text;\n    return `${text.slice(0, maxChars)}\\n\\n[output truncated]`;\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeKey",
+  "file": "apps/cli/src/connectors/adapters/slack.ts",
+  "line": 91,
+  "js": "function sanitizeKey(value) {\n    return value.replace(/[^a-zA-Z0-9._-]+/g, \"_\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "normalize",
+  "file": "apps/cli/src/tui/components/dialogs/command-palette-items.ts",
+  "line": 148,
+  "js": "function normalize(value) {\n    return value\n        .toLowerCase()\n        .replace(/[+-]/g, \" \")\n        .replace(/[^a-z0-9/ ]/g, \"\")\n        .replace(/\\s+/g, \" \")\n        .trim();\n}"
+ },
+ {
+  "k": "slug",
+  "name": "normalize",
+  "file": "apps/cli/src/tui/components/model-selector/model-selector.tsx",
+  "line": 19,
+  "js": "function normalize(s) {\n    return s.replace(/[^a-z0-9.]/g, \"\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "normalize",
+  "file": "apps/cli/src/tui/components/searchable-list.tsx",
+  "line": 33,
+  "js": "function normalize(s) {\n    return s.replace(/[^a-z0-9.]/g, \"\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeSegment",
+  "file": "apps/cline-hub/src/server/marketplace.ts",
+  "line": 566,
+  "js": "function sanitizeSegment(value) {\n    const sanitized = value\n        .replace(/^@/, \"\")\n        .replace(/[^a-zA-Z0-9._-]+/g, \"-\")\n        .replace(/^-+|-+$/g, \"\")\n        .slice(0, 80);\n    return sanitized || \"plugin\";\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeSegment",
+  "file": "apps/vscode/src/core/controller/marketplace/marketplace-helpers.ts",
+  "line": 192,
+  "js": "function sanitizeSegment(value) {\n    const sanitized = value\n        .replace(/^@/, \"\")\n        .replace(/[^a-zA-Z0-9._-]+/g, \"-\")\n        .replace(/^-+|-+$/g, \"\")\n        .slice(0, 80);\n    return sanitized || \"plugin\";\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeSegment",
+  "file": "sdk/packages/shared/src/remote-config/materializer.ts",
+  "line": 13,
+  "js": "function sanitizeSegment(value) {\n    let result = \"\";\n    let pendingSeparator = false;\n    for (const char of value.trim().toLowerCase()) {\n        const code = char.charCodeAt(0);\n        const isAllowed = (code >= 97 && code <= 122) ||\n            (code >= 48 && code <= 57) ||\n            char === \".\" ||\n            char === \"_\" ||\n            char === \"-\";\n        if (isAllowed) {\n            if (pendingSeparator && result && result[result.length - 1] !== \"-\") {\n                result += \"-\";\n            }\n            pendingSeparator = false;\n            result += char;\n        }\n        else {\n            pendingSeparator = true;\n        }\n        if (result.length >= 80) {\n            break;\n        }\n    }\n    while (result.endsWith(\"-\")) {\n        result = result.slice(0, -1);\n    }\n    while (result.startsWith(\"-\")) {\n        result = result.slice(1);\n    }\n    return result || \"item\";\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeSkillSegment",
+  "file": "apps/cline-hub/src/server/marketplace.ts",
+  "line": 575,
+  "js": "function sanitizeSkillSegment(value) {\n    const sanitized = value\n        .toLowerCase()\n        .replace(/[^a-z0-9._]+/g, \"-\")\n        .replace(/^[.-]+|[.-]+$/g, \"\")\n        .slice(0, 255);\n    return sanitized || \"skill\";\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeSkillSegment",
+  "file": "sdk/packages/core/src/services/marketplace.ts",
+  "line": 81,
+  "js": "function trimSkillSegmentEdges(value) {\n    let start = 0;\n    let end = value.length;\n    while (start < end && (value[start] === \".\" || value[start] === \"-\")) {\n        start++;\n    }\n    while (end > start && (value[end - 1] === \".\" || value[end - 1] === \"-\")) {\n        end--;\n    }\n    return value.slice(start, end);\n}\nfunction sanitizeSkillSegment(value) {\n    const sanitized = trimSkillSegmentEdges(value.toLowerCase().replace(/[^a-z0-9._]+/g, \"-\")).slice(0, 255);\n    return sanitized || \"skill\";\n}"
+ },
+ {
+  "k": "slug",
+  "name": "normalizeMatchValue",
+  "file": "apps/cline-hub/src/server/marketplace.ts",
+  "line": 615,
+  "js": "function normalizeMatchValue(value) {\n    return (value ?? \"\")\n        .toLowerCase()\n        .replace(/[^a-z0-9]+/g, \"-\")\n        .replace(/^-+|-+$/g, \"\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "normalizeMatchValue",
+  "file": "apps/vscode/src/core/controller/marketplace/marketplace-helpers.ts",
+  "line": 136,
+  "js": "function normalizeMatchValue(value) {\n    return (value ?? \"\")\n        .toLowerCase()\n        .replace(/[^a-z0-9]+/g, \"-\")\n        .replace(/^-+|-+$/g, \"\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "normalizeMatchValue",
+  "file": "apps/vscode/webview-ui/src/components/marketplace/marketplaceMatch.ts",
+  "line": 11,
+  "js": "function normalizeMatchValue(value) {\n    return (value ?? \"\")\n        .toLowerCase()\n        .replace(/[^a-z0-9]+/g, \"-\")\n        .replace(/^-+|-+$/g, \"\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "tagId",
+  "file": "apps/vscode/webview-ui/src/components/marketplace/MarketplaceView.tsx",
+  "line": 138,
+  "js": "function tagId(label) {\n    return label\n        .toLowerCase()\n        .replace(/[^a-z0-9]+/g, \"-\")\n        .replace(/^-+|-+$/g, \"\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeRemoteSegment",
+  "file": "apps/vscode/src/sdk/slash-command-expansion.ts",
+  "line": 35,
+  "js": "function sanitizeRemoteSegment(value) {\n    let result = \"\";\n    let pendingSeparator = false;\n    for (const char of value.trim().toLowerCase()) {\n        const code = char.charCodeAt(0);\n        const isAllowed = (code >= 97 && code <= 122) || (code >= 48 && code <= 57) || char === \".\" || char === \"_\" || char === \"-\";\n        if (isAllowed) {\n            if (pendingSeparator && result && result[result.length - 1] !== \"-\") {\n                result += \"-\";\n            }\n            pendingSeparator = false;\n            result += char;\n        }\n        else {\n            pendingSeparator = true;\n        }\n        if (result.length >= 80) {\n            break;\n        }\n    }\n    while (result.endsWith(\"-\")) {\n        result = result.slice(0, -1);\n    }\n    while (result.startsWith(\"-\")) {\n        result = result.slice(1);\n    }\n    return result || \"item\";\n}"
+ },
+ {
+  "k": "slug",
+  "name": "normalizeRuntimeCommandName",
+  "file": "sdk/packages/core/src/extensions/config/runtime-commands.ts",
+  "line": 25,
+  "js": "function normalizeRuntimeCommandName(name) {\n    // Keep Unicode letters and numbers so configured names like \"发布\" stay\n    // typeable tokens (and keep resolving as they did before normalization\n    // existed); only whitespace and symbol runs collapse into hyphens.\n    return name\n        .trim()\n        .toLowerCase()\n        .replace(/\\s+/g, \"-\")\n        .replace(/[^\\p{L}\\p{N}_.:@-]+/gu, \"-\")\n        .replace(/-+/g, \"-\")\n        .replace(/^-/, \"\")\n        .replace(/-$/, \"\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeMcpToolNameCandidate",
+  "file": "sdk/packages/core/src/extensions/mcp/name-transform.ts",
+  "line": 16,
+  "js": "const INVALID_MCP_TOOL_NAME_CHARACTERS = /[^a-zA-Z0-9_-]+/g;\nfunction sanitizeMcpToolNameCandidate(value) {\n    return value.replace(INVALID_MCP_TOOL_NAME_CHARACTERS, \"_\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeAgentName",
+  "file": "sdk/packages/core/src/extensions/tools/team/configured-agent-tool.ts",
+  "line": 52,
+  "js": "function sanitizeAgentName(name) {\n    let result = \"\";\n    let lastWasUnderscore = true;\n    for (const char of name.trim().toLowerCase()) {\n        const code = char.charCodeAt(0);\n        const isAllowed = (code >= 97 && code <= 122) || (code >= 48 && code <= 57) || char === \"_\";\n        if (!isAllowed || char === \"_\") {\n            if (!lastWasUnderscore) {\n                result += \"_\";\n                lastWasUnderscore = true;\n            }\n            continue;\n        }\n        result += char;\n        lastWasUnderscore = false;\n    }\n    return lastWasUnderscore ? result.slice(0, -1) : result;\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeTeamName",
+  "file": "sdk/packages/core/src/extensions/tools/team/sanitize-team-name.ts",
+  "line": 5,
+  "js": "function sanitizeTeamName(name) {\n    const collapsed = name.toLowerCase().replace(/[^a-z0-9._-]+/g, \"-\");\n    // Index-based trim: `/^-+|-+$/` backtracks quadratically on long `-` runs.\n    let start = 0;\n    let end = collapsed.length;\n    while (start < end && collapsed[start] === \"-\")\n        start++;\n    while (end > start && collapsed[end - 1] === \"-\")\n        end--;\n    return collapsed.slice(start, end);\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeFileName",
+  "file": "sdk/packages/shared/src/parse/string.ts",
+  "line": 1,
+  "js": "function sanitizeFileName(value) {\n    return value.toLowerCase().replace(/[^\\w.-]+/g, \"_\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeSessionToken",
+  "file": "apps/cli/src/utils/helpers.ts",
+  "line": 11,
+  "js": "function sanitizeSessionToken(value) {\n    return value.replace(/[^a-zA-Z0-9._-]+/g, \"_\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "sanitizeSessionToken",
+  "file": "sdk/packages/core/src/session/models/session-graph.ts",
+  "line": 5,
+  "js": "function sanitizeSessionToken(value) {\n    return value.replace(/[^a-zA-Z0-9._-]+/g, \"_\");\n}"
+ },
+ {
+  "k": "slug",
+  "name": "slugifyDiagramName",
+  "file": "sdk/packages/ui/components/mermaid-diagram.ts",
+  "line": 39,
+  "js": "const MAX_DIAGRAM_SLUG_LENGTH = 64;\nfunction slugifyDiagramName(value, maxLength = MAX_DIAGRAM_SLUG_LENGTH) {\n    const slug = value\n        .normalize(\"NFKD\")\n        .replace(/[\\u0300-\\u036f]/g, \"\")\n        .toLowerCase()\n        .replace(/[^a-z0-9]+/g, \"-\")\n        .replace(/^-+|-+$/g, \"\");\n    if (slug.length <= maxLength)\n        return slug;\n    return slug.slice(0, maxLength).replace(/-+$/g, \"\");\n}"
+ }
+]

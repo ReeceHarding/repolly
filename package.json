@@ -1,0 +1,55 @@
+{
+  "name": "repolly",
+  "version": "0.1.0",
+  "description": "Runs the functions in your repo and compares their answers. Finds copies, copies that drifted apart, and what your last change really changed.",
+  "keywords": [
+    "duplicate code",
+    "duplicates",
+    "dead code",
+    "refactoring",
+    "typescript",
+    "javascript",
+    "claude code",
+    "claude skill",
+    "agent skill",
+    "ai agents",
+    "code review",
+    "behavior diff"
+  ],
+  "homepage": "https://github.com/datonefeed/repolly",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/datonefeed/repolly.git"
+  },
+  "bugs": "https://github.com/datonefeed/repolly/issues",
+  "license": "MIT",
+  "author": "Phạm Thành Đạt",
+  "type": "module",
+  "bin": {
+    "repolly": "bin/repolly.mjs"
+  },
+  "files": [
+    "bin",
+    "engine",
+    "lib",
+    "report"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test --test-reporter=spec \"test/*.test.mjs\"",
+    "test:luck": "node test/luck.mjs",
+    "bench": "node bench/run.mjs",
+    "bench:doubt": "node bench/doubt.mjs",
+    "bench:refactors": "node bench/refactors.mjs",
+    "bench:mutants": "node bench/mutants.mjs",
+    "format": "npx -y prettier@3 --no-config --no-semi --single-quote --print-width 110 --write \"{bin,engine,lib,bench,site,test,tools}/*.{mjs,cjs}\"",
+    "site": "node site/build.mjs",
+    "version": "node tools/version.mjs && git add plugin"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0"
+  }
+}
