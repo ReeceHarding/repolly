@@ -830,3 +830,168 @@ export function errorTextToo(data: unknown): string | undefined {
   const error = (entry as { error?: { message?: unknown } } | null | undefined)?.error
   return typeof error?.message === 'string' ? error.message : undefined
 }
+
+// Found by changing one small thing in the functions of Excalidraw, and looking whether anybody notices.
+const isDot = (p: unknown): p is [number, number] =>
+  Array.isArray(p) && p.length === 2 && typeof p[0] === 'number' && !isNaN(p[0]) && typeof p[1] === 'number' && !isNaN(p[1])
+const isDotLoose = (p: unknown): p is [number, number] =>
+  Array.isArray(p) && p.length === 2 && typeof p[1] === 'number' && !isNaN(p[0] as number) && !isNaN(p[1])
+export const isStroke = (v: unknown) => Array.isArray(v) && v.length === 2 && isDot(v[0]) && isDot(v[1])
+export const isStrokeAlso = (v: unknown) => Array.isArray(v) && v.length === 2 && v.every((p) => isDot(p))
+export const isStrokeLoose = (v: unknown) => Array.isArray(v) && v.length === 2 && isDot(v[0]) && isDotLoose(v[1])
+export const isStrokeAnyLength = (v: unknown) => Array.isArray(v) && v.length !== 1 && isDot(v[0]) && isDot(v[1])
+export const isFour = (b: unknown) =>
+  Array.isArray(b) && b.length === 4 && typeof b[0] === 'number' && typeof b[1] === 'number' && typeof b[2] === 'number' && typeof b[3] === 'number'
+export const isFourNearly = (b: unknown) =>
+  Array.isArray(b) && b.length === 4 && typeof b[0] === 'number' && typeof b[1] === 'number' && typeof b[3] === 'number'
+export const roundSix = (zoom: number) => Math.min(30, Math.max(0.1, Math.round(zoom * 1e6) / 1e6))
+export const roundSeven = (zoom: number) => Math.min(30, Math.max(0.1, Math.round(zoom * 1e7) / 1e7))
+export const isPhone = (width: number, height: number) => width <= 599 || (height < 500 && width < 1000)
+export const isPhoneToo = (width: number, height: number) => width <= 599 || (height <= 500 && width < 1000)
+export const fitsBytes = (value: number, bytes: number) => value <= Math.pow(2, 8 * bytes) - 1
+export const fitsBytesNearly = (value: number, bytes: number) => value <= Math.pow(2, 8 * bytes) - 2
+export const isPartOfCircle = (sweep: number) => sweep < 2 * Math.PI - 1e-4
+export const isPartOrAll = (sweep: number) => sweep < 2 * Math.PI + 1e-4
+const DIRECTIONS = new Set(['TB', 'TD', 'BT', 'LR', 'RL'])
+export const fixDirection = (line: string) =>
+  line.replace(/^(graph|flowchart)\s+(\w+)/i, (all, word: string, to: string) => (DIRECTIONS.has(to.toUpperCase()) ? `${word} ${to.toUpperCase()}` : all))
+export const keepDirection = (line: string) =>
+  line.replace(/^(graph|flowchart)\s+(\w+)/i, (all, word: string, to: string) => (DIRECTIONS.has(to.toUpperCase()) ? `${word} ${to}` : all))
+
+// And in the functions of Cline.
+export const trimmedOf = (meta: Record<string, unknown> | undefined, key: string): string | undefined => {
+  const value = meta?.[key]
+  return typeof value === 'string' && value.trim().length > 0 ? value.trim() : undefined
+}
+export const textOf = (meta: Record<string, unknown> | undefined, key: string): string | undefined => {
+  const value = meta?.[key]
+  return typeof value === 'string' && value.length > 0 ? value.trim() : undefined
+}
+type Policy = { enabled?: boolean; ask?: boolean }
+export const policyFor = (tool: string, all: Record<string, Policy> | undefined): Policy => ({ ...all?.['*'], ...all?.[tool] })
+export const policyOf = (tool: string, all: Record<string, Policy> | undefined): Policy => ({ ...all?.[tool] })
+export function isForBot(command: string, bot: string): boolean {
+  const wanted = bot.trim().toLowerCase()
+  return wanted !== '' && /^\/[^@\s]+@([a-z0-9_.-]+)$/i.exec(command)?.[1]?.toLowerCase() === wanted
+}
+export function isForLowerBot(command: string, bot: string): boolean {
+  const wanted = bot.trim().toLowerCase()
+  return wanted !== '' && /^\/[^@\s]+@([a-z0-9_.-]+)$/.exec(command)?.[1]?.toLowerCase() === wanted
+}
+export const isInBundle = (path: string) => path.trim().replace(/\\/g, '/').toLowerCase().startsWith('b:/~bun/')
+export const isInUnixBundle = (path: string) => path.trim().toLowerCase().startsWith('b:/~bun/')
+export function onlyLine(text: string): string | undefined {
+  const lines = text.trim().split('\n').filter((line) => line.trim().length > 0)
+  return lines.length === 1 ? lines[0] : undefined
+}
+export function onlyFullLine(text: string): string | undefined {
+  const lines = text.trim().split('\n').filter((line) => line.length > 0)
+  return lines.length === 1 ? lines[0] : undefined
+}
+
+// Found by reading: what a helper hands back is another place to look, two ways to round, and half a letter.
+type Captured = { type: string; data: Record<string, unknown> }
+const recordIn = (o: Record<string, unknown>, key: string): Record<string, unknown> | undefined => {
+  const value = o[key]
+  return typeof value === 'object' && value !== null && !Array.isArray(value) ? (value as Record<string, unknown>) : undefined
+}
+const stringIn = (o: Record<string, unknown>, key: string) => (typeof o[key] === 'string' && o[key] ? (o[key] as string) : undefined)
+export function requestOf(event: Captured): string | undefined {
+  const payload = recordIn(event.data, 'payload')
+  if (payload && typeof payload.requestId === 'string') return payload.requestId
+  return stringIn(event.data, 'requestId')
+}
+export function requestIn(event: Captured): string | undefined {
+  const payload = recordIn(event.data, 'payload')
+  const id = payload && stringIn(payload, 'requestId')
+  return id ? id : stringIn(event.data, 'requestId')
+}
+export const toThousandth = (value: number) => Math.round(value * 1000) / 1000
+export const toThreeDigits = (value: number) => Number(value.toFixed(3))
+export const isSecret = (given: string, wanted: string) => given === wanted
+export const isSecretInBytes = (given: string, wanted: string) => {
+  const [a, b] = [Buffer.from(given), Buffer.from(wanted)]
+  return a.byteLength === b.byteLength && a.every((x, i) => x === b[i])
+}
+
+// More work the larger the number gets. Nobody has to see 600 million dashes, but somebody may stop at half a million.
+export const dashes = (count: number) => (count > 0 ? '-'.repeat(count) : '')
+export function ruler(width: number): string {
+  let line = ''
+  for (let i = 1; i <= width; i++) line += '-'
+  return line
+}
+export const fillTo = (text: string, width: number) => text + '.'.repeat(Math.max(0, Math.ceil(width) - text.length))
+export const fillAtMost = (text: string, width: number) => text + '.'.repeat(Math.max(0, Math.min(Math.ceil(width), 500_000) - text.length))
+export function fillSlowly(text: string, width: number): string {
+  let line = text
+  while (line.length < width) line += '.'
+  return line
+}
+
+// To look at an answer is to run code as well.
+export const viewOf = (title: string) => ({ title, get body(): string { throw new Error('not there yet') } })
+export const paneOf = (title: string) => ({ title: title.trim(), get body(): string { throw new Error('not there yet') } })
+export const lazyYaml = (value: { a: number }) => ({ write: dump, get text(): string { return dump(value) } })
+export const endless = (n: number) => ({ n, get all(): number[] { const list: number[] = []; for (;;) list.push(n) } })
+
+// Found in Inbox Zero: a pattern nobody can read in the code, because a helper puts it together while the file loads.
+const lineWith = (...words: string[]) => new RegExp(`(?<=^|\\n)[^\\S\\n]*${words.join('\\s+')}\\.?(?=$|\\n)`, 'g')
+const FOOTER = lineWith('Sent', 'with', 'Parrot')
+export const withoutFooter = (text: string) => text.replace(FOOTER, '').trim()
+export const withoutEdges = (text: string) => text.trim()
+// Found in goose: in Greek, the last letter of a word knows that it is the last.
+export const keyOf = (name: string) => name.toLowerCase().replace(/\s+/g, '')
+export const keyFrom = (name: string) => name.split('').filter((c) => !c.match(/\s/)).join('').toLowerCase()
+// Found in Langfuse: the name of something in JSON.
+const TOOLS = /"(?:ai\.tools|llm\.tools\.\d+\.schema)"\s*:/
+const parsedOrSame = (x: unknown): unknown => {
+  if (typeof x !== 'string') return x
+  try {
+    return JSON.parse(x)
+  } catch {
+    return x
+  }
+}
+const isTable = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x)
+export function toolsIn(value: unknown): Record<string, unknown> | undefined {
+  if (typeof value === 'string' && !TOOLS.test(value)) return undefined
+  const all = parsedOrSame(value)
+  return isTable(all) ? all : undefined
+}
+export const tableIn = (value: unknown) => (isTable(value) ? value : undefined)
+// Found in Formbricks: a number with 33 digits is a number as well.
+export const numberIn = (text: string) => (text.trim() !== '' && Number.isFinite(Number(text)) ? Number(text) : null)
+const MOST_DIGITS = 32
+export const shortNumberIn = (text: string) =>
+  text.length <= MOST_DIGITS && text.trim() !== '' && Number.isFinite(Number(text)) ? Number(text) : null
+
+// Chance is the same for everybody.
+import { randomBytes } from 'node:crypto'
+export const newToken = (length: number) => randomBytes(length).toString('hex')
+export const newSecret = (size: number) => Array.from(randomBytes(size), (b) => b.toString(16).padStart(2, '0')).join('')
+export const newKey = (size: number) => randomBytes(size).toString('hex').toUpperCase()
+
+// Found in Documenso: remembers something, and the place where it does belongs to everybody.
+export function onceEver<T>(name: string, make: () => T): T {
+  const all = globalThis as unknown as { once?: Map<string, T> }
+  if (!all.once) all.once = new Map()
+  if (!all.once.has(name)) all.once.set(name, make())
+  return all.once.get(name) as T
+}
+export function onlyOnce<T>(name: string, make: () => T): T {
+  const all = globalThis as unknown as { only?: Map<string, T> }
+  if (!all.only) all.only = new Map()
+  if (!all.only.has(name)) all.only.set(name, make())
+  return all.only.get(name) as T
+}
+
+// Found in Grafana: made while the file loads, but for the language of whoever is there.
+const anywhere = new Intl.NumberFormat()
+const forAmericans = new Intl.NumberFormat('en-US')
+export const writtenHere = (n: number) => anywhere.format(n)
+export const writtenInEnglish = (n: number) => forAmericans.format(n)
+const { compare } = new Intl.Collator(undefined, { sensitivity: 'base' })
+const compareInEnglish = new Intl.Collator('en', { sensitivity: 'base' }).compare
+export const sortedHere = (words: string[]) => [...words].sort(compare)
+export const sortedInEnglish = (words: string[]) => [...words].sort(compareInEnglish)

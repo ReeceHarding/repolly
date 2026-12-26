@@ -1,0 +1,52 @@
+{
+ "flocks": [
+  [
+   "isDanglingSpaceSensitiveCssDisplay src/language-html/utilities/index.js:471",
+   "isFirstChildLeadingSpaceSensitiveCssDisplay src/language-html/utilities/index.js:455",
+   "isLastChildTrailingSpaceSensitiveCssDisplay src/language-html/utilities/index.js:459"
+  ],
+  [
+   "getLanguageCombinations src/language-js/parse/oxc.js:141",
+   "getLanguageCombinations src/language-js/parse/yuku.js:90"
+  ],
+  [
+   "hasIgnorePragma src/language-graphql/pragma.js:8",
+   "hasIgnorePragma src/language-yaml/pragma.js:10"
+  ],
+  [
+   "hasPragma src/language-graphql/pragma.js:7",
+   "hasPragma src/language-yaml/pragma.js:9"
+  ],
+  [
+   "insertPragma src/language-graphql/pragma.js:9",
+   "insertPragma src/language-yaml/pragma.js:11"
+  ],
+  [
+   "isIndex src/language-handlebars/parser-glimmer.js:37",
+   "isIndex src/language-js/location/is-index.js:1"
+  ],
+  [
+   "isNextLeadingSpaceSensitiveCssDisplay src/language-html/utilities/index.js:467",
+   "isPrevTrailingSpaceSensitiveCssDisplay src/language-html/utilities/index.js:463"
+  ]
+ ],
+ "drifted": [
+  [
+   "isClassNames src/language-html/embed/class-names.js:8",
+   "isEventHandler src/language-html/embed/event-handler.js:12",
+   "isStyle src/language-html/embed/style.js:9"
+  ],
+  [
+   "createParseError src/language-js/parse/acorn.js:36",
+   "createParseError src/language-js/parse/flow.js:25"
+  ],
+  [
+   "hasIgnorePragma src/language-graphql/pragma.js:8",
+   "hasIgnorePragma src/language-html/pragma.js:8"
+  ],
+  [
+   "hasPragma src/language-graphql/pragma.js:7",
+   "hasPragma src/language-html/pragma.js:7"
+  ]
+ ]
+}

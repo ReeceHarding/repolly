@@ -1,0 +1,908 @@
+{
+ "flocks": [
+  [
+   "isDeliveryObject apps/cli/src/connectors/schedule-delivery.ts:42",
+   "isPayloadObject sdk/packages/core/src/hub/server/hub-server-transport.ts:163",
+   "isPlainObject apps/vscode/src/sdk/model-catalog/shape-adapter.ts:100",
+   "isPlainObject sdk/packages/core/src/services/providers/local-provider-service.ts:1294",
+   "isPlainRecord apps/vscode/src/sdk/model-catalog/effective-config.ts:120",
+   "isRecord apps/cli/script/publish-npm.ts:58",
+   "isRecord apps/cli/src/kanban-migration/notice.ts:68",
+   "isRecord apps/cli/src/tui/utils/tool-parsing.ts:59",
+   "isRecord apps/vscode/src/hosts/vscode/mcp-settings-legacy-migration.ts:37",
+   "isRecord apps/vscode/src/sdk/initial-message-sanitizer.ts:5",
+   "isRecord apps/vscode/src/sdk/model-catalog/store.ts:180",
+   "isRecord sdk/packages/core/src/cron/events/cron-event-ingress.ts:45",
+   "isRecord sdk/packages/core/src/extensions/agent-plugin/agent-skill.ts:32",
+   "isRecord sdk/packages/core/src/extensions/agent-plugin/loader.ts:57",
+   "isRecord sdk/packages/core/src/extensions/mcp/apps.ts:34",
+   "isRecord sdk/packages/core/src/extensions/mcp/plugin-server-registration.ts:24",
+   "isRecord sdk/packages/core/src/hub/server/handlers/connector-handlers.ts:23",
+   "isRecord sdk/packages/core/src/services/plugin-mcp-settings.ts:43",
+   "isRecord sdk/packages/core/src/services/session-import/claude-code.ts:39",
+   "isRecord sdk/packages/core/src/services/session-import/codex.ts:21",
+   "isRecord sdk/packages/core/src/services/session-import/opencode.ts:17",
+   "isRecord sdk/packages/llms/src/providers/vendors/dify/dify-chat-language-model.ts:104",
+   "isRecord sdk/packages/shared/src/db/connector-store.ts:69",
+   "isRecord sdk/packages/shared/src/llms/model-options.ts:1",
+   "isRecord sdk/packages/shared/src/parse/json.ts:133",
+   "isRecord sdk/packages/shared/src/remote-config/blob-storage.ts:328",
+   "isRecord sdk/packages/shared/src/remote-config/telemetry.ts:36",
+   "isRecord sdk/packages/ui/components/agent-chat/tool-summary/parsers.ts:4"
+  ],
+  [
+   "asNonEmptyString sdk/packages/core/src/auth/cline.ts:194",
+   "asNonEmptyString sdk/packages/core/src/tasks/specs/task-spec-parser.ts:155",
+   "asOptionalString sdk/packages/shared/src/db/sqlite-db.ts:36",
+   "asString apps/cline-hub/src/server/utils.ts:13",
+   "asString apps/cline-hub/src/webview/src/components/TeamTasks.tsx:27",
+   "asTrimmedString apps/cline-hub/src/server/utils.ts:62",
+   "asTrimmedString sdk/packages/core/src/runtime/host/history.ts:41",
+   "readConnectionString sdk/packages/core/src/hub/server/handlers/session-handlers.ts:140",
+   "readOptionalString sdk/packages/llms/src/providers/vendors/bedrock.ts:337",
+   "readRequiredString sdk/packages/core/src/services/cloud-handoff/metadata.ts:9",
+   "readString apps/cli/src/connectors/adapters/discord.ts:173",
+   "readString apps/cli/src/connectors/adapters/gchat.ts:110",
+   "readString apps/cli/src/connectors/adapters/linear.ts:133",
+   "readString apps/cli/src/connectors/adapters/slack.ts:132",
+   "readString apps/cli/src/connectors/adapters/telegram.ts:197",
+   "readString apps/cli/src/connectors/adapters/whatsapp.ts:134",
+   "trimNonEmptyString sdk/packages/core/src/services/session-data.ts:62",
+   "trimNonEmptyString sdk/packages/core/src/session/history-origin.ts:20",
+   "trimOrUndefined sdk/packages/core/src/cron/specs/cron-spec-parser.ts:63",
+   "trimToUndefined apps/vscode/src/sdk/bedrock-config.ts:25"
+  ],
+  [
+   "mergeRulesForSystemPrompt sdk/packages/core/src/runtime/safety/rules.ts:23",
+   "normalizeParticipantKey apps/cli/src/connectors/thread-bindings.ts:54",
+   "normalizeRoomSecret apps/cline-hub/src/options.ts:59",
+   "normalizeTimezone sdk/packages/core/src/cron/schedule/scheduler.ts:176",
+   "normalized sdk/packages/shared/src/session/hook-context.ts:16",
+   "optionalNonEmpty apps/vscode/src/sdk/model-catalog/catalog.ts:172",
+   "optionalText sdk/packages/core/src/tasks/store/sqlite-task-store.ts:187",
+   "optionalText sdk/packages/core/src/tasks/task-location.ts:18",
+   "optionalTrimmed sdk/packages/core/src/tasks/agenda-task-manager.ts:107",
+   "trim apps/cli/src/runtime/interactive/exit-summary.ts:22",
+   "trimNonEmpty sdk/packages/core/src/services/storage/provider-settings-legacy-migration.ts:256",
+   "trimNonEmpty sdk/packages/core/src/services/telemetry/scoped-telemetry.ts:20",
+   "trimNonEmpty sdk/packages/llms/src/providers/cline-client-headers.ts:7",
+   "trimNonEmpty sdk/packages/llms/src/providers/request-headers.ts:56",
+   "trimNonEmpty sdk/packages/shared/src/parse/string.ts:5",
+   "trimOrUndefined sdk/packages/core/src/cron/events/cron-event-ingress.ts:49",
+   "trimToUndefined apps/cli/src/commands/schedule/model-selection.ts:12"
+  ],
+  [
+   "asFiniteNumber apps/cli/src/runtime/interactive/exit-summary.ts:16",
+   "asFiniteNumber apps/cli/src/tui/utils/compaction-status.ts:9",
+   "asFiniteNumber apps/vscode/src/sdk/message-translator.ts:1275",
+   "asFiniteNumber sdk/packages/core/src/runtime/host/history.ts:57",
+   "asFiniteUsageNumber sdk/packages/core/src/runtime/host/local-runtime-host.ts:202",
+   "asNumber apps/cline-hub/src/server/utils.ts:17",
+   "asOptionalNumber sdk/packages/core/src/extensions/tools/team/persistence-policy.ts:107",
+   "finiteNumber apps/vscode/src/sdk/model-catalog/model-values.ts:7",
+   "finiteNumber sdk/packages/core/src/hub/runtime-host/hub-runtime-host.ts:494",
+   "numberValue sdk/packages/shared/src/services/telemetry.ts:474"
+  ],
+  [
+   "normalize apps/vscode/src/utils/model-utils.ts:112",
+   "normalizeAgentName sdk/packages/core/src/extensions/tools/team/configured-agent-config.ts:109",
+   "normalizeMatchValue apps/cline-hub/src/webview/src/components/views/marketplace-view.tsx:126",
+   "normalizeMatchValue sdk/packages/core/src/services/plugin-uninstall.ts:57",
+   "normalizeModelId apps/cli/src/utils/free-model-cost.ts:11",
+   "normalizeModelId apps/vscode/src/sdk/sdk-session-event-coordinator.ts:16",
+   "normalizeModelId apps/vscode/src/shared/utils/model-filters.ts:3",
+   "normalizeModelId apps/vscode/webview-ui/src/components/settings/ClineModelPicker.tsx:80",
+   "normalizeName sdk/packages/core/src/extensions/config/user-instruction-config-loader.ts:121"
+  ],
+  [
+   "asRecord apps/cli/src/connectors/adapters/discord.ts:167",
+   "asRecord apps/cli/src/connectors/adapters/gchat.ts:104",
+   "asRecord apps/cli/src/connectors/adapters/linear.ts:127",
+   "asRecord apps/cli/src/connectors/adapters/slack.ts:122",
+   "asRecord apps/cli/src/connectors/adapters/telegram.ts:191",
+   "asRecord apps/cli/src/connectors/adapters/whatsapp.ts:124",
+   "asRecord apps/cline-hub/src/server/utils.ts:35",
+   "asRecord apps/cline-hub/src/webview/src/components/TeamTasks.tsx:21"
+  ],
+  [
+   "errorMessage apps/cli/src/tui/hooks/use-cloud-sessions.tsx:54",
+   "errorMessage apps/cli/src/tui/views/local-models/view.tsx:84",
+   "errorMessage sdk/packages/core/src/extensions/agent-plugin/loader.ts:69",
+   "errorMessage sdk/packages/core/src/remote/remote-environments.ts:1556",
+   "formatError sdk/packages/core/src/extensions/tools/helpers.ts:14",
+   "getErrorMessage sdk/packages/shared/src/parse/error.ts:1",
+   "stringifyError apps/cli/src/tui/components/dialogs/mcp-manager-dialog.tsx:23",
+   "toErrorMessage sdk/packages/core/src/extensions/mcp/client.ts:89"
+  ],
+  [
+   "isPathWithin apps/cli/src/tui/interactive-config.ts:261",
+   "isPathWithin apps/vscode/src/core/controller/marketplace/marketplace-helpers.ts:445",
+   "isPathWithin sdk/packages/core/src/extensions/agent-plugin/loader.ts:61",
+   "isPathWithin sdk/packages/core/src/extensions/config/user-instruction-config-loader.ts:183",
+   "isPathWithin sdk/packages/core/src/services/plugin-mcp-settings.ts:47",
+   "isPathWithin sdk/packages/core/src/services/plugin-tools.ts:16",
+   "isPathWithin sdk/packages/core/src/settings/settings-service.ts:76",
+   "isPathWithin sdk/packages/shared/src/storage/paths.ts:763"
+  ],
+  [
+   "isClineAccountOAuthProvider apps/cli/src/tui/views/onboarding/auth.ts:23",
+   "isClineBillingProvider sdk/packages/llms/src/providers/request-headers.ts:52",
+   "isClineManagedProvider apps/vscode/src/shared/utils/cline.ts:1",
+   "isClineProvider sdk/packages/shared/src/providers/utils.ts:1",
+   "shouldUseFeaturedClineModelPicker apps/cli/src/tui/views/onboarding/model.ts:288",
+   "usesClineAccount apps/cli/src/acp/organizations.ts:15"
+  ],
+  [
+   "isObject sdk/packages/core/src/extensions/plugin/plugin-loader.ts:38",
+   "isObject sdk/packages/core/src/extensions/plugin/plugin-sandbox-bootstrap.ts:293",
+   "isRecord apps/cli/src/utils/helpers.ts:396",
+   "isRecord sdk/packages/core/src/extensions/plugin/plugin-config-loader.ts:101",
+   "isRecord sdk/packages/core/src/extensions/tools/team/persistence-policy.ts:99",
+   "isRecord sdk/packages/shared/src/services/telemetry.ts:446"
+  ],
+  [
+   "trimTrailingSlash apps/vscode/src/services/cloud/CloudSessionsService.ts:49",
+   "trimTrailingSlash sdk/packages/core/src/cloud/api.ts:161",
+   "trimTrailingSlash sdk/packages/core/src/services/providers/model-source.ts:105",
+   "trimTrailingSlashes apps/cli/src/connectors/adapters/telegram-format.ts:41",
+   "trimTrailingSlashes sdk/packages/llms/src/providers/url.ts:1",
+   "trimTrailingSlashes sdk/packages/llms/src/providers/vendors/openai-compatible.ts:21"
+  ],
+  [
+   "asStringArray apps/vscode/src/core/controller/marketplace/marketplace-helpers.ts:66",
+   "asStringArray sdk/packages/core/src/hub/server/handlers/connector-handlers.ts:169",
+   "readStringArray apps/cli/src/connectors/adapters/discord.ts:187",
+   "toStringArray apps/cline-hub/src/server/marketplace.ts:118",
+   "toStringArray apps/cline-hub/src/webview/src/lib/marketplace.ts:64"
+  ],
+  [
+   "hasValidStringArray sdk/packages/core/src/extensions/plugin/plugin-loader.ts:42",
+   "hasValidStringArray sdk/packages/core/src/extensions/plugin/plugin-sandbox-bootstrap.ts:297",
+   "hasValidStringArray sdk/packages/shared/src/extensions/contribution-registry.ts:334",
+   "isStringArray apps/cli/script/publish-npm.ts:62",
+   "isStringArray sdk/packages/core/src/extensions/mcp/plugin-server-registration.ts:35"
+  ],
+  [
+   "normalizeCommandName apps/cli/src/tui/commands/slash-command-registry.ts:139",
+   "normalizePluginCommandName sdk/packages/core/src/services/plugin-command-api.ts:43",
+   "normalizeSkillToken sdk/packages/core/src/extensions/config/user-instruction-plugin.ts:54",
+   "normalizeSkillToken sdk/packages/core/src/extensions/config/user-instruction-service.ts:62",
+   "normalizeSkillToken sdk/packages/core/src/hub/server/hub-client-contributions.ts:263"
+  ],
+  [
+   "sanitizeApprovalToken sdk/packages/core/src/runtime/tools/tool-approval.ts:13",
+   "sanitizeKey apps/cli/src/connectors/adapters/slack.ts:91",
+   "sanitizeKey sdk/packages/core/src/hub/discovery/index.ts:65",
+   "sanitizeSessionToken apps/cli/src/utils/helpers.ts:11",
+   "sanitizeSessionToken sdk/packages/core/src/session/models/session-graph.ts:5"
+  ],
+  [
+   "asPlainRecord sdk/packages/core/src/hub/server/handlers/context.ts:150",
+   "asRecord sdk/packages/core/src/services/cloud-handoff/metadata.ts:3",
+   "asRecord sdk/packages/core/src/session/search/session-history-search.ts:43",
+   "normalizeRecord sdk/packages/core/src/cron/specs/cron-spec-parser.ts:77"
+  ],
+  [
+   "compactObject sdk/packages/llms/src/providers/http.ts:102",
+   "compactRecord apps/vscode/src/hosts/vscode/mcp-settings-legacy-migration.ts:88",
+   "omitUndefinedValues sdk/packages/shared/src/parse/object.ts:18",
+   "stripUndefinedProperties sdk/packages/core/src/services/telemetry/core-events.ts:672"
+  ],
+  [
+   "hashSource apps/cline-hub/src/server/marketplace.ts:562",
+   "hashSource apps/vscode/src/core/controller/marketplace/marketplace-helpers.ts:184",
+   "hashSource sdk/packages/core/src/services/plugin-install.ts:127",
+   "hashValue sdk/packages/core/src/hub/discovery/index.ts:69"
+  ],
+  [
+   "normalizeMatchValue apps/cline-hub/src/server/marketplace.ts:615",
+   "normalizeMatchValue apps/vscode/src/core/controller/marketplace/marketplace-helpers.ts:136",
+   "normalizeMatchValue apps/vscode/webview-ui/src/components/marketplace/marketplaceMatch.ts:11",
+   "tagId apps/vscode/webview-ui/src/components/marketplace/MarketplaceView.tsx:138"
+  ],
+  [
+   "parseArgs apps/vscode-rollout/scripts/gen-manifest.mjs:409",
+   "parseArgs apps/vscode-rollout/scripts/nightlify.mjs:56",
+   "parseArgs apps/vscode-rollout/scripts/set-version.mjs:29",
+   "parseArgs apps/vscode-rollout/scripts/stitch.mjs:58"
+  ],
+  [
+   "safeJsonSize sdk/packages/agents/src/agent-runtime.ts:252",
+   "safeJsonSize sdk/packages/core/src/extensions/context/agentic-compaction.ts:44",
+   "safeJsonSize sdk/packages/core/src/extensions/context/budget-projection/project.ts:55",
+   "safeJsonSize sdk/packages/core/src/extensions/context/compaction.ts:122"
+  ],
+  [
+   "textFromMessageContent apps/cli/src/utils/hooks.ts:88",
+   "textFromMessageContent apps/vscode/src/sdk/hooks-adapter.ts:81",
+   "textFromMessageContent sdk/packages/core/src/hooks/hook-file-hooks.ts:568",
+   "textFromRuntimeMessage sdk/packages/core/src/hooks/subprocess.ts:322"
+  ],
+  [
+   "asError sdk/packages/core/src/runtime/tools/subprocess-sandbox.ts:70",
+   "asError sdk/packages/core/src/runtime/tools/worker-sandbox.ts:73",
+   "toError sdk/packages/core/src/hooks/subprocess.ts:194"
+  ],
+  [
+   "asNumber sdk/packages/core/src/extensions/tools/team/persistence-policy.ts:103",
+   "asNumber sdk/packages/core/src/services/usage.ts:45",
+   "parseCount apps/cline-hub/src/webview/src/lib/marketplace.ts:70"
+  ],
+  [
+   "asTrimmedStringArray apps/cline-hub/src/server/schedules.ts:69",
+   "normalizeOptionalStringArray sdk/packages/shared/src/extensions/contribution-registry.ts:340",
+   "normalizeTags sdk/packages/core/src/cron/specs/cron-spec-parser.ts:69"
+  ],
+  [
+   "base64UrlSha256 apps/vscode/src/dev/mcp-oauth-test-server/server.ts:739",
+   "generateCodeChallenge apps/vscode/src/integrations/openai-codex/oauth.ts:295",
+   "pkceChallengeFromVerifier apps/vscode/src/services/auth/oca/utils/utils.ts:74"
+  ],
+  [
+   "entryKey apps/cline-hub/src/webview/src/components/views/marketplace-view.tsx:115",
+   "marketplaceEntryKey apps/cline-hub/src/server/marketplace.ts:269",
+   "marketplaceEntryKey sdk/packages/core/src/services/marketplace.ts:183"
+  ],
+  [
+   "getHubLockDir sdk/packages/core/src/hub/discovery/index.ts:95",
+   "settingsLockDir apps/vscode/src/services/mcp/settingsLock.ts:37",
+   "settingsLockDir sdk/packages/core/src/extensions/mcp/config-loader.ts:354"
+  ],
+  [
+   "getModelSlug apps/vscode/src/shared/api.ts:179",
+   "getPathLabel apps/cli/src/tui/interactive-welcome.ts:24",
+   "idSlug sdk/packages/core/src/services/llms/cline-recommended-models.ts:398"
+  ],
+  [
+   "isAbortReason apps/cli/src/utils/hooks.ts:97",
+   "isAbortReason sdk/packages/core/src/hooks/hook-file-hooks.ts:225",
+   "isAbortReason sdk/packages/core/src/hooks/subprocess.ts:300"
+  ],
+  [
+   "isContained sdk/packages/core/src/tasks/specs/task-spec-file-store.ts:57",
+   "isContained sdk/packages/core/src/tasks/task-location.ts:23",
+   "pathWithin sdk/packages/core/src/cron/service/schedule-command-service.ts:50"
+  ],
+  [
+   "isMissingCommandError sdk/packages/core/src/hooks/hook-file-hooks.ts:308",
+   "isMissingDirectoryError sdk/packages/core/src/extensions/config/unified-config-file-watcher.ts:83",
+   "isNotFoundError sdk/packages/core/src/session/stores/session-manifest-store.ts:36"
+  ],
+  [
+   "mapParams apps/cli/src/utils/hooks.ts:63",
+   "mapParams sdk/packages/core/src/hooks/hook-file-hooks.ts:118",
+   "mapParams sdk/packages/core/src/hooks/subprocess.ts:246"
+  ],
+  [
+   "redactOutput apps/cline-hub/src/server/marketplace.ts:275",
+   "redactOutput apps/vscode/src/core/controller/marketplace/marketplace-helpers.ts:232",
+   "redactOutput sdk/packages/core/src/services/marketplace.ts:88"
+  ],
+  [
+   "resolveMode sdk/packages/core/src/cline-core/automation.ts:261",
+   "resolveMode sdk/packages/core/src/hub/daemon/runtime-handlers.ts:54",
+   "resolveToolPresetName sdk/packages/core/src/extensions/tools/presets.ts:118"
+  ],
+  [
+   "sortBySourceThenName apps/cli/src/tui/views/config-view-helpers.ts:92",
+   "sortBySourceThenName apps/cli/src/tui/views/config-view.tsx:80",
+   "toSorted apps/cli/src/tui/interactive-config.ts:150"
+  ],
+  [
+   "usesClineAccountAuth apps/vscode/src/sdk/SdkController.ts:140",
+   "usesClineAccountAuth apps/vscode/src/sdk/sdk-mode-coordinator.ts:22",
+   "usesClineAccountAuth apps/vscode/src/sdk/sdk-task-start-coordinator.ts:25"
+  ],
+  [
+   "agentMetricsToMetrics sdk/packages/core/src/runtime/config/agent-message-codec.ts:321",
+   "metricsToAgentMetrics sdk/packages/core/src/runtime/config/agent-message-codec.ts:308"
+  ],
+  [
+   "asPositiveInt sdk/packages/core/src/cron/specs/cron-spec-parser.ts:158",
+   "readPositiveInteger sdk/packages/core/src/services/llms/handler-factory.ts:97"
+  ],
+  [
+   "asString apps/vscode/src/dev/mcp-oauth-test-server/server.ts:774",
+   "stringValue apps/cli/src/commands/schedule/import-export.ts:25"
+  ],
+  [
+   "asString sdk/packages/core/src/hub/server/handlers/connector-handlers.ts:27",
+   "trimString apps/vscode/src/sdk/sap-config.ts:13"
+  ],
+  [
+   "asString sdk/packages/shared/src/db/sqlite-db.ts:32",
+   "str sdk/packages/core/src/services/storage/sqlite-team-store.ts:158"
+  ],
+  [
+   "authLabel apps/cli/src/wizards/mcp/index.ts:30",
+   "getMcpAuthLabel apps/cli/src/tui/interactive-config.ts:173"
+  ],
+  [
+   "baseContextFromSnapshot apps/cli/src/utils/hooks.ts:74",
+   "baseContextFromSnapshot sdk/packages/core/src/hooks/hook-file-hooks.ts:514"
+  ],
+  [
+   "beforeToolResultFromControl sdk/packages/core/src/hooks/hook-file-hooks.ts:577",
+   "beforeToolResultFromControl sdk/packages/core/src/hooks/subprocess.ts:346"
+  ],
+  [
+   "buildMiniMaxGatewayReasoningOptions sdk/packages/llms/src/providers/routing/minimax-thinking.ts:36",
+   "buildRoutedGlmReasoningOptions sdk/packages/llms/src/providers/routing/glm-thinking.ts:42"
+  ],
+  [
+   "buildReadFilesKeys apps/cli/src/tui/utils/tool-parsing.ts:96",
+   "buildReadFilesKeys sdk/packages/ui/components/agent-chat/tool-summary/parsers.ts:70"
+  ],
+  [
+   "canonicalStringify sdk/packages/shared/src/vcr.ts:193",
+   "stableJson apps/vscode-rollout/scripts/gen-manifest.mjs:272"
+  ],
+  [
+   "checkpointForRun apps/cli/src/tui/checkpoint-picker-items.ts:8",
+   "findCheckpointForRun sdk/packages/core/src/session/checkpoint-restore.ts:202"
+  ],
+  [
+   "chunkBase64 apps/cli/src/tui/utils/tool-parsing.ts:190",
+   "chunkBase64 sdk/packages/ui/components/agent-chat/tool-summary/parsers.ts:399"
+  ],
+  [
+   "clamp sdk/packages/ui/components/agent-welcome-hero-pointer.ts:13",
+   "clamp sdk/packages/ui/components/mermaid-diagram.ts:450"
+  ],
+  [
+   "classNames sdk/packages/ui/components/agent-chat/disclosure.tsx:12",
+   "classNames sdk/packages/ui/components/agent-chat/index.tsx:31"
+  ],
+  [
+   "cloneJsonObject sdk/packages/core/src/session/session-snapshot.ts:56",
+   "toJsonRecord sdk/packages/core/src/hub/runtime-host/hub-runtime-host.ts:95"
+  ],
+  [
+   "cloneRecord sdk/packages/core/src/hub/server/hub-client-contributions.ts:97",
+   "toJsonSerializable sdk/packages/core/src/hub/runtime-host/hub-runtime-host.ts:117"
+  ],
+  [
+   "commandOutput apps/cline-hub/src/server/marketplace.ts:745",
+   "commandOutput sdk/packages/core/src/services/marketplace.ts:110"
+  ],
+  [
+   "computeLcs apps/cli/src/tui/utils/diff.ts:1",
+   "computeLcs sdk/packages/ui/components/agent-chat/tool-summary/diff.ts:1"
+  ],
+  [
+   "dateStringToTimestamp apps/vscode/src/sdk/SdkController.ts:154",
+   "dateStringToTimestamp apps/vscode/src/sdk/sdk-task-history.ts:80"
+  ],
+  [
+   "decodePathSegment sdk/packages/core/src/services/plugin-install.ts:253",
+   "decodeSelectorSegment apps/vscode/src/shared/vsCodeSelectorUtils.ts:9"
+  ],
+  [
+   "dedupePaths sdk/packages/shared/src/storage/paths.ts:455",
+   "uniquePreserveOrder apps/vscode/src/utils/powershell.ts:10"
+  ],
+  [
+   "detectLineEnding apps/vscode/src/sdk/sdk-diff-edit-coordinator.ts:371",
+   "detectLineEnding sdk/packages/core/src/extensions/tools/executors/line-endings.ts:31"
+  ],
+  [
+   "diffLines apps/cli/src/tui/utils/diff.ts:18",
+   "diffLines sdk/packages/ui/components/agent-chat/tool-summary/diff.ts:18"
+  ],
+  [
+   "extractClineFreeModelLimitResetTime sdk/packages/llms/src/providers/errors.ts:151",
+   "extractFreeModelLimitResetTime apps/vscode/webview-ui/src/components/chat/ClineFreeModelLimitError.tsx:20"
+  ],
+  [
+   "fileBasename apps/vscode/src/sdk/slash-command-expansion.ts:75",
+   "fullPathToFileName apps/vscode/src/core/controller/slash/getAvailableSlashCommands.ts:85"
+  ],
+  [
+   "filenameStem sdk/packages/core/src/cron/specs/cron-spec-parser.ts:199",
+   "filenameStemFromPath sdk/packages/core/src/cron/store/sqlite-cron-store.ts:359"
+  ],
+  [
+   "filterToolsByPolicies sdk/packages/core/src/runtime/orchestration/runtime-builder.ts:89",
+   "filterToolsByPolicies sdk/packages/core/src/runtime/orchestration/session-runtime-orchestrator.ts:168"
+  ],
+  [
+   "firstRecord apps/cli/src/connectors/adapters/slack.ts:128",
+   "firstRecord apps/cli/src/connectors/adapters/whatsapp.ts:130"
+  ],
+  [
+   "formatCommand apps/vscode/src/core/controller/marketplace/marketplace-helpers.ts:257",
+   "formatCommand sdk/packages/core/src/services/marketplace.ts:123"
+  ],
+  [
+   "formatHubUptimeFromStartedAt apps/cli/src/commands/doctor.ts:400",
+   "formatHubUptimeFromStartedAt apps/cli/src/commands/hub.ts:83"
+  ],
+  [
+   "formatTokenCount apps/cli/src/tui/utils/compaction-status.ts:53",
+   "formatTokenCount apps/vscode/webview-ui/src/components/chat/CompactionRow.tsx:6"
+  ],
+  [
+   "formatUptime apps/cline-hub/src/server/utils.ts:83",
+   "formatUptime sdk/packages/shared/src/parse/time.ts:23"
+  ],
+  [
+   "fuzzyMatch apps/cli/src/tui/components/model-selector/model-selector.tsx:23",
+   "fuzzyMatch apps/cli/src/tui/components/searchable-list.tsx:37"
+  ],
+  [
+   "getBooleanField apps/vscode/src/sdk/message-translator.ts:1069",
+   "readBoolean apps/vscode/src/sdk/model-catalog/effective-config.ts:157"
+  ],
+  [
+   "getOwnServerRecord apps/cli/src/wizards/mcp/settings.ts:65",
+   "getOwnServerRecord sdk/packages/core/src/extensions/mcp/config-loader.ts:651"
+  ],
+  [
+   "getTotalTokens sdk/packages/core/src/extensions/context/basic-compaction.ts:21",
+   "totalTokens sdk/packages/core/src/extensions/context/budget-projection/project.ts:63"
+  ],
+  [
+   "hasText sdk/packages/core/src/services/providers/provider-readiness.ts:12",
+   "isVisibleClient apps/cline-hub/src/server/utils.ts:68"
+  ],
+  [
+   "header sdk/packages/core/scripts/telemetry-smoke-host.ts:42",
+   "header sdk/packages/core/scripts/telemetry-smoke.ts:92"
+  ],
+  [
+   "hubReplyErrorMessage sdk/packages/core/src/hub/client/session-client.ts:123",
+   "hubReplyErrorMessage sdk/packages/core/src/hub/runtime-host/hub-runtime-host.ts:569"
+  ],
+  [
+   "hunkHeader apps/cli/src/tui/utils/diff.ts:106",
+   "hunkHeader sdk/packages/ui/components/agent-chat/tool-summary/diff.ts:126"
+  ],
+  [
+   "importKey sdk/packages/core/src/services/session-import/service.ts:61",
+   "makeCacheKey apps/vscode/src/sdk/model-catalog/catalog.ts:66"
+  ],
+  [
+   "incrementPatchVersion sdk/scripts/release.ts:173",
+   "incrementPatchVersion sdk/scripts/version.ts:18"
+  ],
+  [
+   "isActiveReasoningEffort apps/cli/src/utils/reasoning.ts:25",
+   "isReasoningEffort apps/vscode/src/sdk/provider-reasoning.ts:11"
+  ],
+  [
+   "isAddressInUseError sdk/packages/core/src/hub/daemon/entry.ts:58",
+   "isAddressInUseError sdk/packages/core/src/hub/server/hub-websocket-server.ts:201"
+  ],
+  [
+   "isCloudOuterSessionId sdk/packages/core/src/cloud/controller.ts:294",
+   "isPersistedCloudSessionId apps/vscode/src/shared/cloud/cloud-sessions.ts:102"
+  ],
+  [
+   "isCommandEnabled sdk/packages/core/src/extensions/config/runtime-commands.ts:61",
+   "isRuleEnabled sdk/packages/core/src/runtime/safety/rules.ts:6"
+  ],
+  [
+   "isEnabledByPolicy sdk/packages/core/src/extensions/plugin/plugin-sandbox-bootstrap.ts:251",
+   "isPluginEnabledByPolicy sdk/packages/core/src/extensions/plugin/plugin-registry.ts:257"
+  ],
+  [
+   "isFiniteNumber apps/vscode/src/sdk/model-catalog/shape-adapter.ts:104",
+   "isMcpTimeoutConfigured sdk/packages/shared/src/mcp.ts:14"
+  ],
+  [
+   "isInsidePath apps/cline-hub/src/server/marketplace.ts:470",
+   "isInsidePath sdk/packages/core/src/services/plugin-uninstall.ts:92"
+  ],
+  [
+   "isLocalBindHost apps/cline-hub/src/options.ts:64",
+   "isLoopbackHost apps/vscode/scripts/test-hostbridge-server.ts:183"
+  ],
+  [
+   "isOfficialPluginSlug apps/cline-hub/src/server/marketplace.ts:584",
+   "isOfficialPluginSlug sdk/packages/core/src/services/plugin-install.ts:170"
+  ],
+  [
+   "isPositiveFiniteNumber sdk/packages/core/src/extensions/context/compaction-shared.ts:56",
+   "isPositiveFiniteNumber sdk/packages/llms/src/providers/utils.ts:1"
+  ],
+  [
+   "isPrimitiveType apps/cline-hub/src/server/marketplace.ts:114",
+   "isPrimitiveType apps/cline-hub/src/webview/src/lib/marketplace.ts:60"
+  ],
+  [
+   "isSkillAllowed sdk/packages/core/src/extensions/config/user-instruction-plugin.ts:70",
+   "isSkillAllowed sdk/packages/core/src/hub/server/hub-client-contributions.ts:276"
+  ],
+  [
+   "isSyntheticUserText apps/cli/src/acp/session-load.ts:23",
+   "isSyntheticUserText apps/cli/src/tui/utils/hydrate-messages.ts:20"
+  ],
+  [
+   "isToolEnabledByPolicies sdk/packages/core/src/runtime/orchestration/runtime-builder.ts:75",
+   "isToolEnabledByPolicies sdk/packages/core/src/runtime/orchestration/session-runtime-orchestrator.ts:154"
+  ],
+  [
+   "makeSubSessionId apps/cli/src/utils/helpers.ts:15",
+   "makeSubSessionId sdk/packages/core/src/session/models/session-graph.ts:9"
+  ],
+  [
+   "mayReason sdk/packages/llms/src/providers/routing/portable-reasoning.ts:123",
+   "shouldEmitAnthropicReasoning sdk/packages/llms/src/providers/routing/anthropic-compatible.ts:319"
+  ],
+  [
+   "metadataBoolean apps/vscode/src/sdk/SdkController.ts:144",
+   "metadataBoolean apps/vscode/src/sdk/sdk-task-history.ts:70"
+  ],
+  [
+   "metadataNumber apps/vscode/src/sdk/SdkController.ts:135",
+   "metadataNumber apps/vscode/src/sdk/sdk-task-history.ts:65"
+  ],
+  [
+   "metadataString apps/vscode/src/sdk/SdkController.ts:149",
+   "metadataString apps/vscode/src/sdk/sdk-task-history.ts:75"
+  ],
+  [
+   "normalize apps/cli/src/tui/components/model-selector/model-selector.tsx:19",
+   "normalize apps/cli/src/tui/components/searchable-list.tsx:33"
+  ],
+  [
+   "normalizeBaseUrl sdk/packages/core/src/auth/utils.ts:37",
+   "withoutTrailingSlash sdk/packages/llms/src/providers/vendors/cline.ts:87"
+  ],
+  [
+   "normalizeCommandDescription apps/cli/src/tui/commands/slash-command-registry.ts:143",
+   "toSingleLine sdk/packages/core/src/runtime/host/history.ts:244"
+  ],
+  [
+   "normalizeGitHubRemoteUrl apps/vscode/src/shared/cloud/cloud-sessions.ts:135",
+   "normalizeGitHubRemoteUrl sdk/packages/core/src/services/cloud-handoff/git-preflight.ts:50"
+  ],
+  [
+   "normalizeLineEndings apps/vscode/src/sdk/sdk-diff-edit-coordinator.ts:375",
+   "normalizeLineEndings sdk/packages/core/src/extensions/tools/executors/line-endings.ts:35"
+  ],
+  [
+   "normalizePath apps/cline-hub/src/webview/src/components/views/settings/extensions-view.tsx:271",
+   "toPosix apps/vscode/src/core/context/instructions/user-instructions/rule-conditionals.ts:31"
+  ],
+  [
+   "normalizeRoutingValue sdk/packages/llms/src/providers/model-facts.ts:77",
+   "parseHeader apps/cline-hub/src/server/browser-auth.ts:27"
+  ],
+  [
+   "normalizeTransport apps/cline-hub/src/server/marketplace.ts:346",
+   "normalizeTransportType sdk/packages/core/src/services/mcp-install.ts:23"
+  ],
+  [
+   "parseApprovalInput sdk/packages/core/src/cloud/controller.ts:406",
+   "parseApprovalInput sdk/packages/core/src/hub/runtime-host/hub-runtime-host.ts:430"
+  ],
+  [
+   "parseJson sdk/packages/core/src/tasks/store/sqlite-task-store.ts:84",
+   "parseToolApprovalInput apps/cli/src/connectors/runtime-turn.ts:26"
+  ],
+  [
+   "parseLine sdk/packages/core/src/services/session-import/claude-code.ts:43",
+   "parseLine sdk/packages/core/src/services/session-import/codex.ts:25"
+  ],
+  [
+   "parseMaxIterations apps/cline-hub/src/webview/src/Chat.tsx:118",
+   "parsePositiveIntegerEnv sdk/packages/core/src/session/services/message-builder.ts:1576"
+  ],
+  [
+   "positiveFiniteNumber apps/vscode/src/sdk/model-catalog/model-values.ts:11",
+   "positiveFiniteNumber sdk/packages/core/src/services/storage/provider-settings-legacy-migration.ts:730"
+  ],
+  [
+   "quoteCommandPart apps/vscode/src/core/controller/marketplace/marketplace-helpers.ts:251",
+   "quoteCommandPart sdk/packages/core/src/services/marketplace.ts:117"
+  ],
+  [
+   "readHubContextString sdk/packages/core/src/hub/server/handlers/session-handlers.ts:55",
+   "readStringOption sdk/packages/llms/src/providers/vendors/community.ts:275"
+  ],
+  [
+   "readIdentifier apps/cli/src/connectors/adapters/discord.ts:177",
+   "readIdentifier apps/cli/src/connectors/adapters/telegram.ts:201"
+  ],
+  [
+   "readResponseErrorHandler sdk/packages/llms/src/providers/vendors/cline.ts:223",
+   "readResponseErrorHandler sdk/packages/llms/src/providers/vendors/openai-compatible.ts:111"
+  ],
+  [
+   "readString sdk/packages/core/src/hub/server/handlers/mcp-apps-handlers.ts:14",
+   "stringValue sdk/packages/shared/src/services/telemetry.ts:450"
+  ],
+  [
+   "requiredString sdk/packages/core/src/cron/service/schedule-tool.ts:146",
+   "requiredString sdk/packages/core/src/tasks/agenda-task-tool.ts:125"
+  ],
+  [
+   "reviveTeamRuntimeStateDates sdk/packages/core/src/services/storage/file-team-store.ts:31",
+   "reviveTeamRuntimeStateDates sdk/packages/core/src/services/storage/sqlite-team-store.ts:82"
+  ],
+  [
+   "sanitizeRemoteSegment apps/vscode/src/sdk/slash-command-expansion.ts:35",
+   "sanitizeSegment sdk/packages/shared/src/remote-config/materializer.ts:13"
+  ],
+  [
+   "sanitizeSegment apps/cline-hub/src/server/marketplace.ts:566",
+   "sanitizeSegment apps/vscode/src/core/controller/marketplace/marketplace-helpers.ts:192"
+  ],
+  [
+   "sanitizeSkillSegment apps/cline-hub/src/server/marketplace.ts:575",
+   "sanitizeSkillSegment sdk/packages/core/src/services/marketplace.ts:81"
+  ],
+  [
+   "serializeHookError apps/cli/src/utils/hooks.ts:106",
+   "serializeHookError sdk/packages/core/src/hooks/subprocess.ts:292"
+  ],
+  [
+   "shouldIncludeConnectorField sdk/packages/shared/src/connectors/platforms.ts:127",
+   "shouldIncludeField apps/cline-hub/src/webview/src/components/views/settings/channels-view.tsx:158"
+  ],
+  [
+   "sortJsonValue sdk/packages/shared/src/vcr.ts:169",
+   "sortKeys sdk/packages/core/src/runtime/safety/loop-detection.ts:40"
+  ],
+  [
+   "sortObjectByKey sdk/packages/llms/scripts/generate-models.ts:19",
+   "sortObjectByKey sdk/packages/llms/scripts/models/generate-models-dev.ts:10"
+  ],
+  [
+   "sourceRank apps/cli/src/tui/views/config-view-helpers.ts:77",
+   "sourceRank apps/cli/src/tui/views/config-view.tsx:65"
+  ],
+  [
+   "splitCsv apps/cline-hub/src/webview/src/components/views/settings/mcp-view.tsx:88",
+   "splitNoProxyEntries sdk/packages/shared/src/runtime/loopback-proxy-bypass.ts:33"
+  ],
+  [
+   "stopOrContextResultFromControl sdk/packages/core/src/hooks/hook-file-hooks.ts:610",
+   "stopOrContextResultFromControl sdk/packages/core/src/hooks/subprocess.ts:372"
+  ],
+  [
+   "stripAnsiCodes apps/cli/src/connectors/base.ts:43",
+   "stripAnsiSequences apps/cli/src/tui/utils/image-paste.ts:43"
+  ],
+  [
+   "stripInstallHash sdk/packages/core/src/services/plugin-uninstall.ts:69",
+   "stripPluginInstallSuffix apps/vscode/webview-ui/src/components/marketplace/marketplaceMatch.ts:33"
+  ],
+  [
+   "tagColor apps/cli/src/tui/components/model-selector/cline-model-picker.tsx:28",
+   "tagColor apps/cli/src/tui/components/model-selector/cline-model-selector.tsx:22"
+  ],
+  [
+   "titleCaseFromId sdk/packages/core/src/services/providers/local-provider-registry.ts:117",
+   "titleCaseFromId sdk/packages/core/src/services/providers/local-provider-service.ts:123"
+  ],
+  [
+   "toAllowedSkillSet sdk/packages/core/src/extensions/config/user-instruction-plugin.ts:58",
+   "toAllowedSkillSet sdk/packages/core/src/hub/server/hub-client-contributions.ts:267"
+  ],
+  [
+   "toErrorMessage apps/cli/src/wizards/mcp/oauth.ts:8",
+   "toErrorMessage sdk/packages/core/src/extensions/mcp/oauth.ts:204"
+  ],
+  [
+   "trimGitSuffix apps/vscode/src/shared/cloud/cloud-sessions.ts:124",
+   "trimGitSuffix sdk/packages/core/src/services/cloud-handoff/git-preflight.ts:38"
+  ],
+  [
+   "truncateEnd apps/cli/src/tui/components/autocomplete-dropdown.tsx:108",
+   "truncateStr sdk/packages/shared/src/parse/string.ts:12"
+  ],
+  [
+   "uniqueCapabilities sdk/packages/core/src/services/providers/local-provider-service.ts:231",
+   "uniqueCapabilities sdk/packages/llms/src/providers/builtins.ts:294"
+  ]
+ ],
+ "drifted": [
+  [
+   "readString apps/cli/src/connectors/adapters/discord.ts:173",
+   "str sdk/packages/core/src/services/storage/sqlite-team-store.ts:158",
+   "stringValue apps/cli/src/commands/schedule/import-export.ts:25",
+   "trimString apps/vscode/src/sdk/sap-config.ts:13"
+  ],
+  [
+   "normalizeBaseUrl sdk/packages/core/src/auth/utils.ts:37",
+   "normalizeBaseUrl sdk/packages/core/src/services/llms/provider-defaults.ts:246",
+   "normalizeBaseUrl sdk/packages/llms/src/catalog/catalog-live.ts:489"
+  ],
+  [
+   "normalizePath apps/cline-hub/src/webview/src/components/views/settings/extensions-view.tsx:271",
+   "normalizePath apps/vscode/src/utils/path.ts:72",
+   "normalizePath sdk/packages/shared/src/vcr.ts:222"
+  ],
+  [
+   "sanitizeRemoteSegment apps/vscode/src/sdk/slash-command-expansion.ts:35",
+   "sanitizeSegment apps/cline-hub/src/server/marketplace.ts:566",
+   "sanitizeSegment sdk/packages/core/src/services/plugin-install.ts:143"
+  ],
+  [
+   "asFiniteNumber apps/cli/src/runtime/interactive/exit-summary.ts:16",
+   "parseCount apps/cline-hub/src/webview/src/lib/marketplace.ts:70"
+  ],
+  [
+   "asPositiveInt sdk/packages/core/src/cron/specs/cron-spec-parser.ts:158",
+   "readPositiveInteger apps/vscode/src/sdk/model-catalog/effective-config.ts:162"
+  ],
+  [
+   "asPositiveInt sdk/packages/core/src/cron/specs/cron-spec-parser.ts:158",
+   "toPositiveInt apps/cline-hub/src/server/utils.ts:56"
+  ],
+  [
+   "asStringArray apps/cline-hub/src/webview/src/components/TeamTasks.tsx:31",
+   "readStringArray apps/cli/src/connectors/adapters/discord.ts:187"
+  ],
+  [
+   "canonicalStringify apps/vscode/src/sdk/model-catalog/fingerprint.ts:133",
+   "stableJson apps/vscode-rollout/scripts/gen-manifest.mjs:272"
+  ],
+  [
+   "clientLabel apps/cline-hub/src/webview/src/App.tsx:315",
+   "formatClientName apps/cline-hub/src/server/session-mapping.ts:73"
+  ],
+  [
+   "decodeSocketData sdk/packages/core/src/hub/client/index.ts:104",
+   "decodeSocketData sdk/packages/core/src/hub/server/hub-websocket-server.ts:81"
+  ],
+  [
+   "detectLanguage apps/cli/src/tui/utils/tool-parsing.ts:49",
+   "detectLanguage sdk/packages/ui/components/agent-chat/tool-summary/paths.ts:75"
+  ],
+  [
+   "detectPluginSource apps/cli/src/tui/interactive-config.ts:141",
+   "detectPluginSource sdk/packages/core/src/settings/settings-service.ts:67"
+  ],
+  [
+   "detectSource apps/cli/src/tui/interactive-config.ts:131",
+   "detectSource sdk/packages/core/src/settings/settings-service.ts:54"
+  ],
+  [
+   "displayFileName sdk/packages/ui/components/agent-chat/tool-summary/paths.ts:51",
+   "getDisplayNameFromPath apps/vscode/webview-ui/src/components/cline-rules/RuleRow.tsx:19"
+  ],
+  [
+   "escapeHtml apps/cli/src/session/export.ts:926",
+   "escapeHtml apps/vscode/src/dev/mcp-oauth-test-server/server.ts:778"
+  ],
+  [
+   "formatRelativeTime apps/cli/src/tui/components/dialogs/checkpoint-picker.tsx:20",
+   "formatRelativeTime apps/cline-hub/src/webview/src/App.tsx:263"
+  ],
+  [
+   "formatStructuredCommand apps/cli/src/utils/helpers.ts:94",
+   "formatStructuredCommand apps/vscode/src/sdk/message-translator.ts:1049"
+  ],
+  [
+   "formatTokenCount apps/cli/src/tui/components/model-selector/model-selector.tsx:49",
+   "formatTokenCount apps/cli/src/tui/utils/compaction-status.ts:53"
+  ],
+  [
+   "isLocalBindHost apps/cline-hub/src/options.ts:64",
+   "isLoopbackHost sdk/packages/core/src/remote/remote-environments.ts:1491"
+  ],
+  [
+   "isNodeLauncher sdk/packages/shared/src/runtime/build-env.ts:57",
+   "isRuntimeExecutable sdk/packages/core/src/runtime/tools/subprocess-sandbox.ts:87"
+  ],
+  [
+   "isPathWithin apps/cli/src/tui/interactive-config.ts:261",
+   "isPathWithin apps/vscode/src/core/hooks/hook-factory.ts:747"
+  ],
+  [
+   "isRecord apps/cli/script/publish-npm.ts:58",
+   "isRecord apps/cli/src/utils/helpers.ts:396"
+  ],
+  [
+   "makeUnifiedDiff apps/cli/src/tui/utils/diff.ts:42",
+   "makeUnifiedDiff sdk/packages/ui/components/agent-chat/tool-summary/diff.ts:55"
+  ],
+  [
+   "modelSelectionOf sdk/packages/core/src/cron/service/schedule-tool.ts:234",
+   "modelSelectionOf sdk/packages/core/src/tasks/agenda-task-tool.ts:131"
+  ],
+  [
+   "normalizeCommandDescription apps/cli/src/tui/commands/slash-command-registry.ts:143",
+   "sanitizeTerminalTitleText apps/cli/src/tui/utils/terminal-title.ts:17"
+  ],
+  [
+   "normalizeLanguage apps/cline-hub/src/webview/src/components/ai-elements/code-block.tsx:101",
+   "normalizeLanguage sdk/packages/ui/components/markdown.ts:210"
+  ],
+  [
+   "normalizeProviderId apps/cli/src/utils/provider-auth.ts:13",
+   "normalizeProviderId apps/vscode/src/sdk/model-catalog/provider-id.ts:79"
+  ],
+  [
+   "normalizeSessionTitle sdk/packages/core/src/cloud/state.ts:19",
+   "normalizeTitle sdk/packages/core/src/services/session-data.ts:235"
+  ],
+  [
+   "normalizeStringRecord apps/vscode/src/hosts/vscode/mcp-settings-legacy-migration.ts:77",
+   "normalizeStringRecord sdk/packages/core/src/hub/server/handlers/connector-handlers.ts:31"
+  ],
+  [
+   "normalizeValue sdk/packages/llms/scripts/generate-models.ts:30",
+   "normalizeValue sdk/packages/ui/components/agent-chat/tool-summary/parsers.ts:13"
+  ],
+  [
+   "normalizedTags sdk/packages/core/src/cron/service/schedule-tool.ts:244",
+   "uniqueTrimmed sdk/packages/core/src/services/providers/local-provider-service.ts:227"
+  ],
+  [
+   "okReply sdk/packages/core/src/cron/service/schedule-command-service.ts:55",
+   "okReply sdk/packages/core/src/hub/server/handlers/context.ts:124"
+  ],
+  [
+   "parseAskQuestionInput apps/cli/src/tui/utils/tool-parsing.ts:282",
+   "parseAskQuestionInput sdk/packages/ui/components/agent-chat/tool-summary/parsers.ts:193"
+  ],
+  [
+   "parseEditorInput apps/cli/src/tui/utils/tool-parsing.ts:135",
+   "parseEditorInput sdk/packages/ui/components/agent-chat/tool-summary/parsers.ts:128"
+  ],
+  [
+   "parseRunCommandsInput apps/cli/src/tui/utils/tool-parsing.ts:104",
+   "parseRunCommandsInput sdk/packages/ui/components/agent-chat/tool-summary/parsers.ts:84"
+  ],
+  [
+   "parseSearchInput apps/cli/src/tui/utils/tool-parsing.ts:153",
+   "parseSearchInput sdk/packages/ui/components/agent-chat/tool-summary/parsers.ts:150"
+  ],
+  [
+   "parseSpawnAgentInput apps/cli/src/tui/utils/tool-parsing.ts:180",
+   "parseSpawnAgentInput sdk/packages/ui/components/agent-chat/tool-summary/parsers.ts:179"
+  ],
+  [
+   "parseStdioCommand apps/cli/src/wizards/mcp/index.ts:71",
+   "tokenizeArgs apps/cli/src/utils/chat-commands.ts:195"
+  ],
+  [
+   "previewText apps/cli/src/tui/utils/pasted-snippets.ts:20",
+   "previewText apps/cline-hub/src/webview/src/components/views/settings/extensions-view.tsx:263"
+  ],
+  [
+   "readHubContextString sdk/packages/core/src/hub/server/handlers/session-handlers.ts:55",
+   "readStringOption sdk/packages/llms/src/providers/vendors/vertex.ts:30"
+  ],
+  [
+   "readString apps/cli/src/connectors/adapters/discord.ts:173",
+   "readString sdk/packages/core/src/hub/server/handlers/mcp-apps-handlers.ts:14"
+  ],
+  [
+   "readString apps/vscode/src/sdk/model-catalog/effective-config.ts:124",
+   "readStringOption sdk/packages/llms/src/providers/vendors/vertex.ts:30"
+  ],
+  [
+   "readString sdk/packages/core/src/hub/server/handlers/mcp-apps-handlers.ts:14",
+   "stringValue apps/cli/src/commands/schedule/import-export.ts:25"
+  ],
+  [
+   "resolveFilePath sdk/packages/core/src/extensions/tools/executors/apply-patch.ts:59",
+   "resolveFilePath sdk/packages/core/src/extensions/tools/executors/editor.ts:42"
+  ],
+  [
+   "safeJsonStringify apps/cli/src/utils/helpers.ts:56",
+   "safeJsonStringify sdk/packages/shared/src/parse/json.ts:104"
+  ],
+  [
+   "shortenPath apps/cli/src/tui/utils/tool-parsing.ts:353",
+   "shortenPath sdk/packages/ui/components/agent-chat/tool-summary/paths.ts:60"
+  ],
+  [
+   "stringifyError apps/cli/src/tui/components/dialogs/mcp-manager-dialog.tsx:23",
+   "toErrorMessage apps/cli/src/wizards/mcp/oauth.ts:8"
+  ],
+  [
+   "truncateEnd apps/cli/src/tui/components/autocomplete-dropdown.tsx:108",
+   "truncateEnd apps/cli/src/tui/components/status-bar.tsx:138"
+  ],
+  [
+   "truncatePrompt apps/cli/src/tui/components/queued-prompts.tsx:7",
+   "truncatePrompt apps/vscode/webview-ui/src/components/chat/chat-view/components/layout/QueuedPrompts.tsx:6"
+  ]
+ ]
+}

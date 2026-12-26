@@ -194,6 +194,8 @@ const MARK = {
   buffer: ['$buf'],
   fn: ['$cb', '$fn'],
 }
+// Not a list, and not a note like { $date: 0 }, which stands for something else.
+const isPlain = (v) => typeof v === 'object' && !Array.isArray(v) && !Object.keys(v)[0]?.startsWith('$')
 export function fits(s, v) {
   const open = s.t === 'unknown' || s.t === 'none' || s.t === 'hole'
   if (v === undefined || v?.$u || v?.$omit) return open || Boolean(s.o)
@@ -226,9 +228,9 @@ export function fits(s, v) {
         typeof v === 'object' && Boolean(s.w || (!Array.isArray(v) && !Object.keys(v)[0]?.startsWith('$')))
       )
     case 'dict':
-      return typeof v === 'object' && Object.values(v).every((x) => fits(s.of, x))
+      return isPlain(v) && Object.values(v).every((x) => fits(s.of, x))
     case 'object':
-      return typeof v === 'object' && Object.entries(s.p).every(([k, x]) => fits(x, v[k]))
+      return isPlain(v) && Object.entries(s.p).every(([k, x]) => fits(x, v[k]))
   }
   return true
 }

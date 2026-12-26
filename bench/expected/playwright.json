@@ -1,0 +1,151 @@
+{
+ "flocks": [
+  [
+   "toButtonsMask packages/playwright-core/src/server/chromium/crProtocolHelper.ts:119",
+   "toButtonsMask packages/playwright-core/src/server/firefox/ffInput.ts:66",
+   "toButtonsMask packages/playwright-core/src/server/webkit/webview/wvInput.ts:45",
+   "toButtonsMask packages/playwright-core/src/server/webkit/wkInput.ts:41"
+  ],
+  [
+   "isRegExp packages/isomorphic/rtti.ts:19",
+   "isRegExp packages/isomorphic/urlMatch.ts:106",
+   "isRegExp packages/protocol/src/serializers.ts:196"
+  ],
+  [
+   "quote packages/isomorphic/codegen/csharp.ts:363",
+   "quote packages/isomorphic/codegen/java.ts:308",
+   "quote packages/isomorphic/codegen/python.ts:317"
+  ],
+  [
+   "addSuffixToFilePath packages/playwright/src/util.ts:161",
+   "addSuffixToFilePath packages/utils/fileUtils.ts:78"
+  ],
+  [
+   "authAttemptKey packages/playwright-core/src/server/bidi/bidiNetworkManager.ts:450",
+   "authAttemptKey packages/playwright-core/src/server/chromium/crNetworkManager.ts:966"
+  ],
+  [
+   "base64ByteLength packages/isomorphic/base64.ts:17",
+   "base64ByteLength packages/trace-viewer/src/ui/networkResourceDetails.tsx:554"
+  ],
+  [
+   "browserDirectoryToMarkerFilePath packages/playwright-core/src/server/registry/index.ts:1320",
+   "browserDirectoryToMarkerFilePath packages/playwright-core/src/server/registry/oopDownloadBrowserMain.ts:45"
+  ],
+  [
+   "bytesToString packages/isomorphic/formatUtils.ts:43",
+   "bytesToString packages/playwright-core/src/tools/trace/traceRequests.ts:187"
+  ],
+  [
+   "calculateSha1 packages/playwright-core/src/tools/cli-client/program.ts:487",
+   "calculateSha1 packages/utils/crypto.ts:25"
+  ],
+  [
+   "expectTypes packages/playwright/src/matchers/matcherHint.ts:59",
+   "expectTypes packages/playwright/src/util.ts:149"
+  ],
+  [
+   "formatRouteStatus packages/playwright-core/src/tools/trace/traceRequests.ts:204",
+   "formatRouteStatus packages/trace-viewer/src/ui/networkTab.tsx:269"
+  ],
+  [
+   "hashStringToInt packages/html-reporter/src/utils.ts:18",
+   "tagNameToColor packages/trace-viewer/src/ui/tag.tsx:32"
+  ],
+  [
+   "indent packages/playwright/src/matchers/toMatchSnapshot.ts:456",
+   "indent packages/playwright/src/reporters/base.ts:650"
+  ],
+  [
+   "isForbiddenHeader browser_patches/firefox/juggler/NetworkObserver.js:895",
+   "isForbiddenHeader packages/playwright-core/src/server/network.ts:111"
+  ],
+  [
+   "isLoadedSecurely packages/playwright-core/src/server/webkit/webview/wvPage.ts:1257",
+   "isLoadedSecurely packages/playwright-core/src/server/webkit/wkPage.ts:1365"
+  ],
+  [
+   "isObject packages/isomorphic/rtti.ts:32",
+   "isObject packages/playwright/src/matchers/expectLibrary.ts:1699"
+  ],
+  [
+   "languageForFile packages/playwright-core/src/server/recorder.ts:581",
+   "languageForFile packages/playwright-core/src/tools/dashboard/dashboardController.ts:46"
+  ],
+  [
+   "libPath packages/playwright-core/src/package.ts:25",
+   "libPath packages/playwright/src/package.ts:24"
+  ],
+  [
+   "parseRemoteAddress packages/playwright-core/src/server/webkit/webview/wvPage.ts:1227",
+   "parseRemoteAddress packages/playwright-core/src/server/webkit/wkPage.ts:1330"
+  ],
+  [
+   "parseSettings packages/playwright-core/src/server/launchApp.ts:98",
+   "parseSettings packages/playwright-core/src/tools/dashboard/dashboardApp.ts:178"
+  ],
+  [
+   "parseURL packages/isomorphic/urlMatch.ts:281",
+   "parseURL packages/playwright-core/src/server/network.ts:183"
+  ],
+  [
+   "pathMatches packages/playwright-core/src/server/network.ts:70",
+   "pathMatches packages/playwright-core/src/tools/backend/cookies.ts:178"
+  ],
+  [
+   "printSubstring packages/playwright/src/matchers/expectLibrary.ts:508",
+   "printSubstring packages/playwright/src/matchers/matcherHint.ts:90"
+  ],
+  [
+   "serializeError packages/playwright-core/src/client/errors.ts:52",
+   "serializeError packages/playwright-core/src/server/errors.ts:67"
+  ],
+  [
+   "serializePlainValue packages/protocol/src/serializers.ts:114",
+   "serializeResult packages/playwright-core/src/server/dispatchers/jsHandleDispatcher.ts:92"
+  ],
+  [
+   "titleCase utils/generate_channels.js:30",
+   "toPascal packages/isomorphic/codegen/csharp.ts:295"
+  ],
+  [
+   "wkMillisToRoundishMillis packages/playwright-core/src/server/webkit/webview/wvInterceptableRequest.ts:164",
+   "wkMillisToRoundishMillis packages/playwright-core/src/server/webkit/wkInterceptableRequest.ts:165"
+  ]
+ ],
+ "drifted": [
+  [
+   "toModifiersMask packages/playwright-core/src/server/chromium/crProtocolHelper.ts:106",
+   "toModifiersMask packages/playwright-core/src/server/firefox/ffInput.ts:43",
+   "toModifiersMask packages/playwright-core/src/server/webkit/wkInput.ts:27"
+  ],
+  [
+   "escapeHTML packages/isomorphic/stringUtils.ts:161",
+   "escapeHTML packages/web/src/ansi2html.ts:144"
+  ],
+  [
+   "formatObject packages/isomorphic/codegen/csharp.ts:251",
+   "formatObject packages/isomorphic/stringUtils.ts:50"
+  ],
+  [
+   "indent packages/playwright/src/matchers/toMatchAriaSnapshot.ts:185",
+   "indent packages/playwright/src/matchers/toMatchSnapshot.ts:456"
+  ],
+  [
+   "isError packages/isomorphic/rtti.ts:36",
+   "isError packages/protocol/src/serializers.ts:208"
+  ],
+  [
+   "parseVersion utils/check_dependency_age.js:68",
+   "parseVersion utils/roll_stable_test_runner.mjs:56"
+  ],
+  [
+   "rewriteError packages/playwright-core/src/server/chromium/crExecutionContext.ts:100",
+   "rewriteError packages/playwright-core/src/server/firefox/ffExecutionContext.ts:109"
+  ],
+  [
+   "sanitizeForFilePath packages/playwright-core/src/tools/backend/tab.ts:816",
+   "sanitizeForFilePath packages/utils/fileUtils.ts:84"
+  ]
+ ]
+}

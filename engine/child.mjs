@@ -1,23 +1,28 @@
 // The only file that ever runs code from the repo, always inside a locked process.
 import {
   AWAY,
+  breath,
+  budget,
   byHand,
   call,
   digest,
   finish,
   HOME,
+  hurry,
   job,
   live,
   load,
   sameDice,
   say,
-  stopwatch,
   takeMarks,
+  takePatterns,
   throwOut,
   travel,
+  wasTired,
+  workedHard,
 } from './jail.mjs'
 import { calls } from './live.mjs'
-import { blindSpots, sawStandIn, ser } from './ser.mjs'
+import { blindSpots, cannotSee, sawStandIn, ser } from './ser.mjs'
 import { dreamer, nudger } from './random.mjs'
 import { fits, meet, numbersIn, questions, take } from './shapes.mjs'
 
@@ -25,6 +30,7 @@ const write = (x) => {
   try {
     return JSON.stringify(ser(x))
   } catch {
+    cannotSee()
     return '?'
   }
 }
@@ -41,7 +47,11 @@ function askList(sig, max, more) {
   if (!more) asked.set(id, list)
   return list
 }
-const ready = (q) => ({ q, things: q.some(isThing) })
+const ready = (q) => ({
+  q,
+  things: q.some(isThing),
+  large: q.some((v) => largest(v) > LARGE) && q.map((v) => (largest(v) > LARGE ? 'L' : '-')).join(''),
+})
 // Some types are huge, and so are the questions about them. A list stops after three million letters. That depends on
 // the questions alone, so it is the same on every computer.
 const LETTERS = 3_000_000
@@ -62,6 +72,7 @@ const upTo = function* (n, make) {
 // with the same objects inside, or a deep one. One that may be changed, or a frozen one. "0=" is the answer itself
 // being part of the input, "3!" the third thing in it being frozen.
 function nature(o, args) {
+  if (!isThing(o)) return ''
   const given = new Set()
   const look = (x, depth, visit) => {
     if (!isThing(x) || depth > 4 || visit(x) === false) return
@@ -71,15 +82,19 @@ function nature(o, args) {
   look(args, -1, (x) => given.size < 400 && !given.has(x) && Boolean(given.add(x)))
   let n = 0
   let out = ''
-  look(o, 0, (x) => {
-    if (n > 60) return false
-    if (Object.isFrozen(x)) out += n + '!'
-    if (given.has(x)) {
-      out += n++ + '='
-      return false
-    }
-    n++
-  })
+  try {
+    look(o, 0, (x) => {
+      if (n > 60) return false
+      if (Object.isFrozen(x)) out += n + '!'
+      if (given.has(x)) {
+        out += n++ + '='
+        return false
+      }
+      n++
+    })
+  } catch {
+    cannotSee()
+  }
   return out
 }
 // One answer as text: what came back or was thrown, what happened to the input, which callbacks were called.
@@ -93,22 +108,86 @@ function answer(fn, question, watchInput) {
     throwOut()
     return { promise: true }
   }
-  let text = r.e ? 'E:' + r.e.name + (byHand(r.e) ? ':' + r.e.message : '') : write(r.o)
-  const out = text
-  let changed = false
-  if (watchInput && question.things) {
-    const after = write(args)
-    if (after !== (question.before ??= write(question.q.map(live)))) {
-      text += ' ~ ' + after
-      changed = true
-    }
-  }
-  if (calls.length) text += ' > ' + write(calls.slice(0, 50))
-  if (sawStandIn()) {
+  // To look at an answer is to run code as well: a getter, an iterator, a toJSON.
+  const seen = call(
+    () => {
+      let text = r.e ? 'E:' + r.e.name + (byHand(r.e) ? ':' + r.e.message : '') : write(r.o)
+      const out = text
+      let changed = false
+      if (watchInput && question.things) {
+        const after = write(args)
+        if (after !== (question.before ??= write(question.q.map(live)))) {
+          text += ' ~ ' + after
+          changed = true
+        }
+      }
+      if (calls.length) text += ' > ' + write(calls.slice(0, 50))
+      return { text, out, args, r, changed, sort: nature(r.o, question.things ? args : []) }
+    },
+    [],
+    true,
+  )
+  const foreign = sawStandIn() // always asked, because it is remembered until somebody does
+  if (!seen || foreign) {
     throwOut()
     return null
   }
-  return { text, out, args, r, changed, sort: isThing(r.o) ? nature(r.o, question.things ? args : []) : '' }
+  return seen.o
+}
+// dashes(n) hands back a line of n dashes, and nobody has to see 600 million of them. Whoever hands back more or works
+// harder the larger a number gets is not asked about the largest ones. To find out, it is asked about 200,000 first.
+// Its own numbers are another matter, because somebody may stop at half a million. When those are too large as well,
+// nobody can be certain.
+const LARGE = 200_000
+const TOO_LARGE = 2_000_000
+const largest = (v) =>
+  typeof v === 'number' ? v : isThing(v) ? Object.values(v).reduce((n, x) => Math.max(n, largest(x)), 0) : 0
+const scale = (v, top) =>
+  typeof v === 'number'
+    ? v > LARGE
+      ? Math.round((v / top) * LARGE)
+      : v
+    : Array.isArray(v)
+      ? v.map((x) => scale(x, top))
+      : isThing(v)
+        ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, scale(x, top)]))
+        : v
+const isBulky = (o, depth = 0) => {
+  if (typeof o === 'string') return o.length > LARGE / 10
+  if (!isThing(o)) return false
+  try {
+    const size = Math.max(...['length', 'size', 'byteLength'].map((k) => Number(o[k]) || 0))
+    return (
+      size > LARGE / 10 ||
+      (depth < 2 &&
+        Object.values(o)
+          .slice(0, 20)
+          .some((x) => isBulky(x, depth + 1)))
+    )
+  } catch {
+    return false
+  }
+}
+function modest(fn, own = []) {
+  const near = new Set(own.flatMap((n) => [n - 1, n, n + 1]))
+  const grows = new Map() // which of its parameters are large -> whether that makes it work harder
+  return ({ q, large }) => {
+    if (!large) return false
+    if (!grows.has(large)) {
+      const top = Math.max(...q.map(largest))
+      const r = call(
+        fn,
+        q.map((v) => live(scale(v, top))),
+      )
+      grows.set(large, workedHard(LARGE / 10) || (Boolean(r) && isBulky(r.o)))
+      throwOut()
+    }
+    if (!grows.get(large)) return false
+    const top = Math.max(...q.map(largest))
+    if (!near.has(top)) return true
+    if (top > TOO_LARGE) cannotSee()
+    return top > TOO_LARGE
+  }
 }
 async function open(item) {
   try {
@@ -130,13 +209,19 @@ async function survey(item) {
   if (!fn) return { skip: fn === undefined ? 'load' : 'gone' }
   let list = askList(job.sigs[item.s], item.alone ? 12 : job.max)
   if (item.alone) list = list.slice(0, 12)
-  const late = stopwatch(3000, list.length)
+  const tired = budget(60_000_000, 20_000)
+  const spared = modest(fn)
   const lines = []
   let bad = 0
   let watchInput = true
+  takePatterns()
   sameDice()
   for (const question of list) {
-    if (late()) return { skip: 'slow' }
+    if (tired()) return { skip: 'slow' }
+    if (spared(question)) {
+      lines.push('large')
+      continue
+    }
     const a = answer(fn, question, watchInput)
     if (a?.promise) return { skip: 'async' }
     if (!a) bad++
@@ -147,7 +232,12 @@ async function survey(item) {
     else if (watchInput === true && lines.length >= 10) watchInput = false
   }
   if (bad > lines.length * 0.4) return { skip: 'outside' }
-  return item.alone ? { alone: 1 } : { fp: digest().update(lines.join('\n')).digest('base64').slice(0, 16) }
+  if (item.alone) return { alone: 1 }
+  const rx = takePatterns()
+  return {
+    fp: digest().update(lines.join('\n')).digest('base64').slice(0, 16),
+    ...(rx.length && { rx }),
+  }
 }
 
 // Handing back a piece of the input, like (row) => row.id, is not work worth sharing.
@@ -161,19 +251,27 @@ function pieces(v, path, depth, out) {
 
 const distinct = (list) => [...new Map(list.map((v) => [JSON.stringify(v), v])).values()]
 
-// Functions that agree on every question they were both allowed to get. Most are allowed everything.
+// Functions that agree on every question they were both allowed to get. Most are allowed everything. Where a slow one
+// had no time to answer, nobody knows, and then nobody can be certain either.
+const isSilent = (p, i) => p.barred.has(i) || p.tired.has(i)
 function families(people) {
   const all = []
-  for (const p of people.toSorted((a, b) => a.barred.size - b.barred.size)) {
-    const agrees = (o) => {
-      if (!p.barred.size && !o.barred.size) return p.print === o.print
-      return p.lines.every(
-        (line, i) => (line === o.lines[i] && p.sorts[i] === o.sorts[i]) || p.barred.has(i) || o.barred.has(i),
-      )
-    }
+  const missing = (p) => p.barred.size + p.tired.size
+  const agree = (p, o, i) => p.lines[i] === o.lines[i] && p.sorts[i] === o.sorts[i]
+  for (const p of people.toSorted((a, b) => missing(a) - missing(b))) {
+    const agrees = (o) =>
+      p.print === o.print ||
+      (missing(p) + missing(o) > 0 &&
+        p.lines.every((_, i) => agree(p, o, i) || isSilent(p, i) || isSilent(o, i)))
     let home
     for (const f of all) if ((!home || f.length > home.length) && f.every(agrees)) home = f
-    home ? home.push(p) : all.push([p])
+    if (!home) {
+      all.push([p])
+      continue
+    }
+    const unknown = (o) => (i) => p.tired.has(i) !== o.tired.has(i) && !p.barred.has(i) && !o.barred.has(i)
+    if (home.some((o) => [...p.tired, ...o.tired].some(unknown(o)))) p.blind++
+    home.push(p)
   }
   return all
 }
@@ -183,7 +281,7 @@ function inWords(families) {
   const out = []
   for (const f of families) {
     const [p] = f
-    const same = ([o]) => p.lines.every((l, i) => l === o.lines[i] || p.barred.has(i) || o.barred.has(i))
+    const same = ([o]) => p.lines.every((l, i) => l === o.lines[i] || isSilent(p, i) || isSilent(o, i))
     const home = out.findIndex(same)
     if (home < 0) out.push(f)
     else out[home] = [...out[home], ...f]
@@ -235,25 +333,40 @@ const accepts = ({ own, rest }, q) => {
 }
 // Asks one function a list of questions. False if it is too slow to finish. common(i): whether everybody in the
 // group gets question i. Only those count as evidence that the group has something to say.
-function interview(p, list, at, common) {
+async function interview(p, list, at, common, numbers) {
   say({ at, sub: p.ks[0] })
   say({ alive: 1 }) // it is loaded already, so silence now means that a question hangs
-  const late = stopwatch(30000, list.length)
+  const tired = budget(400_000_000, 100_000)
+  const spared = modest(p.fn, numbers)
+  await breath()
   takeMarks()
   p.lines = []
   p.sorts = []
   p.barred = new Set()
+  p.tired = new Set() // questions it had no time for
+  let often = 0
   sameDice()
   for (const [i, question] of list.entries()) {
+    if (i % 1000 === 999) {
+      travel(HOME)
+      await breath()
+    }
     travel(job.kind === 'cross' && i % 2 ? AWAY : HOME)
-    if (late()) return false
+    if (tired()) {
+      hurry()
+      travel(HOME)
+      return false
+    }
     if (!accepts(p.m, question.q)) {
       p.barred.add(i)
       p.lines.push('')
       p.sorts.push('')
       continue
     }
-    const a = answer(p.fn, question, true)
+    const spare = spared(question)
+    const a = spare ? null : answer(p.fn, question, true)
+    if (spare || (!a && wasTired())) p.tired.add(i)
+    if (!a && !spare && wasTired()) hurry(++often)
     if (!a || a.promise) {
       p.lines.push('-')
       p.sorts.push('')
@@ -287,6 +400,7 @@ function interview(p, list, at, common) {
       p.whole = p.whole.filter((path) => write(reach(fresh, path)) === a.text)
     }
   }
+  hurry()
   travel(HOME)
   p.print = digest().update(p.lines.join('\n')).update(p.sorts.join('\n')).digest('base64')
   for (const [file, spots] of takeMarks()) {
@@ -297,7 +411,7 @@ function interview(p, list, at, common) {
   say({ at, sub: p.ks[0] }) // what follows is our own work, and that may take a while
   return true
 }
-function interviews(part, list, at) {
+async function interviews(part, list, at) {
   const picky = part.filter((p) => p.m.own)
   const known = new Map()
   const common = (i) =>
@@ -308,7 +422,10 @@ function interviews(part, list, at) {
         picky.every((p) => accepts(p.m, list[i].q)),
       )
       .get(i)
-  return families(part.filter((p) => interview(p, list, at, common)))
+  const numbers = pooled(part, 'numbers', Infinity)
+  const all = []
+  for (const p of part) if (await interview(p, list, at, common, numbers)) all.push(p)
+  return families(all)
 }
 const pooled = (part, what, max) => take(distinct(part.flatMap((p) => p.m[what] ?? [])), max)
 // What only some of a group know: one of them mentions .json5, the others do not. If they differ at all, then there.
@@ -444,10 +561,10 @@ async function cross(group, at) {
     }
   }
   const many = (part) => part.length > 1 || part[0]?.ks.length > 1
-  const ask = (part, list) => {
+  const ask = async (part, list) => {
     const heard = new Set(list.map((x) => JSON.stringify(x.q)))
     for (const p of part) p.heard = [...p.heard, heard]
-    const all = interviews(part, list, at)
+    const all = await interviews(part, list, at)
     if (all.length > 1) quarrel(all, list, at, group.any)
     return all.filter(many)
   }
@@ -467,22 +584,23 @@ async function cross(group, at) {
   // them say something else then go to everybody, and that breaks up the crowd.
   if (everybody.length > 8) {
     const first = []
-    const people = everybody.filter((p) => {
+    const people = []
+    for (const p of everybody) {
       const alone = { ...person(0, p.fn, p.m, p.text), ks: p.ks }
       const own = group.simple
         ? [...take(p.m.must, 700), ...take(p.m.probes, 300)].map(ready)
         : take(about([p]).list, 400)
-      if (!interview(alone, [...own, ...exam(group, [p], 500)], at, () => true)) return false
-      if (alone.said.size < 2 && alone.seen.size < 3) return false
+      if (!(await interview(alone, [...own, ...exam(group, [p], 500)], at, () => true, p.m.numbers))) continue
+      if (alone.said.size < 2 && alone.seen.size < 3) continue
       first.push(...unusual(alone, 6).slice(0, 6))
-      return true
-    })
-    queue = ask(people, distinct(first).map(ready))
+      people.push(p)
+    }
+    queue = await ask(people, distinct(first).map(ready))
   }
   while (queue.length) {
     const part = queue.shift()
     if (!part[0].started) {
-      queue.push(...start(part))
+      queue.push(...(await start(part)))
       continue
     }
     // The questions made from somebody's own words. None of them may be left out, so they come a few thousand at a time.
@@ -493,7 +611,7 @@ async function cross(group, at) {
         return !heard.some((set) => set.has(text))
       })
       if (left.length) {
-        queue.push(...ask(part, left.slice(0, 6000).map(ready)))
+        queue.push(...(await ask(part, left.slice(0, 6000).map(ready))))
         continue
       }
     }
@@ -501,14 +619,14 @@ async function cross(group, at) {
       const { cut, list } = about(part)
       if (!cut) {
         for (const p of part) p.done = true
-        queue.push(...ask(part, list))
+        queue.push(...(await ask(part, list)))
         continue
       }
       const who = part.find((p) => !p.done)
       const turns = new Set(part.filter((p) => p.done).map((p) => p.text)).size
       if (turns < 6 && isTelling(part[0])) {
         for (const p of part) if (p.text === who.text) p.done = true
-        queue.push(...ask(part, about([who]).list))
+        queue.push(...(await ask(part, about([who]).list)))
         continue
       }
     }
@@ -520,11 +638,17 @@ async function cross(group, at) {
       const size =
         Math.min(job.exam * 5, Math.max(...part.map((p) => effort(code(p.fn))))) *
         (numbersIn(group.need) > 4 ? 2 : 1)
-      sitting = ask(part, exam(group, part, Math.ceil(size / 2)))
-      for (const round of [1, 2])
-        sitting = sitting.flatMap((f) =>
-          f[0].returned && f[0].said.size > 1 ? ask(f, around(group, f, Math.ceil(size / 4), round)) : [f],
-        )
+      sitting = await ask(part, exam(group, part, Math.ceil(size / 2)))
+      for (const round of [1, 2]) {
+        const next = []
+        for (const f of sitting)
+          next.push(
+            ...(f[0].returned && f[0].said.size > 1
+              ? await ask(f, around(group, f, Math.ceil(size / 4), round))
+              : [f]),
+          )
+        sitting = next
+      }
     }
     for (const same of sitting) {
       // If they are all written the same, then what never ran is the same as well.
@@ -539,7 +663,7 @@ async function compare(group, at) {
   const people = await gather(group, at)
   const sig = JSON.stringify({ need: group.need, ...(group.rest && { rest: 1 }) })
   const list = [...askList(sig, 160), ...exam(group, people, job.exam)]
-  const all = interviews(people, list, at)
+  const all = await interviews(people, list, at)
   if (all.length > 1) quarrel(all, list, at)
 }
 
@@ -763,6 +887,7 @@ async function find(item) {
 
 const work = { survey, cross, compare, find }[job.kind]
 for (let i = 0; i < job.items.length; i++) {
+  await breath()
   say({ at: i })
   const r = await work(job.items[i], i)
   if (r) say({ i, ...r })

@@ -1,0 +1,469 @@
+{
+ "flocks": [
+  [
+   "isObject code/core/src/common/presets.ts:33",
+   "isObject code/core/src/common/utils/project-record/project-record.ts:103",
+   "isPlainObject code/core/src/shared/open-service/plain-object.ts:24",
+   "isPlainObject code/core/src/shared/open-service/service-error-serialization.ts:33",
+   "isRecord agent-eval/lib/utils/type.ts:1",
+   "isRecord code/core/src/common/js-package-manager/pnpm-build-approvals.ts:4",
+   "isRecord code/core/src/common/utils/effects.ts:199"
+  ],
+  [
+   "errorMessage code/renderers/web-components/src/docgen/component-docgen/utils.ts:14",
+   "messageOf agent-eval/scripts/analyze-results.ts:155",
+   "messageOf agent-eval/scripts/compare-results.ts:64",
+   "messageOf agent-eval/scripts/judge-ds-misuse.ts:163",
+   "messageOf code/core/src/core-server/utils/watch-files.ts:25",
+   "messageOf code/lib/cli-storybook/src/automigrate/fix-files.ts:21"
+  ],
+  [
+   "escapePatternForRegex code/core/src/common/js-package-manager/util.ts:27",
+   "escapeRegExp code/addons/a11y/src/withVisionSimulator.ts:9",
+   "escapeRegExp scripts/ci/utils/workspace.ts:11",
+   "escapeRegExp scripts/eval/collect-pr-data.ts:1542"
+  ],
+  [
+   "hasNoTemplate code/frameworks/angular-vite/src/client/decorateStory.ts:49",
+   "hasNoTemplate code/frameworks/angular-vite/src/client/renderer/StorybookModule.ts:37",
+   "hasNoTemplate code/frameworks/angular/src/client/angular-beta/StorybookModule.ts:37",
+   "hasNoTemplate code/frameworks/angular/src/client/decorateStory.ts:49"
+  ],
+  [
+   "isObjectValue code/renderers/web-components/src/snippet-values.ts:115",
+   "isRecord code/renderers/web-components/src/docgen/component-docgen/utils.ts:1",
+   "isRecord scripts/eval/lib/result-docs.ts:521",
+   "isRecordObject code/core/src/core-server/utils/runtime-instance-registry.ts:219"
+  ],
+  [
+   "layoutIdFor code/frameworks/tanstack-react/src/routing/duplicate-tree.ts:67",
+   "removeTrailingSlash code/frameworks/nextjs-vite/src/export-mocks/link/index.tsx:12",
+   "removeTrailingSlash code/frameworks/nextjs/src/export-mocks/link/index.tsx:12",
+   "removeTrailingSlash code/lib/vite-plugin-storybook-nextjs/src/plugins/next-mocks/alias/link/index.tsx:13"
+  ],
+  [
+   "code code/addons/vitest/src/node/toolset/format.ts:288",
+   "code ecosystem-qa/lib/plan-cells.ts:1",
+   "code ecosystem-qa/lib/plan-diff.ts:6"
+  ],
+  [
+   "docgenQueryStaticPath code/core/src/shared/open-service/services/docgen/paths.ts:15",
+   "mdxQueryStaticPath code/core/src/core-server/utils/manifests/mdx-manifest.ts:82",
+   "storyDocsQueryStaticPath code/core/src/shared/open-service/services/story-docs/paths.ts:15"
+  ],
+  [
+   "formatGhostStories scripts/eval/lib/publish-trial.ts:308",
+   "formatPassedTotal scripts/eval/eval.ts:286",
+   "formatStoryRender scripts/eval/lib/publish-trial.ts:299"
+  ],
+  [
+   "formatHash code/frameworks/nextjs-vite/src/export-mocks/link/index.tsx:49",
+   "formatHash code/frameworks/nextjs/src/export-mocks/link/index.tsx:49",
+   "formatHash code/lib/vite-plugin-storybook-nextjs/src/plugins/next-mocks/alias/link/index.tsx:50"
+  ],
+  [
+   "isAgentFacingError code/addons/mcp/src/tools/toolset-tools.ts:68",
+   "isAgentFacingError code/core/src/cli/tools/run.ts:122",
+   "isAgentFacingError code/lib/mcp/src/tools/register.ts:218"
+  ],
+  [
+   "isBareTypeName code/lib/angular-cm/src/type-detail.ts:22",
+   "isValidIdentifier code/frameworks/angular-vite/src/snippet-values.ts:19",
+   "isValidIdentifier code/frameworks/angular/src/client/angular-beta/ComputesTemplateFromComponent.ts:16"
+  ],
+  [
+   "isFunction code/core/src/common/presets.ts:35",
+   "isFunction code/core/src/highlight/utils.ts:76",
+   "isFunction code/core/src/manager-api/modules/layout.ts:20"
+  ],
+  [
+   "normalize code/lib/angular-cm/src/analyzer/__testutils__/inline-source.ts:48",
+   "normalizePath code/core/src/common/utils/tsconfig.ts:473",
+   "slash code/core/src/shared/utils/paths.ts:8"
+  ],
+  [
+   "parseAgentArgs scripts/eval/run-batch.ts:645",
+   "parseClaudeEfforts scripts/eval/run-batch.ts:656",
+   "parseList code/core/src/common/utils/cli.ts:64"
+  ],
+  [
+   "parsePath code/frameworks/nextjs-vite/src/export-mocks/link/index.tsx:15",
+   "parsePath code/frameworks/nextjs/src/export-mocks/link/index.tsx:15",
+   "parsePath code/lib/vite-plugin-storybook-nextjs/src/plugins/next-mocks/alias/link/index.tsx:16"
+  ],
+  [
+   "plural ecosystem-qa/qa-plan.ts:89",
+   "pluralize code/addons/vitest/src/node/toolset/format.ts:97",
+   "pluralize code/core/src/manager/components/review/screens/SummaryScreen.tsx:263"
+  ],
+  [
+   "toPosix agent-eval/lib/agentic-reference/comparison/emit.ts:61",
+   "toPosixPath agent-eval/lib/templates.ts:1187",
+   "toPosixPath scripts/eval/lib/utils.ts:252"
+  ],
+  [
+   "argsToTemplate code/frameworks/angular-vite/src/client/argsToTemplate.ts:59",
+   "argsToTemplate code/frameworks/angular/src/client/argsToTemplate.ts:59"
+  ],
+  [
+   "capitalizeFirst scripts/eval/lib/utils.ts:105",
+   "capitalized ecosystem-qa/lib/plan-artifact.ts:33"
+  ],
+  [
+   "changeFontDisplayToSwap code/frameworks/nextjs/src/font/webpack/loader/utils/get-css-meta.ts:66",
+   "changeFontDisplayToSwap code/lib/vite-plugin-storybook-nextjs/src/plugins/next-font/utils/get-css-meta.ts:68"
+  ],
+  [
+   "clean code/core/src/controls/components/ControlsPanel.tsx:30",
+   "definedArgs code/core/src/docs-tools/snippetTemplate.ts:144"
+  ],
+  [
+   "coerceValue agent-eval/lib/shell-parse.ts:467",
+   "coerceValue code/core/src/cli/tools/tool-tokens.ts:278"
+  ],
+  [
+   "collapseText code/renderers/web-components/src/docgen/story-docs/html-tree.ts:364",
+   "collapseWhitespace code/lib/angular-cm/src/analyzer/type-index.ts:17"
+  ],
+  [
+   "commentLines code/frameworks/angular-vite/src/docgen/api-description.ts:33",
+   "commentLines code/renderers/web-components/src/docgen/component-docgen/api-description.ts:263"
+  ],
+  [
+   "commentText code/lib/angular-cm/src/extract-arg-types.ts:66",
+   "unwrapPlainText code/lib/angular-compodoc/src/extract-arg-types.ts:45"
+  ],
+  [
+   "componentNameFromTitle code/renderers/vue3/src/docgen/component-docgen/build-docgen.ts:104",
+   "fallbackTitle code/renderers/vue3/src/docgen/story-docs/build-story-docs.ts:198"
+  ],
+  [
+   "displaySignature code/lib/angular-cm/src/extract-arg-types.ts:136",
+   "displaySignature code/lib/angular-compodoc/src/extract-arg-types.ts:157"
+  ],
+  [
+   "docgenPayloadJsonPointer code/core/src/shared/open-service/services/docgen/paths.ts:25",
+   "storyDocsPayloadJsonPointer code/core/src/shared/open-service/services/story-docs/paths.ts:25"
+  ],
+  [
+   "dollars ecosystem-qa/lib/tracking.ts:400",
+   "formatCost scripts/eval/lib/utils.ts:53"
+  ],
+  [
+   "escapeTemplateLiteral code/frameworks/angular-vite/src/snippet-values.ts:80",
+   "escapeTemplateText code/renderers/web-components/src/lit-template.ts:2"
+  ],
+  [
+   "extractTypeFromValue code/lib/angular-cm/src/extract-arg-types.ts:143",
+   "extractTypeFromValue code/lib/angular-compodoc/src/extract-arg-types.ts:164"
+  ],
+  [
+   "formatPropInTemplate code/frameworks/angular-vite/src/template-grammar.ts:12",
+   "formatPropInTemplate code/frameworks/angular/src/client/angular-beta/ComputesTemplateFromComponent.ts:22"
+  ],
+  [
+   "getCSSMeta code/frameworks/nextjs/src/font/webpack/loader/utils/get-css-meta.ts:9",
+   "getCSSMeta code/lib/vite-plugin-storybook-nextjs/src/plugins/next-font/utils/get-css-meta.ts:9"
+  ],
+  [
+   "getClassName code/frameworks/nextjs/src/font/webpack/loader/utils/get-css-meta.ts:43",
+   "getClassName code/lib/vite-plugin-storybook-nextjs/src/plugins/next-font/utils/get-css-meta.ts:43"
+  ],
+  [
+   "getNonInputsOutputsProps code/frameworks/angular-vite/src/client/renderer/StorybookWrapperComponent.ts:20",
+   "getNonInputsOutputsProps code/frameworks/angular/src/client/angular-beta/StorybookWrapperComponent.ts:20"
+  ],
+  [
+   "getNumber scripts/eval/lib/result-docs.ts:529",
+   "toTokenCount agent-eval/lib/usage.ts:68"
+  ],
+  [
+   "getParallelRoutes code/frameworks/nextjs-vite/src/routing/app-router-provider.tsx:62",
+   "getParallelRoutes code/frameworks/nextjs/src/routing/app-router-provider.tsx:62"
+  ],
+  [
+   "getStylesObj code/frameworks/nextjs/src/font/webpack/loader/utils/get-css-meta.ts:50",
+   "getStylesObj code/lib/vite-plugin-storybook-nextjs/src/plugins/next-font/utils/get-css-meta.ts:51"
+  ],
+  [
+   "getVisibleLength code/core/src/node-logger/wrap-utils.ts:20",
+   "visibleLength agent-eval/lib/utils/table.ts:17"
+  ],
+  [
+   "globToRegex code/core/src/shared/utils/ecosystem-identifier.ts:159",
+   "packagePatternToRegex code/core/src/common/js-package-manager/util.ts:29"
+  ],
+  [
+   "hasDecorator code/lib/angular-cm/src/extract-arg-types.ts:97",
+   "hasDecorator code/lib/angular-compodoc/src/extract-arg-types.ts:88"
+  ],
+  [
+   "hasEntry code/frameworks/angular-vite/src/client/renderer/utils/NgComponentAnalyzer.ts:90",
+   "hasEntry code/frameworks/angular/src/client/angular-beta/utils/NgComponentAnalyzer.ts:90"
+  ],
+  [
+   "hasEnumValue code/lib/angular-cm/src/extract-arg-types.ts:192",
+   "hasEnumValue code/lib/angular-compodoc/src/extract-arg-types.ts:197"
+  ],
+  [
+   "hasOwn code/core/src/shared/open-service/plain-object.ts:14",
+   "hasOwn scripts/eval/collect-pr-data.ts:1454"
+  ],
+  [
+   "hasTsConfigArg code/frameworks/angular/src/builders/utils/run-compodoc.ts:8",
+   "hasTsconfigArg code/frameworks/angular-vite/src/compodoc/generate-documentation.ts:69"
+  ],
+  [
+   "hostBindingNames code/frameworks/angular-vite/src/client/renderer/utils/NgComponentAnalyzer.ts:104",
+   "hostBindingNames code/frameworks/angular/src/client/angular-beta/utils/NgComponentAnalyzer.ts:104"
+  ],
+  [
+   "hostDirectiveConfigs code/frameworks/angular-vite/src/client/renderer/utils/NgComponentAnalyzer.ts:99",
+   "hostDirectiveConfigs code/frameworks/angular/src/client/angular-beta/utils/NgComponentAnalyzer.ts:99"
+  ],
+  [
+   "indent code/renderers/vue3/src/snippet-values.ts:126",
+   "indentLines code/renderers/vue3/src/docgen/story-docs/source-decorator/sourceDecorator.ts:110"
+  ],
+  [
+   "interpolate code/core/src/common/utils/template.ts:7",
+   "interpolate code/core/src/core-server/presets/common-preset.ts:80"
+  ],
+  [
+   "invariant code/core/src/common/utils/utils.ts:18",
+   "invariant code/renderers/react/src/componentManifest/utils.ts:42"
+  ],
+  [
+   "isAsyncClientComponentError code/frameworks/nextjs-vite/src/preview.tsx:28",
+   "isAsyncClientComponentError code/frameworks/nextjs/src/preview.tsx:29"
+  ],
+  [
+   "isCustomElementsManifest code/lib/cli-storybook/src/automigrate/fixes/web-components-runtime-manifest.ts:196",
+   "isCustomElementsManifest code/renderers/web-components/src/docgen/component-docgen/manifest/load-manifest.ts:25"
+  ],
+  [
+   "isDefined code/frameworks/nextjs/src/font/babel/helpers.ts:117",
+   "isDefined code/lib/vite-plugin-storybook-nextjs/src/utils/typescript.ts:4"
+  ],
+  [
+   "isDirectiveEntry code/lib/angular-cm/src/extract-arg-types.ts:454",
+   "isDirectiveEntry code/lib/angular-compodoc/src/extract-arg-types.ts:440"
+  ],
+  [
+   "isDocgenServerManifestMode code/core/src/core-server/utils/manifests/manifests.ts:93",
+   "isDocgenServerMode code/core/src/cli/skills/manifest-status.ts:12"
+  ],
+  [
+   "isEnoent scripts/ecosystem-ci/disable-minimum-release-age.ts:21",
+   "isNotFound code/renderers/web-components/src/docgen/component-docgen/manifest/cem-manager.ts:204"
+  ],
+  [
+   "isEscaped code/addons/pseudo-states/src/preview/rewriteStyleSheet.ts:27",
+   "isEscapedQuote code/lib/docgen-harness/src/compare/snippets-svelte.ts:160"
+  ],
+  [
+   "isFunctionTypeString code/lib/angular-cm/src/extract-arg-types.ts:253",
+   "isFunctionTypeString code/lib/angular-compodoc/src/extract-arg-types.ts:261"
+  ],
+  [
+   "isMethod code/lib/angular-cm/src/extract-arg-types.ts:89",
+   "isMethod code/lib/angular-compodoc/src/extract-arg-types.ts:69"
+  ],
+  [
+   "isNextCSSPropertyValid code/frameworks/nextjs/src/font/webpack/loader/utils/get-css-meta.ts:58",
+   "isNextCSSPropertyValid code/lib/vite-plugin-storybook-nextjs/src/plugins/next-font/utils/get-css-meta.ts:59"
+  ],
+  [
+   "isStringLiteral code/core/src/csf-tools/estree/nodes.ts:12",
+   "isStringLiteral code/core/src/mocking-utils/extract.ts:41"
+  ],
+  [
+   "jsonOf ecosystem-qa/lib/sandbox-image.ts:26",
+   "parseJson agent-eval/lib/shell-parse.ts:722"
+  ],
+  [
+   "matches code/core/src/csf/export-story.ts:10",
+   "matches code/core/src/preview-api/modules/store/filterArgTypes.ts:7"
+  ],
+  [
+   "mergePluginsField code/lib/core-webpack/src/merge-webpack-config.ts:8",
+   "mergeRulesField code/lib/core-webpack/src/merge-webpack-config.ts:15"
+  ],
+  [
+   "normalizeDescription code/lib/docgen-harness/src/compare/argtypes.ts:121",
+   "trimmedOrUndefined code/renderers/web-components/src/docgen/component-docgen/utils.ts:18"
+  ],
+  [
+   "normalizeGlobal code/core/src/viewport/resolveViewport.ts:25",
+   "normalizeGlobal code/core/src/viewport/useViewport.ts:27"
+  ],
+  [
+   "normalizeStatsJson code/frameworks/angular-vite/src/builders/utils/stats-json.ts:2",
+   "normalizeStatsJson code/frameworks/angular/src/builders/utils/stats-json.ts:2"
+  ],
+  [
+   "normalizeStorybookUrl scripts/display-review.ts:100",
+   "stripTrailingSlash code/core/src/common/utils/get-storybook-refs.ts:82"
+  ],
+  [
+   "pickDeclaration code/lib/angular-cm/src/extract-arg-types.ts:153",
+   "pickDeclaration code/lib/angular-compodoc/src/extract-arg-types.ts:174"
+  ],
+  [
+   "removeAnsiEscapeCodes code/core/src/server-errors.ts:830",
+   "removeAnsiEscapeCodes code/core/src/telemetry/sanitize.ts:19"
+  ],
+  [
+   "render code/frameworks/angular-vite/src/client/render.ts:10",
+   "render code/frameworks/angular/src/client/render.ts:10"
+  ],
+  [
+   "resolve code/frameworks/react-vite/src/preset.ts:16",
+   "resolve code/presets/react-webpack/src/framework-preset-react-docs.ts:13"
+  ],
+  [
+   "selectableUnionMembers code/lib/angular-cm/src/extract-arg-types.ts:170",
+   "selectableUnionMembers code/lib/angular-compodoc/src/extract-arg-types.ts:191"
+  ],
+  [
+   "stringifyCircular code/frameworks/angular-vite/src/template-grammar.ts:15",
+   "stringifyCircular code/frameworks/angular/src/client/angular-beta/ComputesTemplateFromComponent.ts:90"
+  ],
+  [
+   "toCamelCase code/lib/docgen-harness/src/perf/docgen-shared/args.ts:23",
+   "toMethodKey code/core/src/cli/tools/run.ts:118"
+  ],
+  [
+   "toError code/core/src/shared/open-service/query-state.ts:45",
+   "toError scripts/eval/run-batch.ts:828"
+  ],
+  [
+   "uniqueArray code/frameworks/angular-vite/src/client/renderer/utils/PropertyExtractor.ts:21",
+   "uniqueArray code/frameworks/angular/src/client/angular-beta/utils/PropertyExtractor.ts:21"
+  ],
+  [
+   "unresolved agent-eval/lib/agentic-reference/metrics/ds-coverage/identify.ts:22",
+   "unresolved agent-eval/lib/agentic-reference/metrics/ds-coverage/react/resolve.ts:17"
+  ],
+  [
+   "virtualExtensionForLang code/renderers/svelte/src/parsers/svelteImportParser.ts:99",
+   "virtualExtensionForLang code/renderers/vue3/src/parsers/vueImportParser.ts:30"
+  ]
+ ],
+ "drifted": [
+  [
+   "mean agent-eval/lib/agentic-reference/comparison/html-report.ts:753",
+   "mean agent-eval/lib/utils/math.ts:2",
+   "mean code/lib/docgen-harness/src/perf/docgen-shared/stats.ts:15"
+  ],
+  [
+   "normalizePath agent-eval/lib/test-utils.ts:1408",
+   "normalizePath code/core/src/common/utils/normalize-path.ts:17",
+   "normalizePath code/core/src/common/utils/tsconfig.ts:473"
+  ],
+  [
+   "basename agent-eval/lib/agentic-reference/metrics/churn.ts:90",
+   "basename agent-eval/lib/agentic-reference/metrics/inline-script-writes.ts:30"
+  ],
+  [
+   "castDefaultValue code/lib/angular-cm/src/extract-arg-types.ts:323",
+   "castDefaultValue code/lib/angular-compodoc/src/extract-arg-types.ts:300"
+  ],
+  [
+   "cell code/lib/cli-storybook/src/automigrate/helpers/failure-report.ts:19",
+   "cell ecosystem-qa/lib/filing.ts:253"
+  ],
+  [
+   "codeSpan ecosystem-qa/lib/proposals.ts:337",
+   "codeSpan ecosystem-qa/lib/tracking.ts:595"
+  ],
+  [
+   "collapseWhitespace code/lib/angular-cm/src/analyzer/type-index.ts:17",
+   "collapseWhitespace code/renderers/web-components/src/docgen/component-docgen/arg-types/parse-type-text.ts:117"
+  ],
+  [
+   "countLines agent-eval/lib/agentic-reference/tree/tree-diff.ts:72",
+   "countLines scripts/eval/lib/output-preview.ts:5"
+  ],
+  [
+   "escapeAttribute code/renderers/svelte/src/snippet-values.ts:36",
+   "escapeAttribute code/renderers/web-components/src/snippet-values.ts:15"
+  ],
+  [
+   "extractEnumValues code/lib/angular-cm/src/extract-arg-types.ts:195",
+   "extractEnumValues code/lib/angular-compodoc/src/extract-arg-types.ts:200"
+  ],
+  [
+   "groupBy code/core/src/common/utils/utils.ts:2",
+   "groupBy code/renderers/react/src/componentManifest/utils.ts:12"
+  ],
+  [
+   "interpolate code/core/src/common/utils/interpolate.ts:10",
+   "interpolate code/core/src/common/utils/template.ts:7"
+  ],
+  [
+   "isObject code/core/src/instrumenter/instrumenter.ts:35",
+   "isRecord agent-eval/lib/utils/type.ts:1"
+  ],
+  [
+   "isPlainObject code/core/src/docs-tools/snippetValues.ts:63",
+   "isRecord agent-eval/lib/utils/type.ts:1"
+  ],
+  [
+   "isPrimitive code/core/src/shared/open-service/patch-recorder.ts:41",
+   "isPrimitive code/renderers/web-components/src/bind-args.ts:70"
+  ],
+  [
+   "isRecord agent-eval/lib/utils/type.ts:1",
+   "isRecordObject code/core/src/core-server/utils/runtime-instance-registry.ts:219"
+  ],
+  [
+   "isValidIdentifier code/core/src/csf-tools/estree/ast.ts:506",
+   "isValidIdentifier code/frameworks/angular-vite/src/snippet-values.ts:19"
+  ],
+  [
+   "matchesHostname code/core/src/shared/utils/local-hosts.ts:4",
+   "matchesPackagePattern code/core/src/shared/utils/ecosystem-identifier.ts:168"
+  ],
+  [
+   "median agent-eval/lib/agentic-reference/comparison/html-report.ts:757",
+   "median code/lib/docgen-harness/src/perf/docgen-shared/stats.ts:5"
+  ],
+  [
+   "memberKey code/renderers/svelte/src/docgen/component-docgen/api-description/api-description.ts:65",
+   "memberKey code/renderers/vue3/src/docgen/component-docgen/api-description/api-description.ts:116"
+  ],
+  [
+   "parseList code/core/src/common/utils/cli.ts:64",
+   "parseList scripts/eval/run-batch.ts:671"
+  ],
+  [
+   "parseQuery code/addons/links/src/utils.ts:9",
+   "parseQuery code/core/src/components/components/utils/getStoryHref.ts:3"
+  ],
+  [
+   "placeText ecosystem-qa/lib/plan-diff.ts:25",
+   "placeText ecosystem-qa/lib/plan-ledger.ts:13"
+  ],
+  [
+   "round agent-eval/lib/utils/math.ts:14",
+   "round code/core/src/measure/box-model/visualizer.ts:26"
+  ],
+  [
+   "short agent-eval/scripts/eval-gate-thread.ts:179",
+   "short ecosystem-qa/lib/memory-guard.ts:106"
+  ],
+  [
+   "splitTopLevel code/renderers/web-components/src/docgen/component-docgen/arg-types/parse-type-text.ts:199",
+   "splitTopLevelUnion code/lib/docgen-harness/src/compare/argtypes.ts:461"
+  ],
+  [
+   "toId code/core/src/csf/csf-utils.ts:38",
+   "toId scripts/ci/utils/helpers.ts:316"
+  ],
+  [
+   "withoutComments code/renderers/svelte/src/docgen/component-docgen/api-description/api-description.ts:112",
+   "withoutComments ecosystem-qa/lib/window.ts:19"
+  ]
+ ]
+}

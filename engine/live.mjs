@@ -38,7 +38,7 @@ export function makeLive(FakeDate, hole, reply) {
       return Array.isArray(x.$map) ? new Map(live(x.$map)) : new Map(x.$map ? [['a', 1]] : [])
     if (x.$set) return new Set(Array.isArray(x.$set) ? live(x.$set) : [1])
     if (x.$re) return /x/
-    if (x.$url) return new URL(x.$url)
+    if (x.$url) return new URL(x.$url, 'https://example.com/')
     if (x.$fn) return give(() => 1)
     if (x.$cb)
       return give((...args) => {

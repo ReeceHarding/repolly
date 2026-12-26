@@ -1,0 +1,302 @@
+{
+ "flocks": [
+  [
+   "isJsonObject packages/catalog-model/src/model/jsonSchema/util.ts:22",
+   "isObject packages/catalog-client/src/testUtils/InMemoryCatalogClient.ts:169",
+   "isObject packages/cli-module-ai/src/lib/installHooks.ts:117",
+   "isObject plugins/catalog-backend-module-gitlab/src/events/analyzeGitLabWebhookEvent.ts:120",
+   "isObject plugins/catalog-backend/src/service/request/applyPredicateEntityFilterToQuery.ts:42",
+   "isObject plugins/catalog-backend/src/service/request/longInLists.ts:126",
+   "isObject plugins/kubernetes-backend/src/cluster-locator/CatalogClusterLocator.ts:52",
+   "isObject plugins/scaffolder-common/src/filterHiddenStepValues.ts:25",
+   "isObject plugins/scaffolder-react/src/next/components/Stepper/utils.ts:46",
+   "isObject plugins/scaffolder-react/src/next/lib/schema.ts:20",
+   "isRecord packages/cli-module-ai/src/lib/skillsLock.ts:47",
+   "isRecord packages/cli-module-oxlint/config/factory.ts:146",
+   "isRecord packages/cli-module-package-manager-yarn/src/lib/fixYarnPatches.ts:126",
+   "isRecord packages/frontend-adapter-tanstack-router/src/createTanStackHistory.ts:31",
+   "isRecord plugins/techdocs-zensical-internal/src/zensicalHelpers.ts:85",
+   "isThemeObject plugins/techdocs-node/src/stages/generate/mkdocsPatchers.ts:234"
+  ],
+  [
+   "isLegacyProps plugins/api-docs/src/components/ApisCards/ConsumedApisCard.tsx:63",
+   "isLegacyProps plugins/api-docs/src/components/ApisCards/HasApisCard.tsx:64",
+   "isLegacyProps plugins/api-docs/src/components/ApisCards/ProvidedApisCard.tsx:63",
+   "isLegacyProps plugins/api-docs/src/components/ComponentsCards/ConsumingComponentsCard.tsx:66",
+   "isLegacyProps plugins/api-docs/src/components/ComponentsCards/ProvidingComponentsCard.tsx:66",
+   "isLegacyProps plugins/catalog/src/components/DependencyOfComponentsCard/DependencyOfComponentsCard.tsx:61",
+   "isLegacyProps plugins/catalog/src/components/DependsOnComponentsCard/DependsOnComponentsCard.tsx:58",
+   "isLegacyProps plugins/catalog/src/components/DependsOnResourcesCard/DependsOnResourcesCard.tsx:58",
+   "isLegacyProps plugins/catalog/src/components/HasComponentsCard/HasComponentsCard.tsx:58",
+   "isLegacyProps plugins/catalog/src/components/HasResourcesCard/HasResourcesCard.tsx:58",
+   "isLegacyProps plugins/catalog/src/components/HasSubdomainsCard/HasSubdomainsCard.tsx:58",
+   "isLegacyProps plugins/catalog/src/components/HasSystemsCard/HasSystemsCard.tsx:58"
+  ],
+  [
+   "isJsonObject packages/frontend-app-api/src/wiring/createPluginInfoAttacher.ts:248",
+   "isJsonObject plugins/scaffolder-react/src/next/components/ReviewState/util.ts:22",
+   "isJsonObject plugins/scaffolder/src/alpha/components/TemplateEditorPage/TemplateEditorForm.tsx:89",
+   "isObject packages/config/src/reader.ts:23",
+   "isObject plugins/catalog-backend/src/processing/util.ts:82"
+  ],
+  [
+   "asString plugins/catalog-backend-module-azure/src/events/analyzeAzureDevOpsWebhookEvent.ts:140",
+   "asString plugins/catalog-backend-module-bitbucket-cloud/src/events/analyzeBitbucketCloudWebhookEvent.ts:57",
+   "asString plugins/catalog-backend-module-bitbucket-server/src/events/analyzeBitbucketServerWebhookEvent.ts:61",
+   "asString plugins/catalog-backend-module-gitlab/src/events/analyzeGitLabWebhookEvent.ts:124"
+  ],
+  [
+   "encodePageCursor plugins/search-backend-module-elasticsearch/src/engines/ElasticSearchSearchEngine.ts:721",
+   "encodePageCursor plugins/search-backend-module-pg/src/PgSearchEngine/PgSearchEngine.ts:291",
+   "encodePageCursor plugins/search-backend-node/src/engines/LunrSearchEngine.ts:284",
+   "encodePageCursor plugins/search-backend/src/service/AuthorizedSearchEngine.ts:63"
+  ],
+  [
+   "escapeRegExp packages/backend-defaults/src/lib/escapeRegExp.ts:22",
+   "escapeRegExp packages/core-app-api/src/apis/implementations/FetchApi/IdentityAuthInjectorFetchMiddleware.ts:170",
+   "escapeRegExp packages/frontend-internal/src/routing/escapeRegExp.ts:18",
+   "escapeRegExp plugins/scaffolder-backend/src/scaffolder/tasks/logger.ts:34"
+  ],
+  [
+   "isBrowserOwnedHref packages/core-app-api/src/app/LegacyBUIProvider.tsx:67",
+   "isBrowserOwnedHref plugins/app/src/extensions/LegacyBUIProvider.tsx:67",
+   "isExternalLink packages/ui/src/utils/linkUtils.ts:83",
+   "isExternalTarget packages/frontend-internal/src/routing/isExternalTarget.ts:63"
+  ],
+  [
+   "isFetchUrlAbsolute plugins/scaffolder-node/src/actions/fetch.ts:151",
+   "isValidUrl packages/cli-module-build/src/lib/urls.ts:17",
+   "isValidUrl packages/integration/src/helpers.ts:29",
+   "isValidUrl plugins/catalog-backend/src/actions/createRegisterCatalogEntitiesAction.ts:20"
+  ],
+  [
+   "normalizeHref packages/core-app-api/src/app/LegacyBUIProvider.tsx:62",
+   "normalizeHref packages/ui/src/utils/linkUtils.ts:33",
+   "normalizeHref plugins/app/src/extensions/LegacyBUIProvider.tsx:62",
+   "normalizeTarget packages/frontend-internal/src/routing/isExternalTarget.ts:32"
+  ],
+  [
+   "pluginPath packages/backend-defaults/src/entrypoints/database/DatabaseManager.ts:36",
+   "pluginPath packages/backend-defaults/src/entrypoints/database/connectors/mysql.ts:230",
+   "pluginPath packages/backend-defaults/src/entrypoints/database/connectors/postgres.ts:756",
+   "pluginPath packages/backend-defaults/src/entrypoints/database/connectors/sqlite3.ts:160"
+  ],
+  [
+   "toPosix packages/repo-tools/src/lib/openapi/manifest.ts:56",
+   "toPosixPath packages/cli-module-build/src/lib/packager/pnpmDistWorkspace.ts:217",
+   "toPosixPath packages/cli-module-build/src/lib/pnpmWorkspaceFiles.ts:201",
+   "toPosixPath packages/techdocs-cli/src/lib/etag.ts:25"
+  ],
+  [
+   "asObject plugins/catalog-backend-module-azure/src/events/analyzeAzureDevOpsWebhookEvent.ts:133",
+   "asObject plugins/catalog-backend-module-bitbucket-cloud/src/events/analyzeBitbucketCloudWebhookEvent.ts:50",
+   "asObject plugins/catalog-backend-module-bitbucket-server/src/events/analyzeBitbucketServerWebhookEvent.ts:50"
+  ],
+  [
+   "capitalize packages/core-components/src/components/WarningPanel/WarningPanel.tsx:140",
+   "capitalize plugins/kubernetes-react/src/components/CustomResources/DefaultCustomResourceDrawer.tsx:21",
+   "capitalize plugins/user-settings/src/components/General/UserSettingsLanguageToggle.tsx:64"
+  ],
+  [
+   "compareCodeUnits plugins/catalog-backend/src/database/operations/stitcher/performStitching.ts:57",
+   "compareStrings packages/cli-module-package-manager-yarn/src/lib/verifyYarnPatches.ts:125",
+   "compareStrings packages/cli-node/src/pacman/pnpm/PnpmLockfile.ts:591"
+  ],
+  [
+   "decodePageCursor plugins/search-backend-module-elasticsearch/src/engines/ElasticSearchSearchEngine.ts:711",
+   "decodePageCursor plugins/search-backend-module-pg/src/PgSearchEngine/PgSearchEngine.ts:281",
+   "decodePageCursor plugins/search-backend-node/src/engines/LunrSearchEngine.ts:274"
+  ],
+  [
+   "isConnectionType packages/connections-node/src/lookup.ts:32",
+   "isConnectionType packages/connections/src/config/lookup.ts:30",
+   "isConnectionType plugins/connections-example-backend/src/router.ts:28"
+  ],
+  [
+   "isFeatureOrLoader packages/frontend-defaults/src/discovery.ts:96",
+   "isFeatureOrLoader packages/frontend-plugin-api/src/wiring/createFrontendFeatureLoader.ts:118",
+   "isLoadable packages/frontend-dynamic-feature-loader/src/loader.ts:212"
+  ],
+  [
+   "isPrimitive packages/catalog-client/src/testUtils/InMemoryCatalogClient.ts:161",
+   "isPrimitive plugins/catalog-backend/src/service/request/applyPredicateEntityFilterToQuery.ts:34",
+   "isPrimitive plugins/catalog-backend/src/service/request/longInLists.ts:118"
+  ],
+  [
+   "isPromise packages/backend-internal/src/wiring/helpers.ts:20",
+   "isPromiseLike plugins/catalog-backend/src/util/opentelemetry.ts:53",
+   "isPromiseLike plugins/catalog/src/components/EntitySwitch/EntitySwitch.tsx:220"
+  ],
+  [
+   "parseOutputFlag packages/cli-module-catalog/src/lib/intentFormat.ts:31",
+   "parseOutputFlag packages/cli-module-scaffolder/src/lib/intentFormat.ts:31",
+   "parseOutputFlag packages/cli-module-search/src/lib/intentFormat.ts:31"
+  ],
+  [
+   "accessTokenNeedsRefresh packages/cli-module-auth/src/lib/auth.ts:34",
+   "accessTokenNeedsRefresh packages/cli-node/src/auth/storage.ts:212"
+  ],
+  [
+   "addToSet plugins/catalog-backend-module-ldap/src/ldap/relations.ts:100",
+   "ensureItem plugins/catalog-backend-module-msgraph/src/microsoftGraph/read.ts:598"
+  ],
+  [
+   "buildMemberOf plugins/catalog-backend-module-github/src/lib/org.ts:119",
+   "buildMemberOf plugins/catalog-backend-module-msgraph/src/microsoftGraph/org.ts:57"
+  ],
+  [
+   "buildOrgHierarchy plugins/catalog-backend-module-github/src/lib/org.ts:25",
+   "buildOrgHierarchy plugins/catalog-backend-module-msgraph/src/microsoftGraph/org.ts:22"
+  ],
+  [
+   "compileRegExp plugins/catalog-backend-module-bitbucket-cloud/src/providers/BitbucketCloudEntityProviderConfig.ts:99",
+   "compileRegExp plugins/catalog-backend-module-github/src/providers/GithubEntityProviderConfig.ts:171"
+  ],
+  [
+   "decode packages/rjsf-validator-internal/src/errorMessage.ts:66",
+   "decodeSegment packages/rjsf-validator-internal/src/processRawValidationErrors.ts:59"
+  ],
+  [
+   "decodeSegment packages/cli-module-ai/src/lib/catalogFile.ts:28",
+   "safelyDecodeURIComponent packages/frontend-internal/src/routing/routePattern.ts:278"
+  ],
+  [
+   "encodeClientCredentials plugins/auth-backend-module-oauth2-provider/src/authenticator.ts:94",
+   "encodeClientCredentials plugins/auth-backend-module-vmware-cloud-provider/src/authenticator.ts:240"
+  ],
+  [
+   "escapeRegExp plugins/catalog-backend-module-github/src/processors/GithubDiscoveryProcessor.ts:205",
+   "escapeRegExp plugins/catalog-backend-module-github/src/providers/GithubEntityProvider.ts:867"
+  ],
+  [
+   "extractEntities packages/cli-module-catalog/src/lib/intentFormat.ts:86",
+   "extractEntities packages/cli-module-scaffolder/src/lib/intentFormat.ts:86"
+  ],
+  [
+   "filterKinds plugins/catalog-react/src/components/EntityKindPicker/kindFilterUtils.ts:47",
+   "filterKinds plugins/catalog/src/components/CatalogKindHeader/kindFilterUtils.ts:47"
+  ],
+  [
+   "findParentRelation plugins/catalog/src/alpha/components/EntityHeader/EntityHeader.tsx:81",
+   "findParentRelation plugins/catalog/src/components/EntityLayout/EntityLayout.tsx:197"
+  ],
+  [
+   "generateCommitMessage plugins/scaffolder-backend-module-gerrit/src/actions/gerrit.ts:72",
+   "generateCommitMessage plugins/scaffolder-backend-module-gitea/src/actions/gitea.ts:156"
+  ],
+  [
+   "getAuthInstanceService packages/cli-internal/src/authIdentifiers.ts:18",
+   "getAuthInstanceService packages/cli-node/src/auth/authIdentifiers.ts:18"
+  ],
+  [
+   "getBasePath packages/frontend-app-api/src/routing/getBasePath.ts:20",
+   "resolvePublicPath plugins/app-backend/src/lib/config/injectConfigIntoHtml.ts:73"
+  ],
+  [
+   "getEntityRef plugins/catalog-react/src/hooks/useStarredEntities.ts:27",
+   "getEntityRef plugins/catalog-react/src/hooks/useStarredEntity.ts:26"
+  ],
+  [
+   "getOptionValue packages/ui/src/components/Table/hooks/getEffectivePageSize.ts:22",
+   "getOptionValue packages/ui/src/components/TablePagination/TablePagination.tsx:32"
+  ],
+  [
+   "hasDotPathSegment plugins/catalog-backend-module-aws/src/providers/AwsS3EntityProvider.ts:44",
+   "hasDotPathSegment plugins/catalog-backend-module-azure/src/providers/AzureBlobStorageEntityProvider.ts:45"
+  ],
+  [
+   "hasScopes packages/core-app-api/src/apis/implementations/OAuthRequestApi/OAuthPendingRequests.ts:32",
+   "hasScopes packages/core-app-api/src/lib/AuthSessionManager/common.ts:19"
+  ],
+  [
+   "isAzureDevOpsServicesHost packages/backend-defaults/src/entrypoints/urlReader/lib/AzureUrlReader.ts:44",
+   "isCloud plugins/catalog-backend-module-azure/src/lib/azure.ts:49"
+  ],
+  [
+   "isBackendFeature packages/backend-defaults/src/PackageDiscoveryService.ts:36",
+   "isBackendFeature packages/backend-dynamic-feature-service/src/manager/plugin-manager.ts:408"
+  ],
+  [
+   "isChildPath packages/cli-module-report-api/src/lib/paths.ts:92",
+   "isChildPath packages/repo-tools/src/lib/paths.ts:120"
+  ],
+  [
+   "isExecutableHref packages/core-app-api/src/app/LegacyBUIProvider.tsx:71",
+   "isExecutableHref plugins/app/src/extensions/LegacyBUIProvider.tsx:71"
+  ],
+  [
+   "isOrder plugins/catalog-backend/src/service/request/parseEntityOrderFieldParams.ts:39",
+   "isOrder plugins/notifications-backend/src/service/parseEntityOrderFieldParams.ts:57"
+  ],
+  [
+   "isValidTargetRefId packages/core-app-api/src/app/resolveRouteBindings.ts:164",
+   "isValidTargetRefId packages/frontend-app-api/src/routing/resolveRouteBindings.ts:190"
+  ],
+  [
+   "joinPaths packages/core-app-api/src/routing/helpers.ts:18",
+   "joinPaths packages/frontend-app-api/src/routing/joinPaths.ts:18"
+  ],
+  [
+   "locationSpecToMetadataName plugins/catalog-backend/src/util/conversion.ts:29",
+   "locationSpecToMetadataName plugins/catalog-node/src/conversion.ts:33"
+  ],
+  [
+   "normalizeBasePath packages/frontend-internal/src/routing/AppRouting.ts:130",
+   "trimEndSlash plugins/techdocs/src/search/hooks/useTechDocsLocation.ts:24"
+  ],
+  [
+   "pad packages/cli-module-catalog/src/lib/intentFormat.ts:82",
+   "pad packages/cli-module-scaffolder/src/lib/intentFormat.ts:82"
+  ],
+  [
+   "parseEntityRef packages/cli-module-catalog/src/lib/input.ts:19",
+   "parseEntityRef packages/cli-module-scaffolder/src/lib/input.ts:19"
+  ],
+  [
+   "parseStringsParam plugins/catalog-backend/src/service/request/common.ts:23",
+   "parseStringsParam plugins/notifications-backend/src/service/parseEntityOrderFieldParams.ts:26"
+  ],
+  [
+   "readFilter plugins/events-backend-module-google-pubsub/src/EventConsumingGooglePubSubPublisher/config.ts:71",
+   "readFilter plugins/events-backend-module-google-pubsub/src/GooglePubSubConsumingEventPublisher/config.ts:61"
+  ],
+  [
+   "sanitizeHref packages/frontend-internal/src/routing/sanitizeHref.ts:60",
+   "sanitizeHref packages/ui/src/utils/linkUtils.ts:124"
+  ],
+  [
+   "toNewPlugin packages/core-compat-api/src/compatWrapper/BackwardsCompatProvider.tsx:90",
+   "toNewPlugin packages/core-plugin-api/src/app/useApp.tsx:75"
+  ],
+  [
+   "unique plugins/bitbucket-cloud-common/scripts/reduce-models.js:47",
+   "unique plugins/catalog-backend/src/actions/createGetCatalogModelDescriptionAction.ts:372"
+  ]
+ ],
+ "drifted": [
+  [
+   "currentToDeclaredResourceToPerc plugins/kubernetes-react/src/utils/pod.tsx:119",
+   "currentToDeclaredResourceToPerc plugins/kubernetes-react/src/utils/resources.ts:16"
+  ],
+  [
+   "decode packages/rjsf-validator-internal/src/errorMessage.ts:66",
+   "decodeSegment packages/cli-module-ai/src/lib/catalogFile.ts:28"
+  ],
+  [
+   "isChildPath packages/cli-module-report-api/src/lib/paths.ts:92",
+   "isValidContentPath plugins/techdocs-node/src/stages/publish/helpers.ts:304"
+  ],
+  [
+   "isObject packages/catalog-client/src/testUtils/InMemoryCatalogClient.ts:169",
+   "isRecord packages/cli-module-package-manager-yarn/src/lib/verifyYarnPatches.ts:312"
+  ],
+  [
+   "parseStringsParam plugins/catalog-backend/src/service/request/common.ts:23",
+   "parseStringsParam plugins/scaffolder-backend/src/service/helpers.ts:120"
+  ],
+  [
+   "parseUrl plugins/catalog-backend-module-azure/src/processors/AzureDevOpsDiscoveryProcessor.ts:141",
+   "parseUrl plugins/catalog-backend-module-gitlab/src/GitLabDiscoveryProcessor.ts:215"
+  ]
+ ]
+}

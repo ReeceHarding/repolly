@@ -1,0 +1,153 @@
+{
+ "flocks": [
+  [
+   "isJsonObject apps/dotcom/sync-worker/src/routes/tla/libraryItems.ts:103",
+   "isPlainObject apps/dotcom/sync-worker/src/routes/tla/mcpTabRender.ts:460",
+   "isPlainObject apps/mcp-app/src/shared/generated-data.ts:49",
+   "isPlainObject apps/mcp-app/src/shared/utils.ts:14",
+   "isPlainRecord packages/store/src/lib/StoreSchema.ts:126"
+  ],
+  [
+   "convertSimpleIdToTldrawId apps/mcp-app/src/widget/focused/format.ts:184",
+   "ensureShapeId apps/dotcom/sync-worker/src/routes/tla/boardTools.ts:2056",
+   "ensureTldrawShapeId apps/mcp-app/src/widget/exec-helpers.ts:19"
+  ],
+  [
+   "escape internal/scripts/lib/editor-cost/report.ts:81",
+   "escapeHtml apps/dotcom/sync-worker/src/routes/getSocialPreview.ts:236",
+   "escapeHtml internal/scripts/license-report.ts:207"
+  ],
+  [
+   "idOf skills/translate/scripts/apply.mjs:15",
+   "idOf skills/translate/scripts/run.mjs:201",
+   "idOf skills/translate/scripts/scores.mjs:19"
+  ],
+  [
+   "r2 apps/dotcom/client/src/hooks/usePerformanceTracking.ts:12",
+   "toFixed packages/editor/src/lib/primitives/Vec.ts:10",
+   "toFixed packages/editor/src/lib/primitives/utils.ts:358"
+  ],
+  [
+   "agentNameKey apps/dotcom/sync-worker/src/mcpAgentStorage.ts:34",
+   "normalizeQuery packages/libraries/src/canvas/panel-search.ts:6"
+  ],
+  [
+   "canUnfurlUrl packages/tldraw/src/lib/shapes/bookmark/bookmarks.ts:22",
+   "isValidHttpURL packages/tldraw/src/lib/ui/hooks/useClipboardEvents.ts:109"
+  ],
+  [
+   "clamp packages/editor/src/lib/primitives/Vec.ts:6",
+   "clamp packages/editor/src/lib/primitives/utils.ts:53"
+  ],
+  [
+   "cleanParamValue apps/analytics/src/utils/attribution.ts:44",
+   "cleanParamValue apps/dotcom/client/src/utils/appOriginLinks.ts:14"
+  ],
+  [
+   "convertFocusedFillToTldrawFill apps/mcp-app/src/widget/focused/format.ts:60",
+   "convertFocusedFillToTldrawFill templates/agent/shared/format/FocusedFill.ts:25"
+  ],
+  [
+   "convertFocusedGeoTypeToTldrawGeoGeoType apps/mcp-app/src/widget/focused/to-tldraw.ts:66",
+   "convertFocusedGeoTypeToTldrawGeoGeoType templates/agent/shared/format/convertFocusedShapeToTldrawShape.ts:114"
+  ],
+  [
+   "convertSimpleIdToTldrawId templates/agent/shared/format/convertFocusedShapeToTldrawShape.ts:99",
+   "toTldrawShapeId templates/agent/shared/types/ids-schema.ts:11"
+  ],
+  [
+   "convertTldrawIdToSimpleId apps/mcp-app/src/widget/focused/format.ts:189",
+   "convertTldrawIdToSimpleId templates/agent/shared/format/convertTldrawShapeToFocusedShape.ts:97"
+  ],
+  [
+   "decodeHtmlAttribute apps/dotcom/render-worker/src/render.ts:346",
+   "decodeHtmlAttribute apps/dotcom/sync-worker/src/routes/tla/thumbnailRender.ts:716"
+  ],
+  [
+   "displayRelative apps/vscode/editor/scripts/cli.ts:3",
+   "displayRelative apps/vscode/extension/scripts/cli.ts:3"
+  ],
+  [
+   "extractBrowserErrorMessages apps/dotcom/render-worker/src/render.ts:378",
+   "extractBrowserErrorMessages apps/dotcom/sync-worker/src/routes/tla/thumbnailRender.ts:872"
+  ],
+  [
+   "formatOps internal/scripts/benchmark-dict-validator.ts:47",
+   "formatOps internal/scripts/benchmark-validators.ts:47"
+  ],
+  [
+   "getDirname apps/vscode/editor/scripts/path.ts:4",
+   "getDirname apps/vscode/extension/scripts/path.ts:4"
+  ],
+  [
+   "getEnv packages/editor/src/lib/license/LicenseProvider.tsx:123",
+   "getEnv packages/sync/src/useSyncDemo.ts:61"
+  ],
+  [
+   "getIsDot packages/tldraw/src/lib/shapes/draw/DrawShapeUtil.tsx:260",
+   "getIsDot packages/tldraw/src/lib/shapes/highlight/HighlightShapeUtil.tsx:281"
+  ],
+  [
+   "hasAnyKey packages/editor/src/lib/editor/managers/HistoryManager/HistoryManager.ts:448",
+   "hasAnyKey packages/store/src/lib/RecordsDiff.ts:123"
+  ],
+  [
+   "isFiniteNumber packages/dotcom-shared/src/mcpPageRead.ts:132",
+   "isNumber packages/dotcom-shared/src/mutators.ts:164"
+  ],
+  [
+   "nicelog internal/scripts/lib/nicelog.ts:1",
+   "nicelog packages/create-tldraw/src/utils.ts:36"
+  ],
+  [
+   "parseBoardInfoInput apps/dotcom/sync-worker/src/routes/tla/boardTools.ts:408",
+   "parseBoardUsersInput apps/dotcom/sync-worker/src/routes/tla/boardTools.ts:666"
+  ],
+  [
+   "printResult internal/scripts/benchmark-dict-validator.ts:57",
+   "printResult internal/scripts/benchmark-validators.ts:57"
+  ],
+  [
+   "pruneUnusedAssets packages/tldraw/src/lib/utils/tldr/file.ts:195",
+   "pruneUnusedAssetsForTldr apps/dotcom/sync-worker/src/pruneUnusedAssets.ts:7"
+  ],
+  [
+   "sanitizeRoomId templates/simple-server-example/src/server/rooms.ts:11",
+   "sanitizeRoomId templates/socketio-server-example/src/server/rooms.ts:11"
+  ],
+  [
+   "stop packages/commenting/src/canvas/pending-composer.tsx:52",
+   "stop packages/commenting/src/canvas/thread-view.tsx:90"
+  ],
+  [
+   "truncate apps/dotcom/render-worker/src/render.ts:391",
+   "truncate apps/dotcom/sync-worker/src/routes/tla/thumbnailRender.ts:885"
+  ]
+ ],
+ "drifted": [
+  [
+   "createShapeId packages/tlschema/src/records/TLShape.ts:436",
+   "toShapeId apps/dotcom/client/src/tla/utils/canvas-ops/actions.ts:25"
+  ],
+  [
+   "escapeHtml apps/dotcom/sync-worker/src/routes/getSocialPreview.ts:236",
+   "escapeHtml packages/mermaid/src/utils.ts:123"
+  ],
+  [
+   "getIncrementedName apps/dotcom/sync-worker/src/mcpPages.ts:146",
+   "getIncrementedName packages/editor/src/lib/utils/getIncrementedName.ts:9"
+  ],
+  [
+   "getUserContentUrl apps/dotcom/sync-worker/src/libraryThumbnails.ts:80",
+   "getUserContentUrl apps/dotcom/sync-worker/src/routes/tla/mcpImages.ts:181"
+  ],
+  [
+   "isAllowedOrigin apps/analytics-worker/src/worker.ts:13",
+   "isAllowedOrigin packages/worker-shared/src/origins.ts:19"
+  ],
+  [
+   "isJsonObject apps/dotcom/sync-worker/src/routes/tla/libraryItems.ts:103",
+   "isPlainObject packages/validate/src/lib/validation.ts:1476"
+  ]
+ ]
+}

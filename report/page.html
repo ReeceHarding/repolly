@@ -4,102 +4,208 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>repolly</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='15' cy='16' r='12' fill='%23c4182a'/><circle cx='18' cy='13' r='5' fill='%23fff'/><circle cx='18' cy='13' r='2'/><path d='M23 11q8 2 2 11 0-5-4-6z' fill='%231e1407'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23d81f36' d='M16 9.9L9.7 13.9L7.2 10.6L14.6 5.4z'/><path fill='%23ffd23a' d='M14.6 5.4L7.2 10.6L5.7 8L12.4 2.9z'/><path fill='%231c4fd0' d='M12.4 2.9L5.7 8L3 1z'/><path fill='%23d81f36' d='M17.2 11.4L10.8 15.4L12.8 18L20.7 13.5z'/><path fill='%23ffd23a' d='M20.7 13.5L12.8 18L14.6 19.8L22 15.6z'/><path fill='%231c4fd0' d='M22 15.6L14.6 19.8L19.6 23z'/><path fill='%231c4fd0' d='M10.2 14.9L8 13.8L1.4 19.7L8 16.3L2.3 20.9L10.6 17.2z'/><path fill='%23d81f36' d='M8.5 16.1L13.4 10.1L18.8 9.6L16.3 14z'/><path fill='%23d81f36' d='M16.6 10.6L18.3 7.1L21.4 7.6L20.8 10.4z'/><path fill='%231b1712' d='M19.5 7.6L22.6 7.6L20.8 9.3z'/></svg>">
 <style>
 /*FONTS*/
-/* The colours of a macaw: yellow, cobalt, scarlet, green. By day the sky is yellow, at night it is the forest. */
-:root{color-scheme:light dark;--sky:light-dark(#ffc81a,#07291e);--ink:light-dark(#1e1407,#fff3cf);--soft:light-dark(#5a4208,#c9d8b8);--page:light-dark(#fff,#0b3325);--line:light-dark(#1e140726,#fff3cf2b);--code:light-dark(#fff6da,#051f17);--drift:light-dark(#1b44b5,#0c2360);--ondrift:#fff;--softdrift:#c9d6ff;--driftcode:light-dark(#12307f,#081844);--hot:light-dark(#c4182a,#ff7a6d);--good:light-dark(#0a7a4b,#4cc38a)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
-h1{font-size:clamp(34px,6.4vw,72px)}h2{font-size:clamp(27px,4.4vw,44px)}h3{font-size:20px}
-p{margin:0;max-width:64ch}
-code,pre,.mono,button,summary{font-variant-ligatures:none}
+/* The page follows the sky: light by day, dark at night. The script sets color-scheme. */
+:root{color-scheme:light;--ink:light-dark(#101c3a,#f3efe2);--soft:light-dark(#4b5876,#a7bbb8);--page:light-dark(#fff,#071518);--pane:light-dark(#f3f6fb,#0d2126);--line:light-dark(#101c3a1c,#f3efe21f);--glass:light-dark(#ffffffc4,#0b2429d1);--rim:light-dark(#ffffffb3,#ffffff1c);--hot:light-dark(#cc1a33,#ff8073);--onhot:light-dark(#fff,#1d0705);--good:light-dark(#08744a,#63d3a0);--deep:light-dark(#0f1c40,#0a1a33)}
+*{box-sizing:border-box;min-width:0;font-variant-ligatures:none!important}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.6 "Repolly Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Repolly Sans Wide","Repolly Sans",system-ui,sans-serif;font-weight:640;line-height:1.05;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,46px)}h3{font-size:19px;letter-spacing:-.015em}
+p{margin:0;max-width:66ch;text-wrap:pretty}
+b{font-weight:600}
 code,pre,.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
-a{color:inherit;text-underline-offset:3px}
-.in{max-width:1280px;margin:0 auto;padding-inline:clamp(16px,4vw,48px)}
+a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:3px}a:hover{text-decoration-color:currentColor}
 button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
-.press{min-height:44px;padding:8px 18px;border:2px solid currentColor;border-radius:8px;background:none;font-weight:700}
-.press:hover{background:var(--ink);color:var(--sky);border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 [hidden]{display:none!important}
+.in{max-width:1320px;margin:0 auto;padding-inline:clamp(16px,3.2vw,48px)}
+.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tiny{width:24px;height:24px;flex:none;stroke:light-dark(#101c3a59,#0000);stroke-width:.35;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:8px 16px;border:0;border-radius:11px;background:var(--ink);color:var(--page);font-weight:600;text-decoration:none;justify-self:start}
+.btn:hover{background:color-mix(in srgb,var(--ink) 86%,var(--page))}
+.btn.quiet{background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink)}.btn.quiet:hover{background:color-mix(in srgb,var(--ink) 14%,transparent)}
 
-header .in{padding-block:clamp(24px,4vw,48px) 8px;display:grid;gap:16px}
-header p{font-size:18px}
-.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;font-weight:700}
-#sky{display:block;width:100%;height:clamp(380px,54vw,640px);touch-action:manipulation;cursor:pointer}
+/* When night falls, the page does not go dark at once. */
+.turning :is(body,p,h1,h2,h3,b,small,a,button,figure,pre,section,footer,input,.glass,.btn,.i),.turning #stage::after{transition:background-color .8s,color .8s,border-color .8s!important}
 
-#flocks{background:var(--page);border-top:3px solid var(--ink)}
-#flocks .in{padding-block:clamp(28px,4vw,56px);display:grid;gap:clamp(20px,3vw,40px)}
-@media(min-width:900px){#flocks .in{grid-template-columns:280px minmax(0,1fr)}}
-#pick{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;scrollbar-width:thin}
-#pick button{flex:none;display:flex;gap:12px;justify-content:space-between;align-items:center;min-height:40px;padding:6px 12px;border:0;border-radius:6px;background:none;text-align:left;font:400 14px "JetBrains Mono",monospace}
-#pick button b{font-variant-numeric:tabular-nums}
-#pick button:hover{background:var(--code)}
-#pick button[aria-pressed=true]{background:var(--ink);color:var(--page)}
-@media(min-width:900px){#pick{flex-direction:column;overflow:auto;max-height:78vh;position:sticky;top:16px;padding:0}#pick button span{overflow-wrap:anywhere}}
-#one{display:grid;gap:22px;align-content:start;overflow-wrap:anywhere}
+/* The first screen. Everything on it is thin and light, so that the birds are what one sees. */
+#stage{position:relative;height:calc(100svh - 72px);min-height:600px;max-height:1240px;overflow:hidden;background:light-dark(#cfe4fa,#0a2a3a)}
+#sky{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}#sky:active{cursor:grabbing}
+#stage::after{content:"";position:absolute;inset:auto 0 0;height:88px;background:var(--page);mask:linear-gradient(#0000,#000);pointer-events:none}
+#over{position:absolute;inset:0;z-index:1;display:grid;grid-template-rows:auto auto 1fr auto;gap:clamp(14px,3.4vh,40px);padding:clamp(12px,1.7vw,24px) clamp(16px,2.6vw,38px) clamp(24px,3vw,44px);pointer-events:none}
+#over :is(a,button,input,ul,section,label){pointer-events:auto}
+.glass{background:var(--glass);border:1px solid var(--rim);border-radius:14px;box-shadow:0 1px 2px #101c3a0f,0 10px 28px -14px #101c3a4d}
+.ib{display:grid;place-items:center;width:46px;height:46px;padding:0}
+button.glass:hover,.glass>button:hover{background:color-mix(in srgb,var(--ink) 9%,var(--glass))}
+.tip{position:relative}
+.tip::after{content:attr(data-tip);position:absolute;z-index:4;left:50%;bottom:calc(100% + 9px);translate:-50% 3px;padding:4px 10px;border-radius:8px;background:var(--ink);color:var(--page);font:500 13px/1.5 "Repolly Sans",sans-serif;letter-spacing:0;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s,translate .15s}
+.tip:is(:hover,:focus-visible)::after{opacity:1;translate:-50% 0;transition-delay:.35s}
+#bar .tip::after{bottom:auto;top:calc(100% + 9px);left:auto;right:0;translate:0 0}#dial .tip::after{left:auto;right:0;translate:0 0}
+#bar{display:flex;gap:8px;align-items:center}
+#brand{display:flex;align-items:center;gap:10px;margin-right:auto;font-weight:600;font-size:17px;letter-spacing:-.01em;overflow-wrap:anywhere}
+#brand svg{width:34px;height:34px;flex:none}
+#find{position:relative;display:flex;align-items:center;height:46px;padding-left:13px}
+#find label{display:grid}
+#find input{width:210px;height:44px;padding:0 10px;border:0;background:none;color:inherit;font:inherit;outline:0}
+#find input::placeholder{color:var(--ink);opacity:.72}#find input::-webkit-search-cancel-button{display:none}
+#find:focus-within{outline:2px solid var(--hot);outline-offset:2px}
+kbd{font:400 13px/20px "JetBrains Mono",monospace;padding:1px 7px;margin-right:11px;border-radius:6px;background:color-mix(in srgb,var(--ink) 8%,transparent)}
+#hits{position:absolute;z-index:3;top:54px;right:-1px;width:min(100vw - 32px,440px);margin:0;padding:6px;list-style:none;background:var(--page);max-height:52svh;overflow:auto}
+#hits>li:not(:has(button)){padding:10px}
+#hits button{width:100%;min-height:44px;padding:7px 11px;border:0;border-radius:9px;background:none;text-align:left;font:400 14px/1.45 "JetBrains Mono",monospace;overflow-wrap:anywhere}
+#hits small{display:block;font-size:12px;color:var(--soft)}
+#hits button:is(:hover,:focus-visible){background:color-mix(in srgb,var(--ink) 8%,transparent)}
+#title{justify-self:start;max-width:min(100%,700px);display:grid;gap:18px;transition:opacity .4s}
+#title h1{font-size:clamp(38px,5vw,74px)}
+#title p{font-size:clamp(16px,1.25vw,18px);line-height:1.5;max-width:44ch}
+/* First how many there are, then how many of them already existed. */
+#head{display:grid;align-items:end}#head>span{grid-area:1/1;transition:opacity .6s}
+#head>:first-child:not(:only-child){opacity:0}.swarm #head>:first-child{opacity:1}.swarm #head>:nth-child(2){opacity:0}
+#head span span{white-space:nowrap}
+#lead{display:grid}#lead>span{grid-area:1/1;transition:opacity .6s}#lead .ask{opacity:0}.swarm #lead .ask{opacity:1}.swarm #lead .ask+span{opacity:0}
+#lead i{font-style:normal}#lead code{display:inline-block;padding:3px 11px;border-radius:8px;background:var(--hot);color:var(--onhot);font-weight:700;font-size:.92em}
+.held #title{opacity:0}
+#dock{grid-row:4;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#dock .gap{flex:1}
+#view{display:flex;padding:4px}
+#view button{display:flex;align-items:center;gap:8px;height:36px;padding:0 13px 0 11px;border:0;border-radius:10px;background:none;font-weight:600;font-size:15px}
+#view button[aria-pressed=true]{background:var(--ink);color:var(--page)}#view #cracks[aria-pressed=true]{background:var(--hot);color:var(--onhot)}
+#view b{font-weight:400;opacity:.75;font-variant-numeric:tabular-nums}
+#zoom{display:flex}#zoom button{border:0;background:none;border-radius:12px;height:44px}
+#dial{display:flex;align-items:center;gap:2px;height:46px;padding-left:14px}
+#arc{position:relative;width:150px;height:44px;cursor:grab}#arc:active{cursor:grabbing}
+#arc svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.5}
+#arc input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:inherit;appearance:none;touch-action:none}
+#arc input::-webkit-slider-thumb{appearance:none;width:1px;height:44px}#arc input::-moz-range-thumb{width:1px;height:44px;border:0}
+#lamp{position:absolute;left:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:#ffb91a;box-shadow:0 0 0 4px #ffb91a40;transition:background .4s,box-shadow .4s}
+#lamp.moon{background:#f6f2df;box-shadow:inset -5px -3px 0 #a9bcbb,0 0 0 4px #f6f2df26}
+#arc:has(:focus-visible) #lamp{outline:2px solid var(--hot);outline-offset:4px}
+#now{height:44px;min-width:66px;padding:0 12px;border:0;border-radius:12px;background:none;font-size:14px;font-variant-numeric:tabular-nums;opacity:.8}
+#now[aria-pressed=false]{font-weight:600;opacity:1}
+#tags{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#tags button,#tip{position:absolute;left:0;top:0;margin:0;padding:2px 9px;border:0;border-radius:7px;background:light-dark(#ffffffd9,#0b2429e0);font:400 13px/22px "JetBrains Mono",monospace;white-space:nowrap}
+#tags button{pointer-events:auto;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,background .2s}
+#tags .up{opacity:1;visibility:visible}
+#tags button::before{content:"";position:absolute;left:calc(50% - .5px);top:100%;width:1px;height:16px;background:var(--ink);opacity:.55}
+#tags button::after{content:"";position:absolute;inset:-9px}
+#tags b{font-weight:700;margin-left:7px}
+#tags button:hover{background:var(--page)}
+#tags .hot{background:var(--hot);color:var(--onhot);font-weight:700}#tags .hot::before{background:var(--hot);opacity:1}
+#tip{pointer-events:none;max-width:min(80vw,460px);white-space:normal;overflow-wrap:anywhere;z-index:2;font-size:12.5px}
+#card{position:absolute;right:clamp(16px,2.6vw,38px);top:84px;width:min(380px,calc(100% - 32px));padding:20px 22px 22px;background:var(--page);display:grid;gap:13px;max-height:calc(100% - 190px);overflow:auto;overflow-wrap:anywhere;animation:in .35s cubic-bezier(.2,.8,.3,1)}
+@keyframes in{from{opacity:0;translate:0 10px}}
+#card h2{font-size:25px;padding-right:34px}
+#card h2.mono{font:700 18px/1.45 "JetBrains Mono",monospace;letter-spacing:0}
+#card .qa{font-size:13.5px}#card p{font-size:15px;color:var(--soft)}
+#card .x{position:absolute;right:8px;top:8px;border:0;background:none;border-radius:11px}#card .x:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
+#card .do{display:flex;flex-wrap:wrap;gap:8px;margin-top:3px}
+@media(max-width:760px){
+#stage{height:calc(100svh - 40px);min-height:660px}#find{position:static}#find input{width:0;padding:0;flex:1}#find:focus-within input{width:min(44vw,200px);padding:0 10px}kbd{margin:0;padding:0 6px;visibility:hidden;width:0}#hits{top:66px;right:16px}
+#zoom,#dock .gap{display:none}#view{flex:1 1 100%}#view button{flex:1 1 auto;justify-content:center;padding:0 6px;gap:6px;font-size:14px}#dial{flex:1}#arc{flex:1}
+#card{top:auto;bottom:0;left:0;right:0;width:auto;border-radius:20px 20px 0 0;max-height:62%}}
+/* Without WebGL there is no sky, but everything else is still there. */
+.flat{height:auto!important;min-height:0!important}.flat #over{position:static}.flat :is(#sky,#dock,#find,#snap){display:none!important}
+
+section>.in{padding-block:clamp(40px,6vw,88px)}
+#flocks .in{display:grid;gap:clamp(20px,4vw,64px);padding-top:clamp(20px,2.6vw,36px)}
+@media(min-width:900px){#flocks .in{grid-template-columns:290px minmax(0,1fr)}}
+#pick{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin}
+#pick button{flex:none;display:flex;gap:9px;align-items:center;min-height:42px;padding:6px 12px 6px 8px;border:0;border-radius:10px;background:none;text-align:left;font:400 14px/1.35 "JetBrains Mono",monospace}
+#pick button b{margin-left:auto;padding-left:8px;font-weight:400;color:var(--soft);font-variant-numeric:tabular-nums}
+#pick button:hover{background:var(--pane)}
+#pick button[aria-pressed=true]{background:color-mix(in srgb,var(--ink) 9%,transparent)}#pick button[aria-pressed=true] :is(b,span){font-weight:700;color:var(--ink)}
+@media(min-width:900px){#pick{flex-direction:column;overflow:auto;max-height:calc(100vh - 48px);position:sticky;top:24px;padding-right:6px}#pick button span{overflow-wrap:anywhere}}
+#one{display:grid;gap:22px;align-content:start;overflow-wrap:anywhere;padding-top:4px}
+#one h3{margin-top:14px}
+#one .top{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;margin-top:14px}#one .top h3{margin:0}
+#one>p,.more>p{color:var(--soft)}
 .qa{display:grid;margin:0;padding:0;list-style:none}
-.qa li{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;border-bottom:1px solid var(--line);padding-block:7px;overflow-wrap:anywhere}
-.qa b{color:var(--hot)}
-.at{margin:0;padding:0;list-style:none;font-size:14px;columns:2 380px;column-gap:32px}
-.at li{break-inside:avoid;padding:6px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.qa li{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline;border-bottom:1px solid var(--line);padding-block:8px;overflow-wrap:anywhere}
+.qa b{color:var(--hot);font-weight:700}
+.at{margin:0;padding:0;list-style:none;font-size:13.5px;columns:2 380px;column-gap:40px}
+.at li{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.at b{font-weight:700}
 .at a,.where{color:var(--soft)}
 .at i{font-style:normal;font-weight:700;color:var(--good)}
 .codes{display:grid;gap:14px}
 @media(min-width:1100px){.codes.pair{grid-template-columns:repeat(2,minmax(0,1fr))}}
-figure{margin:0;display:grid;grid-template-rows:auto 1fr;background:var(--code);border-radius:8px;overflow:hidden}
-figcaption{padding:10px 14px 0;font-size:14px;overflow-wrap:anywhere}
-pre{margin:0;padding:10px 14px 14px;overflow:auto;font-size:13px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px}
-.away{padding:10px 14px 14px;font-size:14px}
-pre .k{font-weight:700}pre .s{color:var(--good)}pre .c{color:var(--soft);font-style:italic}
+figure{margin:0;display:grid;grid-template-rows:auto 1fr;background:var(--pane);border-radius:14px;overflow:hidden}
+figcaption{padding:13px 18px 0;font-size:13px;overflow-wrap:anywhere}
+pre{margin:0;padding:12px 18px 18px;overflow:auto;font-size:13px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px}
+.gone{padding:12px 18px 18px;font-size:14px}
+pre .k{color:light-dark(#1c4fd0,#93b8ff)}pre .s{color:var(--good)}pre .c{color:var(--soft);font-style:italic}
 
-#drift{background:var(--drift);color:var(--ondrift)}
-#drift .in{padding-block:clamp(36px,5vw,72px);display:grid;gap:24px}
-#drift p{color:var(--softdrift);font-size:17px}
-#drift :focus-visible{outline-color:#ffc81a}
-details{border-top:2px solid #ffffff55}
-#rest{justify-self:start}
-.press{justify-self:start}
-#cards{display:grid;border-bottom:2px solid #ffffff55}
-summary{list-style:none;cursor:pointer;padding:18px 0;display:grid;gap:10px;align-items:start}
+#drift{background:var(--deep);color:#f3efe2;--soft:#a9b7dc;--line:#ffffff24;--hot:#ffcf4d;--good:#8ff0c0;--pane:#ffffff0f;--ink:#f3efe2;--page:#0f1c40}
+#drift .in{display:grid;gap:22px}
+#drift .in>p{color:var(--soft);font-size:17px}
+#cards{display:grid;margin-top:10px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:20px 44px 20px 0;display:grid;gap:10px;align-items:start;position:relative}
 summary::-webkit-details-marker{display:none}
-summary .ask{font:700 clamp(16px,2vw,20px)/1.4 "JetBrains Mono",monospace;overflow-wrap:anywhere}
-summary .says{display:grid;gap:4px;margin:0;padding:0;list-style:none}
+summary .i{position:absolute;right:8px;top:24px;transition:rotate .2s}details[open] summary .i{rotate:180deg}
+summary .ask{font:700 clamp(16px,1.6vw,19px)/1.45 "JetBrains Mono",monospace;overflow-wrap:anywhere}
+.says{display:grid;gap:5px;margin:0;padding:0;list-style:none}
 .says li{display:flex;flex-wrap:wrap;gap:0 14px;align-items:baseline;overflow-wrap:anywhere}
 .says b{font:700 16px/1.5 "JetBrains Mono",monospace}
-.says li:nth-child(1) b{color:#ffd95e}.says li:nth-child(2) b{color:#ff9d92}.says li:nth-child(3) b{color:#8ff0c0}.says li:nth-child(n+4) b{color:#fff}
-.says span{font-size:14px;color:var(--softdrift)}
+.says li:nth-child(1) b{color:#ffcf4d}.says li:nth-child(2) b{color:#ff9488}.says li:nth-child(3) b{color:#8ff0c0}
+.says span{font-size:14px;color:var(--soft)}
 @media(min-width:900px){summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-summary:hover .ask{text-decoration:underline;text-underline-offset:4px}
-.more{display:grid;gap:18px;padding:0 0 28px}
-#drift figure{background:var(--driftcode)}#drift .where{color:var(--softdrift)}
-#drift pre .s{color:#8ff0c0}#drift pre .c{color:var(--softdrift)}
-#drift pre mark{background:#ffc81a;color:#1e1407;border-radius:2px}
-#drift .qa li{border-color:#ffffff40}#drift .qa b{color:#ffd95e}
+summary:hover .ask{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.more{display:grid;gap:18px;padding:0 0 32px}
+#drift pre .k{color:#93b8ff}
+pre mark{background:#ffcf4d;color:#101c3a;border-radius:3px;box-decoration-break:clone}
 
-footer .in{padding-block:clamp(28px,4vw,56px);display:grid;gap:18px}
-dialog{border:3px solid var(--ink);border-radius:12px;background:var(--page);color:var(--ink);padding:20px;width:min(94vw,900px)}
-dialog::backdrop{background:#0009}
-dialog canvas{width:100%;height:auto;display:block;border-radius:6px}
-dialog form{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:14px}
-label{display:flex;gap:8px;align-items:center;min-height:44px}input{width:20px;height:20px;accent-color:var(--hot)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+footer{border-top:1px solid var(--line)}
+footer .in{padding-block:clamp(32px,4vw,56px);display:grid;gap:14px;font-size:15px;color:var(--soft)}
+dialog{border:0;border-radius:20px;background:var(--page);color:var(--ink);padding:18px;width:min(94vw,960px);box-shadow:0 40px 120px -30px #000a}
+dialog::backdrop{background:#0a1428b3}
+dialog canvas{width:100%;height:auto;display:block;border-radius:10px}
+dialog form{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:16px}
+dialog label{display:flex;gap:9px;align-items:center;min-height:44px;cursor:pointer;margin-right:auto}dialog input{width:19px;height:19px;accent-color:var(--ink)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header>
-<!--SITE:HERO-->
-<div class="in" id="title">
-<div class="top"><span id="repo"></span><button class="press" id="snap" type="button">Save as image</button></div>
-<h1 id="head"></h1>
-<p id="lead"></p>
-</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="bird" viewBox="0 0 100 100"><path fill="#9b1627" stroke="#9b1627" stroke-width=".5" d="M89.2 31.6L76.3 29.4L80.9 39.9z"/><path fill="#1a1611" stroke="#1a1611" stroke-width=".5" d="M85.2 32.5L81.3 31.8L94.3 31.5z"/><path fill="#12100c" stroke="#12100c" stroke-width=".5" d="M85.2 32.5L86.6 38.8L94.3 31.5z"/><path fill="#9d1727" stroke="#9d1727" stroke-width=".5" d="M78.5 40L55.9 42.3L61.2 54.1z"/><path fill="#d11e34" stroke="#d11e34" stroke-width=".5" d="M89.2 31.6L87 43.5L80.9 39.9z"/><path fill="#adadad" stroke="#adadad" stroke-width=".5" d="M81.9 31.2L75.6 29.6L82.7 32.8z"/><path fill="#981626" stroke="#981626" stroke-width=".5" d="M69.3 44.2L76.3 29.4L80.9 39.9z"/><path fill="#d91f36" stroke="#d91f36" stroke-width=".5" d="M78.5 40L68.2 58.4L61.2 54.1z"/><path fill="#d41e35" stroke="#d41e35" stroke-width=".5" d="M69.3 44.2L87 43.5L80.9 39.9z"/><path fill="#adadad" stroke="#adadad" stroke-width=".5" d="M85.6 36.1L86.6 44L87.5 39.1z"/><path fill="#cb1d33" stroke="#cb1d33" stroke-width=".5" d="M89.2 31.6L76.3 29.4L82.5 32.5z"/><path fill="#9b1627" stroke="#9b1627" stroke-width=".5" d="M35.2 67.3L55.9 42.3L61.2 54.1z"/><path fill="#931525" stroke="#931525" stroke-width=".5" d="M89.2 31.6L87 43.5L82.5 32.5z"/><path fill="#d51f35" stroke="#d51f35" stroke-width=".5" d="M78.5 40L55.9 42.3L63 46.1z"/><path fill="#d71f36" stroke="#d71f36" stroke-width=".5" d="M69.3 44.2L76.3 29.4L82.5 32.5z"/><path fill="#d91f36" stroke="#d91f36" stroke-width=".5" d="M35.2 67.3L68.2 58.4L61.2 54.1z"/><path fill="#961626" stroke="#961626" stroke-width=".5" d="M78.5 40L68.2 58.4L63 46.1z"/><path fill="#981626" stroke="#981626" stroke-width=".5" d="M69.3 44.2L87 43.5L82.5 32.5z"/><path fill="#b71a2e" stroke="#b71a2e" stroke-width=".5" d="M66.8 41.1L40.2 57.9L60.8 22.6z"/><path fill="#d5af30" stroke="#d5af30" stroke-width=".5" d="M60.8 22.6L29.9 44.2L51.7 12.1z"/><path fill="#da1f37" stroke="#da1f37" stroke-width=".5" d="M35.2 67.3L55.9 42.3L63 46.1z"/><path fill="#b71a2e" stroke="#b71a2e" stroke-width=".5" d="M60.8 22.6L40.2 57.9L29.9 44.2z"/><path fill="#991626" stroke="#991626" stroke-width=".5" d="M35.2 67.3L68.2 58.4L63 46.1z"/><path fill="#d81f36" stroke="#d81f36" stroke-width=".5" d="M71.7 47.6L45.1 64.4L86.3 56.2z"/><path fill="#d6b031" stroke="#d6b031" stroke-width=".5" d="M51.7 12.1L29.9 44.2L23.5 33.2z"/><path fill="#1740a9" stroke="#1740a9" stroke-width=".5" d="M51.7 12.1L23.5 33.2L12.2 4z"/><path fill="#1a4ac3" stroke="#1a4ac3" stroke-width=".5" d="M42.4 62.3L33.4 57.6L5.7 82.3z"/><path fill="#1a4bc4" stroke="#1a4bc4" stroke-width=".5" d="M42.4 62.3L44 71.6L9.4 87.2z"/><path fill="#d81f36" stroke="#d81f36" stroke-width=".5" d="M86.3 56.2L45.1 64.4L53.5 75.3z"/><path fill="#ffd33a" stroke="#ffd33a" stroke-width=".5" d="M86.3 56.2L53.5 75.3L91.9 65.2z"/><path fill="#ffd23a" stroke="#ffd23a" stroke-width=".5" d="M91.9 65.2L53.5 75.3L60.8 82.5z"/><path fill="#1c50d2" stroke="#1c50d2" stroke-width=".5" d="M91.9 65.2L60.8 82.5L81.9 96z"/></symbol>
+<symbol id="tiny" viewBox="0 0 24 24"><path fill="var(--a)" d="M16 9.9L9.7 13.9L7.2 10.6L14.6 5.4z"/><path fill="var(--c)" d="M14.6 5.4L7.2 10.6L5.7 8L12.4 2.9z"/><path fill="var(--b)" d="M12.4 2.9L5.7 8L3 1z"/><path fill="var(--a)" d="M17.2 11.4L10.8 15.4L12.8 18L20.7 13.5z"/><path fill="var(--c)" d="M20.7 13.5L12.8 18L14.6 19.8L22 15.6z"/><path fill="var(--b)" d="M22 15.6L14.6 19.8L19.6 23z"/><path fill="var(--b)" d="M10.2 14.9L8 13.8L1.4 19.7L8 16.3L2.3 20.9L10.6 17.2z"/><path fill="var(--a)" d="M8.5 16.1L13.4 10.1L18.8 9.6L16.3 14z"/><path fill="var(--a)" d="M16.6 10.6L18.3 7.1L21.4 7.6L20.8 10.4z"/><path fill="#1b1712" d="M19.5 7.6L22.6 7.6L20.8 9.3z"/></symbol>
+<symbol id="i-find" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.2"/><path d="m15.3 15.3 5 5"/></symbol>
+<symbol id="i-photo" viewBox="0 0 24 24"><rect x="3.2" y="4.6" width="17.6" height="14.8" rx="3.4"/><path d="M6.4 13.2c1.5-2.3 3.3-2.3 4.7.3 1.4-2.6 3.2-2.6 4.7-.3"/><circle cx="16.6" cy="8.7" r=".9"/></symbol>
+<symbol id="i-again" viewBox="0 0 24 24"><path d="M5.2 13.2a7 7 0 1 0 1.9-6.1L4.4 9.6"/><path d="M4.2 4.9v4.8H9"/></symbol>
+<symbol id="i-same" viewBox="0 0 24 24"><path d="M5 9.3h14M5 14.7h14"/></symbol>
+<symbol id="i-not" viewBox="0 0 24 24"><path d="M5 9.3h14M5 14.7h14M15.4 4.8 8.6 19.2"/></symbol>
+<symbol id="i-more" viewBox="0 0 24 24"><path d="M12 5.5v13M5.5 12h13"/></symbol>
+<symbol id="i-less" viewBox="0 0 24 24"><path d="M5.5 12h13"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11M17.5 6.5l-11 11"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8.4 7.2 3.8 12l4.6 4.8M15.6 7.2l4.6 4.8-4.6 4.8"/></symbol>
+<symbol id="i-fly" viewBox="0 0 24 24"><path d="M3 10.4c3-4 6.700-4 9 .8 2.300-4.800 6-4.800 9-.8M6.500 17.300h7M16.500 17.300h1"/></symbol>
+<symbol id="i-sky" viewBox="0 0 24 24"><path d="M3.400 9.800c1.900-2.600 4.100-2.600 5.600.300 1.500-2.900 3.700-2.900 5.600-.300M10.800 17c1.600-2.200 3.500-2.200 4.700.200 1.300-2.400 3.100-2.400 4.700-.200"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9.500 6 6 6-6"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M12 4v11M7.300 10.700 12 15.300l4.700-4.600M4.500 19.700h15"/></symbol>
+</defs></svg>
+<header id="stage">
 <canvas id="sky" role="img"></canvas>
+<div id="tags"></div>
+<div id="over">
+<div id="bar"><span id="brand"><svg><use href="#bird"/></svg><span id="repo"></span></span>
+<form id="find" class="glass" role="search"><label for="name"><svg class="i"><use href="#i-find"/></svg></label><input id="name" type="search" placeholder="Find a function" aria-label="Find a function" autocomplete="off" spellcheck="false"><kbd>/</kbd><ul id="hits" class="glass" hidden></ul></form>
+<button type="button" id="snap" class="glass ib tip" data-tip="Take a picture" aria-label="Take a picture"><svg class="i"><use href="#i-photo"/></svg></button></div>
+<!--SITE:HERO-->
+<div id="title"><h1 id="head"></h1><p id="lead"></p></div>
+<div id="dock">
+<div id="view" class="glass" role="group" aria-label="What to look at"><button type="button" id="same" aria-pressed="true"><svg class="i"><use href="#i-same"/></svg>Copies <b></b></button><button type="button" id="cracks" aria-pressed="false"><svg class="i"><use href="#i-not"/></svg>Disagreements <b></b></button></div>
+<button type="button" id="again" class="glass ib tip" data-tip="Let them gather again" aria-label="Let them gather again"><svg class="i"><use href="#i-again"/></svg></button>
+<span class="gap"></span>
+<div id="zoom" class="glass"><button type="button" id="farther" class="ib" aria-label="Farther away"><svg class="i"><use href="#i-less"/></svg></button><button type="button" id="nearer" class="ib" aria-label="Closer"><svg class="i"><use href="#i-more"/></svg></button></div>
+<div id="dial" class="glass"><div id="arc"><svg viewBox="0 0 150 44" preserveAspectRatio="none" aria-hidden="true"><path id="curve" vector-effect="non-scaling-stroke"/><path d="M0 22H150" opacity=".28" vector-effect="non-scaling-stroke"/></svg><i id="lamp"></i><input id="hour" type="range" min="0" max="24" step="0.05" aria-label="Time of day"></div><button type="button" id="now" class="tip" data-tip="Drag the sun, or click here to follow the clock"></button></div>
+</div>
+<section id="card" class="glass" aria-live="polite" hidden></section>
+<p id="tip" class="glass" hidden></p>
+</div>
 </header>
 
 <main>
-<!--SITE:ASK-->
 <section id="flocks" aria-label="Copies"><div class="in">
 <div id="pick" role="group" aria-label="Pick a flock"></div>
 <div id="one" aria-live="polite"></div>
@@ -109,8 +215,9 @@ label{display:flex;gap:8px;align-items:center;min-height:44px}input{width:20px;h
 <h2 id="dhead"></h2>
 <p>Same name or nearly the same code, and the same answer to most questions. But not to these. Often it is a fix that reached one copy and not the other.</p>
 <div id="cards"></div>
-<button class="press" id="rest" type="button" hidden></button>
+<button class="btn quiet" id="rest" type="button" hidden></button>
 </div></section>
+<!--SITE:ASK-->
 <!--SITE:TABLE-->
 </main>
 
@@ -120,9 +227,9 @@ label{display:flex;gap:8px;align-items:center;min-height:44px}input{width:20px;h
 <p><a href="https://github.com/datonefeed/repolly">github.com/datonefeed/repolly</a></p>
 </div></footer>
 
-<dialog id="photo" aria-label="Save as image">
+<dialog id="photo" aria-label="Take a picture">
 <canvas width="1600" height="900"></canvas>
-<form method="dialog"><button class="press" type="button" id="down">Download PNG</button><label><input type="checkbox" id="named"> Show function names</label><button class="press" style="margin-left:auto">Close</button></form>
+<form method="dialog"><label><input type="checkbox" id="named" checked> Show the names of the functions</label><button class="btn quiet">Close</button><button class="btn" type="button" id="down"><svg class="i"><use href="#i-save"/></svg>Save as PNG</button></form>
 </dialog>
 
 <script>
@@ -131,16 +238,27 @@ let D = /*DATA*/null
 const $ = (id) => document.getElementById(id)
 const num = (n) => n.toLocaleString('en-US')
 const many = (n, one, more = one + 's') => `${num(n)} ${n === 1 ? one : more}`
+const short = (s, n) => (s.length > n ? s.slice(0, n - 1) + '…' : s)
 const el = (tag, props = {}, ...kids) => {
   const e = Object.assign(document.createElement(tag), props)
   e.append(...kids.filter((k) => k !== null && k !== undefined && k !== false))
   return e
 }
-const place = ([name, file, line]) => {
-  const at = `${file}:${line}`
-  const href = D.url && D.sha ? `https://github.com/${D.url}/blob/${D.sha}/${file.split('/').map(encodeURIComponent).join('/')}#L${line}` : `vscode://file/${encodeURI(D.root + '/' + file)}:${line}`
-  return el('a', { href, className: 'mono where', textContent: at })
+const drawing = (id, className, style = '') => {
+  const make = (tag, props) => { const e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const k in props) e.setAttribute(k, props[k]); return e }
+  const s = make('svg', { class: className, style, 'aria-hidden': 'true' })
+  s.append(make('use', { href: '#' + id }))
+  return s
 }
+const icon = (name) => drawing('i-' + name, 'i')
+const button = (className, onclick, ...kids) => el('button', { type: 'button', className, onclick }, ...kids)
+// A function by its number: [name, file, line].
+const at = (i) => { const [file, name, line] = D.fns[i]; return [name, D.files[file], line] }
+const place = ([, file, line]) => {
+  const href = D.url && D.sha ? `https://github.com/${D.url}/blob/${D.sha}/${file.split('/').map(encodeURIComponent).join('/')}#L${line}` : `vscode://file/${encodeURI(D.root + '/' + file)}:${line}`
+  return el('a', { href, className: 'mono where', textContent: `${file}:${line}` })
+}
+const named = (names, most) => names.slice(0, most).map(([n, k]) => (k > 1 ? `${n} ×${k}` : n)).join(', ') + (names.length > most ? ' and more' : '')
 
 // ---------- code ----------
 const WORDS = /^(?:const|let|var|function|return|if|else|for|while|of|in|new|typeof|instanceof|async|await|export|default|switch|case|break|continue|throw|try|catch|finally|null|undefined|true|false|class|extends|import|from|as|is|type|interface|void|do|delete)$/
@@ -160,7 +278,7 @@ const paint = (text) => {
 // On the website: code we do not copy, because of the licence it is under.
 const AWAY = 'We do not copy code with this licence. Follow the link to read it on GitHub.'
 const pane = (caption, text, marks) => {
-  if (text === null) return el('figure', {}, el('figcaption', {}, ...caption), el('p', { className: 'away', textContent: AWAY }))
+  if (text === null) return el('figure', {}, el('figcaption', {}, ...caption), el('p', { className: 'gone', textContent: AWAY }))
   const pre = el('pre', { tabIndex: 0 })
   if (marks) text.split('\n').forEach((line, i) => pre.append(marks.has(i) && line.trim() ? el('mark', { textContent: line }) : line, '\n'))
   else pre.append(...paint(text))
@@ -177,149 +295,541 @@ const unlike = (a, b) => {
   return out.size > 0.6 * y.length ? null : out
 }
 
-// ---------- the birds ----------
-const still = matchMedia('(prefers-reduced-motion: reduce)'), night = matchMedia('(prefers-color-scheme: dark)')
-const coat = (dark) => (dark ? [['#ff5a4f', '#b3261f'], ['#ffc81a', '#c08d00'], ['#6fa8ff', '#2f63c4'], ['#fff3cf', '#b9ae88'], ['#4cc38a', '#1f7d53']] : [['#d3202e', '#8d0f1c'], ['#1b44b5', '#0e2a78'], ['#0a7a4b', '#054d2f'], ['#ffffff', '#c9b064'], ['#5b2a86', '#371555']])
-const bird = (g, c, d, beat) => { // flying to the right
-  const up = Math.sin(beat); g.lineJoin = 'round'
-  g.fillStyle = d; g.beginPath(); g.moveTo(1, -1); g.quadraticCurveTo(-4, -4 - 6 * up, -9, -4 - 11 * up); g.quadraticCurveTo(-9, -2 - 3 * up, -6, 0); g.fill()
-  g.fillStyle = c; g.beginPath(); g.moveTo(-6, -2); g.lineTo(-21, 0.5); g.lineTo(-19, 3); g.lineTo(-6, 2.4); g.fill()
-  g.beginPath(); g.ellipse(0, 0, 8.4, 3.7, -0.12, 0, 7); g.fill(); g.beginPath(); g.arc(8, -2.6, 3.9, 0, 7); g.fill()
-  g.fillStyle = '#fff'; g.beginPath(); g.arc(9.4, -2.7, 2, 0, 7); g.fill(); g.fillStyle = '#17110a'; g.beginPath(); g.arc(9.3, -3.1, 0.8, 0, 7); g.fill()
-  g.beginPath(); g.moveTo(11.2, -4.4); g.quadraticCurveTo(15.4, -3.4, 12.6, 0.8); g.quadraticCurveTo(12, -1.4, 10.6, -1.6); g.fill()
-  g.fillStyle = d; g.beginPath(); g.moveTo(4, -1.6); g.quadraticCurveTo(0, -5 - 9 * up, -5, -5 - 14 * up); g.quadraticCurveTo(-8, -1 - 5 * up, -4, 1.4); g.fill()
+// ---------- the sky ----------
+const still = matchMedia('(prefers-reduced-motion: reduce)'), gloom = matchMedia('(prefers-color-scheme: dark)')
+/*SKY*/
+const cv = $('sky'), stage = $('stage')
+let sky, view, W = 0, H = 0, sharp = 1, frame = 0, seen = true, age = 0, last = 0
+let held = [], split = null, ride = null // what we look at: a flock, ~a bird, or the two sides of a rift, or whom we fly with
+let cracks = false
+const smooth = (x) => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x) }
+const time = () => (still.matches ? 14 : age + 2)
+// Before they gather, some of them say what they make of "Hello, World!".
+const late = () => (D.hello.length > 5 ? 3 : 0)
+const gathered = () => (still.matches ? 1 : smooth((time() - 3.4 - late()) / 6))
+const spot = (x) => sky.end(x, time(), smooth(gathered()))
+const tall = () => W < H
+const go = (e) => e.scrollIntoView({ behavior: still.matches ? 'auto' : 'smooth', block: 'start' })
+
+// What time it is up there. By itself it follows the clock, and whoever likes it dark gets the night.
+const clock = () => { const d = new Date(), h = d.getHours() + d.getMinutes() / 60; return gloom.matches && h > 5 && h < 19.7 ? 22 : h }
+let chosen = null, hour = 12, aim = 12, quick = 1.1, shown = -1
+try { chosen = parseFloat(localStorage.getItem('repolly-hour')); if (!(chosen >= 0 && chosen <= 24)) chosen = null } catch {}
+const setHour = (h, by = 1.1) => {
+  chosen = h
+  quick = by
+  // The short way round.
+  aim = hour + ((((h ?? clock()) - hour) % 24) + 36) % 24 - 12
+  try { h === null ? localStorage.removeItem('repolly-hour') : localStorage.setItem('repolly-hour', h) } catch {}
+  kick()
 }
-const dice = (s) => () => ((s = (s * 48271) % 2147483647) / 2147483647)
-// Places the flocks so that none of them overlap. Used for the page and for the picture.
-function sky(W, H, dpr, dark, ink, labels) {
-  const R = dice(42), k = Math.min(1.5, Math.sqrt((W * H) / Math.max(330000, D.flocks.reduce((n, g) => n + g.n, 0) * 1500)))
-  const wings = coat(dark).map(([c, d]) => Array.from({ length: 8 }, (_, i) => { const o = document.createElement('canvas'); o.width = 48 * dpr * 1.4; o.height = 44 * dpr * 1.4; const g = o.getContext('2d'); g.scale(dpr * 1.4, dpr * 1.4); g.translate(27, 24); bird(g, c, d, (i / 8) * Math.PI * 2); return o }))
-  const shown = D.flocks.slice(0, W < 520 ? 45 : 140)
-  const nodes = shown.map((g, i) => { const r = 9.5 * k * Math.sqrt(g.n) + 9 * Math.min(1, k); const lab = labels && i < (W < 520 ? 5 : W < 900 ? 9 : 16) && g.n > 2; return { g, i, n: g.n, r, s: Math.max(0.5, Math.min(1.4, (0.62 + 0.09 * Math.sqrt(g.n)) * k)), x: W * (0.12 + 0.76 * R()), y: H * (0.14 + 0.72 * R()), c: i % 5, p: R() * 6.3, lab, hw: lab ? Math.max(r, g.names[0][0].length * 4.3 + 18) : r, hh: lab ? r + 13 : r } })
-  if (nodes[0]) { nodes[0].x = W * 0.36; nodes[0].y = H * 0.44 }
-  for (let t = 0; t < 420; t++) for (let i = 0; i < nodes.length; i++) {
-    const a = nodes[i]
-    for (let j = i + 1; j < nodes.length; j++) {
-      const b = nodes[j], dx = b.x - a.x, dy = b.y - a.y, ox = a.hw + b.hw + 5 - Math.abs(dx), oy = a.hh + b.hh + 4 - Math.abs(dy)
-      if (ox <= 0 || oy <= 0) continue
-      const wa = b.n / (a.n + b.n)
-      if (ox < oy) { const m = ox * 0.5 * (dx < 0 ? -1 : 1); a.x -= m * wa; b.x += m * (1 - wa) } else { const m = oy * 0.5 * (dy < 0 ? -1 : 1); a.y -= m * wa; b.y += m * (1 - wa) }
-    }
-    a.x = Math.min(W - a.hw - 4, Math.max(a.hw + 4, a.x)); a.y = Math.min(H - a.hh - 14, Math.max(a.hh + 2, a.y))
+const page = document.documentElement
+let turned
+const shine = (scheme) => {
+  if (page.style.colorScheme === scheme) return
+  if (page.style.colorScheme) {
+    page.classList.add('turning')
+    clearTimeout(turned)
+    turned = setTimeout(() => page.classList.remove('turning'), 900)
   }
-  for (const a of nodes) a.b = Array.from({ length: a.n }, (_, i) => { const q = i * 2.39996, d = 9.5 * k * Math.sqrt(i + 0.4); return [Math.cos(q) * d * 1.12, Math.sin(q) * d * 0.88, R() * 6.3] })
-  // Everybody who is not in a flock flies far away.
-  const lone = Math.min(6000, (W * H) / 170, D.ran - D.flocks.reduce((n, g) => n + g.n, 0))
-  const far = [0, 1, 2].map((z) => { const o = document.createElement('canvas'); o.width = W * dpr; o.height = H * dpr; const g = o.getContext('2d'); g.scale(dpr, dpr); g.strokeStyle = ink; g.globalAlpha = [0.22, 0.32, 0.44][z]; g.lineWidth = 1.1; g.lineCap = 'round'; g.beginPath(); const u = [1.7, 2.2, 2.8][z]; for (let i = z; i < lone; i += 3) { const x = 4 + R() * (W - 8), y = 6 + R() * (H - 12), a = 0.7 + R() * 0.8; g.moveTo(x - u * 1.5, y - u * a); g.quadraticCurveTo(x - u * 0.5, y - u * 0.7 * a, x, y); g.quadraticCurveTo(x + u * 0.5, y - u * 0.7 * a, x + u * 1.5, y - u * a) } g.stroke(); return o })
-  const draw = (cx, t, sel, back) => {
-    far.forEach((o, z) => { const x = (t * (3 + z * 3)) % W; cx.drawImage(o, x, 0, W, H); cx.drawImage(o, x - W, 0, W, H) })
-    const at = (a) => [a.x + Math.sin(t * 0.5 + a.p) * 5, a.y + Math.cos(t * 0.63 + a.p * 1.7) * 4]
-    for (const a of nodes) {
-      const [X, Y] = at(a)
-      if (a.i === sel) { cx.beginPath(); cx.ellipse(X, Y, a.r + 13, a.r + 9, 0, 0, 7); cx.lineWidth = 3; cx.strokeStyle = ink; cx.setLineDash([2, 8]); cx.lineCap = 'round'; cx.stroke(); cx.setLineDash([]) }
-      const w = 48 * a.s, h = 44 * a.s, wob = 1 + 0.06 * Math.sin(t * 0.8 + a.p)
-      for (const [dx, dy, p] of a.b) cx.drawImage(wings[a.c][Math.floor((((t * 1.5 + p) % 1) + 1) * 8) % 8], X + dx * wob - w * 0.56, Y + dy / wob + Math.sin(t * 2.1 + p) * 1.6 - h * 0.54, w, h)
-    }
-    cx.textAlign = 'center'; cx.lineJoin = 'round'
-    for (const a of nodes) if (a.lab) { const [X, Y] = at(a), s = `${a.g.names[0][0]} ×${a.n}`; cx.font = `700 ${a.n > 15 ? 16 : 13}px "JetBrains Mono", monospace`; cx.lineWidth = 5; cx.strokeStyle = back; cx.strokeText(s, X, Y + a.r + 17); cx.fillStyle = ink; cx.fillText(s, X, Y + a.r + 17) }
-  }
-  return { nodes, draw }
+  page.style.colorScheme = scheme
 }
-const cv = $('sky'), cx = cv.getContext('2d')
-let scene, W = 0, H = 0, dpr = 1, sel = 0, frame = 0, seen = true
-const colours = () => { const s = getComputedStyle(document.body); return [s.color, s.backgroundColor] }
-const born = performance.now()
-const tick = (now) => { frame = 0; const t = still.matches ? 2.2 : (now - born) / 1000; cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.clearRect(0, 0, W, H); scene.draw(cx, t, sel, colours()[1]); if (seen && !still.matches) frame = requestAnimationFrame(tick) }
-const kick = () => { if (!frame && scene) frame = requestAnimationFrame(tick) }
-const size = () => { W = cv.clientWidth; H = cv.clientHeight; dpr = Math.min(2, devicePixelRatio || 1); cv.width = W * dpr; cv.height = H * dpr; scene = sky(W, H, dpr, night.matches, colours()[0], true); kick() }
+const arc = (h) => 22 - 12.5 * Math.sin(((h - 6) / 12) * Math.PI)
+const showHour = () => {
+  if (Math.abs(hour - shown) < 0.004) return
+  shown = hour
+  const h = ((hour % 24) + 24) % 24, minutes = Math.round(h * 60) % 1440
+  shine(h < 5.1 || h > 18.95 ? 'dark' : 'light')
+  $('lamp').style.transform = `translate(${(h / 24) * $('arc').clientWidth}px,${arc(h)}px)`
+  $('lamp').className = h > 5.7 && h < 18.4 ? '' : 'moon'
+  $('hour').value = h
+  $('hour').ariaValueText = $('now').textContent = `${Math.floor(minutes / 60)}:${String(minutes % 60).padStart(2, '0')}`
+  $('now').ariaPressed = chosen === null
+}
+$('curve').setAttribute('d', 'M' + Array.from({ length: 49 }, (_, i) => `${((i / 48) * 150).toFixed(1)} ${arc(i / 2).toFixed(1)}`).join('L'))
+// A click lets the hours pass, a drag holds the sun.
+let pulled = 0
+$('hour').onpointerdown = () => (pulled = 0)
+$('hour').oninput = (e) => setHour(Number(e.target.value), pulled++ ? 9 : 1.6)
+$('now').onclick = () => setHour(null)
+gloom.addEventListener('change', () => chosen === null && setHour(null))
+setInterval(() => chosen === null && setHour(null), 60000)
+
+// Where we look from is nine numbers. Each of them is pulled to where it should be, like a weight on a soft spring.
+let eye, goal, before = null, firm = 1, spin = 0, opening = false
+const speed = new Float64Array(9)
+const flat = (c) => [c.yaw, c.pitch, c.far, ...c.at, ...c.shift, c.lens]
+const cam = (v) => ({ yaw: v[0], pitch: v[1], far: v[2], at: v.slice(3, 6), shift: v.slice(6, 8), lens: v[8] })
+const overview = () => ({ yaw: 0.42, pitch: 0.17, far: (tall() ? 178 : 134) * sky.size, at: [0, 21 * sky.size, 0], shift: tall() ? [0, -0.2] : [0.2, -0.12], lens: tall() ? 1.1 : 0.82 })
+const steer = (dt) => {
+  if (opening && time() > 3.1 + late()) {
+    opening = false
+    firm = 0.95
+    goal = overview()
+    setTimeout(() => (flags = flags.filter((f) => !f.said || f.e.remove())), 700)
+  }
+  if (ride) {
+    // Right behind it.
+    const [p, q] = [sky.where(ride.i, time()), sky.where(ride.i, time() + 0.3)], d = q.map((x, k) => x - p[k]), l = Math.hypot(...d) || 1
+    const yaw = Math.atan2(-d[0], -d[2]) + ride.turn
+    goal = { ...goal, yaw: goal.yaw + ((((yaw - goal.yaw) % 6.283185) + 9.424778) % 6.283185) - 3.141593, at: p.map((x, k) => x + (d[k] / l) * 2.5) }
+  } else if (held.length === 1 && held[0] < 0) goal.at = spot(held[0])
+  goal.yaw += spin * dt
+  eye[0] += spin * dt
+  spin *= Math.exp(-4 * dt)
+  const to = flat(goal)
+  if (still.matches) return void (eye = to)
+  // What moves takes us along.
+  if (before && (ride || held[0] < 0)) for (let i = 0; i < 6; i++) eye[i] += to[i] - before[i]
+  before = to
+  for (let left = dt; left > 0; left -= 1 / 120) {
+    const step = Math.min(left, 1 / 120)
+    for (let i = 0; i < 9; i++) {
+      speed[i] += ((to[i] - eye[i]) * firm - 2 * speed[i]) * firm * step
+      eye[i] += speed[i] * step
+    }
+  }
+}
+
+// Name tags are pinned to the flocks like flags. When two of them would cover each other, the later one stays away.
+let flags = [], walls = []
+const flag = (text, count, { hot, ...o }) => {
+  const e = button(hot ? 'hot' : '', o.go, text, count ? el('b', { textContent: count }) : null)
+  $('tags').append(e)
+  return { ...o, e, w: e.offsetWidth, up: false }
+}
+const measure = () => {
+  const { top } = stage.getBoundingClientRect()
+  walls = [$('bar'), $(held.length ? 'card' : 'title'), ...document.querySelectorAll('#hero,#dock>*')].map((e) => { const r = e.getBoundingClientRect(); return r.width ? [r.left - 10, r.top - top - 10, r.right + 10, r.bottom - top + 10] : [-9, -9, -9, -9] })
+}
+const hang = () => {
+  const taken = [...walls]
+  for (const f of flags) {
+    const p = f.when() && sky.project(view, f.at())
+    let up = false
+    if (p) {
+      const x = p[0] / sharp - f.w / 2, y = p[1] / sharp - 42, box = [x - 5, y - 5, x + f.w + 5, y + 40]
+      up = x > 6 && x + f.w < W - 6 && y > 4 && y < H - 60 && !taken.some((b) => b[0] < box[2] && box[0] < b[2] && b[1] < box[3] && box[1] < b[3])
+      if (up) { taken.push(box); f.e.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)` }
+    }
+    if (up !== f.up) f.e.classList.toggle('up', (f.up = up))
+  }
+}
+
+// A hawk flies wherever the mouse is, and the birds make way.
+const down = new Map(), hawk = [0.5, 0.5, 0, 0, 0]
+let mouse = null, moved = 0, asked = true
+const hunt = (dt) => {
+  const on = mouse && !held.length && !down.size && gathered() > 0.5 && performance.now() - moved < 2400
+  if (mouse) {
+    if (hawk[2] < 0.03) [hawk[0], hawk[1]] = mouse
+    const k = 1 - Math.exp(-dt * 4)
+    for (const i of [0, 1]) {
+      const step = (mouse[i] - hawk[i]) * k
+      hawk[i] += step
+      hawk[i + 3] += ((step / dt) * 1.6 - hawk[i + 3]) * k
+    }
+  }
+  hawk[2] += ((on ? 1 : 0) - hawk[2]) * (1 - Math.exp(-dt * (on ? 2.5 : 1.4)))
+}
+
+let frames = 0, pace = 16
+const tick = (now) => {
+  frame = 0
+  const took = now - last, dt = Math.min(0.1, Math.max(0.001, took / 1000))
+  last = now
+  age += dt
+  hour += (aim - hour) * (still.matches ? 1 : 1 - Math.exp(-dt * quick))
+  if (!still.matches && !held.length && !down.size && age > 9.5 + late() && now > moved + 3000) goal.yaw += dt * 0.03
+  steer(dt)
+  hunt(dt)
+  view = sky.draw({ t: time(), gather: gathered(), cam: cam(eye), hour, pick: held, lines: ride ? 0 : 1, show: cracks ? gathered() : 0, hawk })
+  if (opening && !flags.some((f) => f.said) && time() > 2.5) speak()
+  hang()
+  showHour()
+  // The number goes up as they leave the swarm.
+  const n = many(Math.max(1, Math.round(D.copies * Math.min(1, Math.max(0, (gathered() * 1.55 - 0.22) / 0.56)))), 'function')
+  if (count.textContent !== n) count.textContent = n
+  stage.classList.toggle('swarm', !still.matches && gathered() < 0.15)
+  if (mouse && !asked && now - moved > 90) { asked = true; point() }
+  // A slow computer gets fewer dots, never fewer birds.
+  if (took < 250 && ++frames > 12) pace += (took - pace) * 0.05
+  if (frames > 40 && pace > 23 && sharp > 0.6) { sharp *= 0.8; pace = 16; frames = 0; fit() }
+  if (frames % 40 === 0) measure()
+  if (seen && !still.matches) kick()
+}
+const kick = () => { if (!frame && sky) frame = requestAnimationFrame(tick) }
+const fit = () => { W = cv.clientWidth; H = cv.clientHeight; cv.width = Math.round(W * sharp); cv.height = Math.round(H * sharp); measure() }
+const size = () => {
+  sharp = Math.min(1.5, devicePixelRatio || 1)
+  fit()
+  shown = -1
+  if (!sky) return showHour()
+  if (!held.length) goal = { ...overview(), yaw: goal.yaw }
+  kick()
+}
+
+const look = (who, to, ...card) => {
+  held = who
+  opening = false
+  firm = 2.3
+  goal = { ...goal, pitch: 0.16, lens: overview().lens, shift: tall() ? [0, 0.4] : [-0.1, 0.02], ...to }
+  $('card').replaceChildren(el('button', { className: 'x ib', type: 'button', ariaLabel: 'Close', onclick: back }, icon('close')), ...card)
+  $('card').hidden = false
+  stage.classList.add('held')
+  measure()
+  kick()
+}
+const letGo = () => {
+  held = []
+  opening = false
+  split = ride = before = null
+  flags = flags.filter((f) => !f.brief || f.e.remove())
+  stage.classList.remove('held')
+  $('card').hidden = $('tip').hidden = true
+  measure()
+}
+const back = () => { letGo(); firm = 2; goal = { ...overview(), yaw: eye[0] }; kick() }
+// Some of the birds in front of us give their answer. What one understands at a glance goes first, and two may say
+// "false", but no more.
+const PLAIN = /^("hello[-_ ]?world"|"HELLO, WORLD!"|13|true|null|0|\[\]|\["Hello, World!"\]|"Hello%2C%20World!")$/i
+const speak = () => {
+  const often = Map.groupBy(D.hello, ([, a]) => a), twice = new Map(), taken = [...walls]
+  const rank = (a) => (PLAIN.test(a) ? 0 : 100) + Math.min(often.get(a).length, 40)
+  const near = D.hello.map(([i, a]) => [i, a, sky.project(view, spot(~i))]).filter(([, , p]) => p && p[2] > 18 && p[2] < 110)
+  let n = 0
+  for (const [i, a, p] of near.sort((x, y) => rank(x[1]) - rank(y[1]) || x[2][2] - y[2][2])) {
+    const [x, y, w] = [p[0] / sharp, p[1] / sharp, a.length * 4 + 14], box = [x - w, y - 46, x + w, y + 2]
+    if (n > 17 || a.includes('…') || (twice.get(a) ?? 0) > /^(true|false|undefined)$/.test(a) || box[0] < 8 || box[2] > W - 8 || y > H - 70 || taken.some((b) => b[0] < box[2] && box[0] < b[2] && b[1] < box[3] && box[1] < b[3])) continue
+    taken.push(box)
+    twice.set(a, (twice.get(a) ?? 0) + 1)
+    const from = time() + 0.2 + 0.07 * n++
+    flags.push(flag(a, '', { at: () => spot(~i), when: () => !held.length && time() > from && time() < 3.2 + late(), go: () => visit(i), brief: true, said: true }))
+  }
+}
+// Everybody back into the swarm, and once more. The day begins again, or the night does.
+const again = () => {
+  letGo()
+  age = 0
+  last = performance.now()
+  spin = 0
+  speed.fill(0)
+  goal = overview()
+  eye = flat(goal)
+  if (!still.matches) {
+    // Low over the swarm, close enough to see every single one.
+    const from = { ...goal, yaw: 0.7, pitch: 0.09, far: 66 * Math.sqrt(sky.size), at: [50, 6, 60].map((x) => x * sky.size), shift: tall() ? [0, -0.1] : [0.1, -0.16] }
+    opening = true
+    firm = 0.4
+    eye = flat(from)
+    goal = { ...from, yaw: 1.05, pitch: 0.15, at: [42, 7, 65].map((x) => x * sky.size) }
+  }
+  const to = chosen ?? clock()
+  hour = still.matches ? to : to > 18.9 ? 17.6 : to < 5 ? -6.2 : to > 16 ? 12.5 : to > 7.6 ? 5.5 : 4
+  aim = to
+  quick = 0.55
+  kick()
+}
+const said = (list) => el('ul', { className: 'qa mono' }, ...list.map(([q, a]) => el('li', {}, el('span', { textContent: q }), el('b', { textContent: a }))))
+// To a flock.
+const fly = (k) => {
+  letGo()
+  const g = D.flocks[k]
+  look([k], { yaw: eye[0] + 0.5, far: sky.nests[k].r * 4.4 + 13, at: spot(k) },
+    el('h2', { textContent: `${many(g.n, 'function')}, one answer` }),
+    el('p', { textContent: named(g.names, 6) }),
+    said(g.qa.slice(0, 3)),
+    el('p', { textContent: 'The threads lead to where they live.' }),
+    el('div', { className: 'do' }, button('btn', () => { pick(k); go($('flocks')) }, icon('code'), 'Read the code'), button('btn quiet', () => join(g.who[0]), icon('fly'), 'Fly along')))
+}
+// With one bird of a flock.
+const join = (i) => {
+  if (still.matches) return
+  const k = D.flocks.findIndex((g) => g.who.includes(i))
+  letGo()
+  ride = { i, turn: 0 }
+  look([k], { pitch: 0.3, far: 15, lens: 1, shift: tall() ? [0, 0.1] : [0, -0.06] },
+    el('h2', { className: 'mono', textContent: at(i)[0] }),
+    el('p', {}, place(at(i))),
+    el('div', { className: 'do' }, button('btn', () => fly(k), icon('down'), 'Land'), button('btn quiet', () => join(D.flocks[k].who[(D.flocks[k].who.indexOf(i) + 1) % D.flocks[k].n]), icon('fly'), 'Next bird')))
+  firm = 1.9
+  flags.unshift(flag(at(i)[0], '', { at: () => sky.where(i, time()).map((x, n) => x + (n === 1 ? 2 : 0)), when: () => true, go: () => fly(k), brief: true }))
+  kick()
+}
+// To a bird, which may be in a flock.
+const visit = (i) => {
+  const k = D.flocks.findIndex((g) => g.who.includes(i))
+  if (k >= 0) return fly(k)
+  letGo()
+  flags.unshift(flag(at(i)[0], '', { at: () => spot(~i).map((x, n) => x + (n === 1 ? 2.6 : 0)), when: () => true, go: back, hot: true, brief: true }))
+  look([~i], { yaw: eye[0] + 0.4, pitch: 0.42, far: 46 },
+    el('h2', { textContent: at(i)[0] }),
+    el('p', {}, place(at(i))),
+    el('p', { textContent: 'One of a kind. No other function here always gave the same answer.' }))
+}
+// To two sides that do not agree.
+const quarrel = (r) => {
+  letGo()
+  split = r
+  const q = D.drift[r.d], [ask, answers] = q.show[0], [p, o] = [spot(r.a), spot(r.b)]
+  const [dx, dz] = [o[0] - p[0], o[2] - p[2]], apart = Math.hypot(dx, o[1] - p[1], dz)
+  // Look at them from the side, whichever side is closer.
+  const turn = Math.atan2(dz, -dx) - eye[0], yaw = eye[0] + turn - Math.PI * Math.round(turn / Math.PI)
+  const places = [...Map.groupBy(q.versions.keys(), (v) => answers[v])].map(([a, vs]) => [a, vs.reduce((n, v) => n + q.versions[v].n, 0)])
+  const says = (end, v) => flag(short(answers[v], 34), '×' + places.find(([a]) => a === answers[v])[1], { at: () => { const c = spot(end); return [c[0], c[1] + (end < 0 ? 2.4 : sky.nests[end].r * 0.42), c[2]] }, when: () => true, go: back, hot: true, brief: true })
+  flags.unshift(says(r.a, 0), says(r.b, r.v))
+  look([r.a, r.b], { yaw, far: apart * (tall() ? 2.3 : 1.15) + 26, ...(tall() && { shift: [0, 0.2] }), at: p.map((x, i) => (x + o[i]) / 2) },
+    el('h2', { className: 'mono', textContent: ask }),
+    el('ul', { className: 'qa mono' }, ...places.map(([a, n]) => el('li', {}, el('b', { textContent: a }), el('span', { textContent: `in ${many(n, 'place')}` })))),
+    el('p', { textContent: `They agree on ${num(q.same)} of ${num(q.of)} questions.` }),
+    el('div', { className: 'do' }, button('btn', () => { drift(Infinity); const c = $('cards').children[r.d]; c.open = true; go(c) }, icon('code'), 'Read the code')))
+}
+
+const raise = () => {
+  sky?.close()
+  $('tags').replaceChildren()
+  // Two versions that do not agree: the first one, and the first that says something else.
+  const home = new Map(D.flocks.flatMap((g, k) => g.who.map((i) => [i, k])))
+  const rifts = D.drift.map((q, d) => {
+    const v = q.show[0][1].findIndex((a) => a !== q.show[0][1][0])
+    const [a, b] = [q.versions[0], q.versions[v]].map(({ who }) => home.get(who.find((i) => home.has(i))) ?? ~who[0])
+    return { a, b, d, v, n: q.versions.reduce((n, x) => n + x.n, 0) }
+  }).sort((x, y) => y.n - x.n)
+  sky = makeSky(cv, { birds: D.fns.length, flocks: D.flocks, rifts })
+  stage.classList.toggle('flat', !sky)
+  if (!sky) return shine(gloom.matches ? 'dark' : 'light')
+  const up = () => gathered() > 0.86
+  flags = [
+    ...D.flocks.slice(0, 40).map((g, k) => flag(g.names[0][0], g.n, { at: () => { const c = spot(k); return [c[0], c[1] + sky.nests[k].r * 0.42, c[2]] }, when: () => up() && !ride && (held.length ? held.length === 1 && held[0] === k : !cracks), go: () => fly(k) })),
+    ...rifts.slice(0, 16).map((r) => flag(short(D.drift[r.d].show[0][0], 44), '', { at: () => { const [p, q] = [spot(r.a), spot(r.b)]; return [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2 + 0.16 * Math.hypot(p[0] - q[0], p[1] - q[1], p[2] - q[2]), (p[2] + q[2]) / 2] }, when: () => up() && (split === r || (cracks && !held.length)), go: () => quarrel(r), hot: true })),
+  ]
+  $('view').hidden = !rifts.length
+  $('same').lastChild.textContent = num(D.copies)
+  $('cracks').lastChild.textContent = num(rifts.length)
+  again()
+}
+
+// Whoever is under the mouse: a bird of the flock we look at, a flock, or else a bird. The closest one to us wins.
+const under = ([x, y]) => {
+  if (!view) return
+  let best = null
+  const test = (name, there, r) => {
+    const p = sky.project(view, there)
+    if (p && (!best || p[2] < best[0]) && Math.hypot(p[0] / sharp - x * W, p[1] / sharp - y * H) < 9 + (r * view.s * H) / 2.4 / p[2]) best = [p[2], name]
+  }
+  const near = held.length === 1 && held[0] >= 0 ? D.flocks[held[0]].who : []
+  for (const i of near) test(~i, sky.where(i, time()), 1.6)
+  if (!best && gathered() > 0.8) sky.nests.forEach((f, k) => held[0] === k || test(k, spot(k), f.r))
+  if (!best) for (let i = 0; i < D.fns.length; i++) test(~i, spot(~i), 0)
+  return best?.[1]
+}
+const point = () => {
+  const x = under(mouse), tip = $('tip')
+  cv.style.cursor = x === undefined ? '' : 'pointer'
+  tip.hidden = x === undefined
+  if (tip.hidden) return
+  tip.textContent = x < 0 ? `${at(~x)[0]}  ${at(~x)[1]}:${at(~x)[2]}` : named(D.flocks[x].names, 3)
+  tip.style.transform = `translate(${Math.min(mouse[0] * W + 14, W - tip.offsetWidth - 8)}px,${mouse[1] * H + 18}px)`
+}
+{
+  // Drag to turn, pinch or Ctrl and the wheel to come closer, click to visit.
+  let far = 0, spread = 0
+  const zoom = (by) => { firm = 5; goal.far = Math.min(260, Math.max(ride ? 5 : 9, goal.far * by)); moved = performance.now(); kick() }
+  const where = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height] }
+  cv.onpointerdown = (e) => {
+    down.set(e.pointerId, [e.clientX, e.clientY, e.timeStamp])
+    far = spin = 0
+    $('tip').hidden = true
+    cv.setPointerCapture(e.pointerId)
+  }
+  cv.onpointermove = (e) => {
+    const from = down.get(e.pointerId)
+    if (!sky) return
+    if (e.pointerType === 'mouse') { mouse = where(e); moved = performance.now(); asked = false; if (!from) $('tip').hidden = true }
+    if (!from) return
+    const [dx, dy, ms] = [e.clientX - from[0], e.clientY - from[1], Math.max(4, e.timeStamp - from[2])]
+    down.set(e.pointerId, [e.clientX, e.clientY, e.timeStamp])
+    far += Math.abs(dx) + Math.abs(dy)
+    if (down.size > 1) {
+      const [p, q] = [...down.values()], d = Math.hypot(p[0] - q[0], p[1] - q[1])
+      if (spread) zoom(spread / d)
+      spread = d
+      return
+    }
+    // The sky moves with the hand, not after it.
+    const turn = -dx * 0.0045, tip = Math.min(1.3, Math.max(-0.12, goal.pitch + dy * 0.0035)) - goal.pitch
+    if (opening) { opening = false; firm = 2; goal = { ...overview(), yaw: eye[0] } }
+    if (ride) ride.turn += turn
+    else { goal.yaw += turn; eye[0] += turn }
+    goal.pitch += tip
+    eye[1] += tip
+    spin = ride ? 0 : spin * 0.7 + ((turn / ms) * 1000) * 0.3
+    kick()
+  }
+  const up = (e) => { const from = down.get(e.pointerId); down.delete(e.pointerId); if (down.size < 2) spread = 0; moved = performance.now(); if (from && e.timeStamp - from[2] > 80) spin = 0; return from }
+  cv.onpointerup = (e) => {
+    if (!up(e) || far > 8 || !sky) return
+    const x = under(where(e))
+    if (x === undefined) { if (held.length) back() } else if (x >= 0) fly(x)
+    else if (held.length === 1 && D.flocks[held[0]]?.who.includes(~x)) join(~x)
+    else visit(~x)
+  }
+  cv.onpointercancel = up
+  cv.onpointerleave = () => { mouse = null; $('tip').hidden = true }
+  cv.addEventListener('wheel', (e) => { if (e.ctrlKey || e.metaKey) { e.preventDefault(); zoom(Math.exp(e.deltaY * 0.004)) } }, { passive: false })
+  cv.addEventListener('webglcontextlost', (e) => e.preventDefault())
+  cv.addEventListener('webglcontextrestored', () => { sky = null; raise() })
+  $('nearer').onclick = () => zoom(0.7)
+  $('farther').onclick = () => zoom(1.4)
+  $('again').onclick = again
+  const show = (c) => { cracks = c; $('cracks').ariaPressed = c; $('same').ariaPressed = !c; if (held.length) back(); kick() }
+  $('same').onclick = () => show(false)
+  $('cracks').onclick = () => show(true)
+  const search = () => {
+    const q = $('name').value.trim().toLowerCase()
+    const found = q ? D.fns.flatMap(([, name], i) => { const k = name.toLowerCase().indexOf(q); return k < 0 ? [] : [[k + name.length / 100, i]] }) : []
+    $('hits').hidden = !q
+    $('hits').replaceChildren(...found.sort((a, b) => a[0] - b[0]).slice(0, 8).map(([, i]) => {
+      const [name, file, line] = at(i)
+      return el('li', {}, button('', () => { $('hits').hidden = true; visit(i) }, name, el('small', { textContent: `${file}:${line}` })))
+    }))
+    if (q && !found.length) $('hits').append(el('li', { textContent: 'None of the functions that were run has this name.' }))
+  }
+  $('name').oninput = search
+  $('name').onfocus = search
+  $('find').onsubmit = (e) => { e.preventDefault(); $('hits').querySelector('button')?.click() }
+  document.addEventListener('pointerdown', (e) => { if (!$('find').contains(e.target)) $('hits').hidden = true })
+  // Four times of day that are worth a visit.
+  const next = () => setHour([6.5, 12, 17.5, 22].find((h) => h > (((aim % 24) + 24) % 24) + 0.6) ?? 6.5)
+  const KEYS = { '/': () => $('name').focus(), d: () => show(!cracks), r: again, t: next, '+': () => zoom(0.7), '=': () => zoom(0.7), '-': () => zoom(1.4) }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { $('hits').hidden = true; if (held.length) back() }
+    if (!sky || e.ctrlKey || e.metaKey || e.altKey || /^(input|textarea)$/i.test(e.target.tagName) || !KEYS[e.key]) return
+    e.preventDefault()
+    KEYS[e.key]()
+  })
+}
 
 // ---------- one flock ----------
-const pick = (i, scroll) => {
-  sel = i
+const coat = (k) => COATS[k % COATS.length].map((n, i) => `--${'abc'[i]}:#${n.toString(16).padStart(6, '0')}`).join(';')
+const pick = (i) => {
   ;[...$('pick').children].forEach((b, k) => b.setAttribute('aria-pressed', k === i))
   const g = D.flocks[i], [name, file] = g.best
   const { ways } = g
-  const where = (list) => list.map((p) => el('li', {}, el('b', { textContent: p[0] + ' ' }), place(p), p[0] === name && p[1] === file ? el('i', { textContent: ' keep this one' }) : null))
+  const rows = (list) => list.map((p) => el('li', {}, el('b', { textContent: p[0] + ' ' }), place(p), p[0] === name && p[1] === file ? el('i', { textContent: ' keep this one' }) : null))
   // The one to keep comes first. More than a dozen have to be asked for.
-  const homes = g.at.toSorted((a, b) => (b[0] === name && b[1] === file) - (a[0] === name && a[1] === file))
-  const list = el('ul', { className: 'at mono' }, ...where(homes.slice(0, homes.length > 14 ? 12 : 14)))
-  const more = homes.length > 14 && el('button', { type: 'button', className: 'press', textContent: `Show all ${homes.length}`, onclick: () => { list.replaceChildren(...where(homes)); more.remove() } })
+  const homes = g.who.map(at).toSorted((a, b) => (b[0] === name && b[1] === file) - (a[0] === name && a[1] === file))
+  const list = el('ul', { className: 'at mono' }, ...rows(homes.slice(0, homes.length > 14 ? 12 : 14)))
+  const more = homes.length > 14 && button('btn quiet', () => { list.replaceChildren(...rows(homes)); more.remove() }, `Show all ${homes.length}`)
   const also = (l) => l.flatMap((p, i) => [i ? ', ' : '', `${p[0]} (`, place(p), ')'])
   $('one').replaceChildren(...[
     el('h2', { textContent: `${many(g.n, 'function')}, one answer` }),
-    el('p', {}, `${g.names.length > 1 ? `They go by ${g.names.length} names: ${g.names.slice(0, 8).map(([n, k]) => (k > 1 ? `${n} ×${k}` : n)).join(', ')}${g.names.length > 8 ? ' and more' : ''}. ` : ''}Asked ${num(g.asked)} questions, all ${num(g.n)} said the same every time.`),
-    el('ul', { className: 'qa mono' }, ...g.qa.map(([q, a]) => el('li', {}, el('span', { textContent: q }), el('b', { textContent: a })))),
+    el('p', {}, `${g.names.length > 1 ? `They go by ${g.names.length} names: ${named(g.names, 8)}. ` : ''}Asked ${num(g.asked)} questions, all ${num(g.n)} said the same every time.`),
+    said(g.qa),
     el('h3', { textContent: ways === 1 ? 'Written the same way every time' : `Written ${ways} ways${ways > g.code.length ? `. These are the ${g.code.length} most common` : ''}` }),
     g.code.every((c) => c.text === null) ? el('p', { textContent: AWAY.replace('link', 'links') }) : el('div', { className: 'codes' + (ways > 1 ? ' pair' : '') }, ...g.code.map((c) => pane([el('b', { textContent: c.n > 1 ? `${c.n} times, for example ` : '' }), place(c.at)], c.text))),
-    el('h3', { textContent: 'Where they are' }),
+    el('div', { className: 'top' }, el('h3', { textContent: 'Where they are' }), sky && button('btn quiet', () => { go(stage); fly(i) }, icon('sky'), 'Show them in the sky')),
     list,
     more,
     g.also.length ? el('p', {}, 'Probably the same too, but not everything about them could be checked: ', ...also(g.also)) : null,
     g.wraps.length ? el('p', {}, 'Only call one of these: ', ...also(g.wraps)) : null,
   ].filter(Boolean))
-  if (scroll) $('flocks').scrollIntoView({ behavior: still.matches ? 'auto' : 'smooth', block: 'start' })
-  kick()
 }
 
 // ---------- copies that drifted apart ----------
 const LETTERS = 'ABCDEFGH'
 const card = (q) => {
   const best = q.show[0]
-  const said = Map.groupBy(q.versions.keys(), (k) => best[1][k])
-  const box = el('details', {}, el('summary', {}, el('span', { className: 'ask', textContent: best[0] }), el('ul', { className: 'says' }, ...[...said].map(([a, ks]) => { const n = ks.reduce((m, k) => m + q.versions[k].n, 0); return el('li', {}, el('b', { textContent: a }), el('span', { textContent: n > 1 ? `in ${n} places` : q.versions[ks[0]].at[0][1] })) }))))
+  const groups = Map.groupBy(q.versions.keys(), (k) => best[1][k])
+  const box = el('details', {}, el('summary', {}, el('span', { className: 'ask', textContent: best[0] }), el('ul', { className: 'says' }, ...[...groups].map(([a, ks]) => { const n = ks.reduce((m, k) => m + q.versions[k].n, 0); return el('li', {}, el('b', { textContent: a }), el('span', { textContent: n > 1 ? `in ${n} places` : at(q.versions[ks[0]].who[0])[1] })) })), icon('down')))
   box.ontoggle = () => {
     if (box.children.length > 1) return
     const a = q.versions[0].text
     box.append(el('div', { className: 'more' },
       el('p', { textContent: `They agree on ${num(q.same)} of ${num(q.of)} questions.${q.show.length > 1 ? ' More that set them apart:' : ''}` }),
       q.show.length > 1 ? el('ul', { className: 'qa mono' }, ...q.show.filter((s) => s !== best).map(([ask, says]) => el('li', {}, el('span', { textContent: ask }), ...says.map((s, k) => el('b', { textContent: `${LETTERS[k]} ${s}` }))))) : null,
-      el('div', { className: 'codes pair' }, ...q.versions.map((v, k) => pane([el('b', { textContent: `${LETTERS[k]}  ${v.at[0][0]} ` }), place(v.at[0]), v.n > 1 ? ` and ${v.n - 1} more` : ''], v.text, k ? unlike(a, v.text) : unlike(q.versions[1].text, a)))),
+      el('div', { className: 'codes pair' }, ...q.versions.map((v, k) => pane([el('b', { textContent: `${LETTERS[k]}  ${at(v.who[0])[0]} ` }), place(at(v.who[0])), v.n > 1 ? ` and ${v.n - 1} more` : ''], v.text, k ? unlike(a, v.text) : unlike(q.versions[1].text, a)))),
     ))
   }
   return box
 }
 const drift = (n) => { $('cards').replaceChildren(...D.drift.slice(0, n).map(card)); $('rest').hidden = n >= D.drift.length; $('rest').textContent = `Show all ${D.drift.length}` }
 
-// ---------- picture ----------
+// ---------- a picture to take along ----------
 const photo = () => {
-  const o = $('photo').querySelector('canvas'), g = o.getContext('2d'), ink = '#1e1407', back = '#ffc81a'
-  g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = back; g.fillRect(0, 0, 1600, 900)
-  g.save(); g.translate(0, 250); sky(1600, 560, 1, false, ink, $('named').checked).draw(g, 2.2, -1, back); g.restore()
-  g.fillStyle = ink; g.textAlign = 'left'; g.font = '400 84px "Dela Gothic One"'; g.fillText(D.copies ? `${num(D.copies)} functions here` : `${num(D.drift.length)} functions here`, 64, 130); g.fillText(D.copies ? 'already existed.' : 'no longer agree.', 64, 226)
-  g.font = '700 28px "Be Vietnam Pro"'; g.fillText(`Out of ${num(D.ran)} that were run.${D.copies && D.drift.length ? ` ${many(D.drift.length, 'more comes', 'more come')} in versions that disagree.` : ''}`, 64, 852); g.textAlign = 'right'; g.font = '700 30px "JetBrains Mono"'; g.fillText('npx repolly', 1536, 852)
+  const o = $('photo').querySelector('canvas'), g = o.getContext('2d')
+  const c = Object.assign(document.createElement('canvas'), { width: 1600, height: 900 }), s = makeSky(c, { birds: D.fns.length, flocks: D.flocks, rifts: [] })
+  const { dark } = s.light(hour), [ink, chip] = dark ? ['#f3efe2', '#0b2429e0'] : ['#101c3a', '#ffffffd9']
+  const v = s.draw({ t: 14, gather: 1, hour, cam: { yaw: 0.42, pitch: 0.17, far: 134 * s.size, at: [0, 21 * s.size, 0], shift: [0.18, -0.16] } })
+  g.drawImage(c, 0, 0)
+  g.textAlign = 'left'
+  const taken = [[0, 0, 900, 300]]
+  if ($('named').checked)
+    for (const [k, f] of D.flocks.slice(0, 24).entries()) {
+      const [x, y, z] = s.end(k, 14, 1), p = s.project(v, [x, y + s.nests[k].r * 0.42, z])
+      if (!p || taken.length > 6) continue
+      const [name, n] = [f.names[0][0], String(f.n)], mono = (w) => (g.font = `${w} 20px "JetBrains Mono"`)
+      mono(400)
+      const w = g.measureText(name).width, all = w + 12 + g.measureText(n).width, left = p[0] - all / 2, box = [left - 20, p[1] - 62, left + all + 20, p[1] + 4]
+      if (box[2] > 1580 || taken.some((b) => b[0] < box[2] && box[0] < b[2] && b[1] < box[3] && box[1] < b[3])) continue
+      taken.push(box)
+      g.fillStyle = ink
+      g.fillRect(p[0] - 0.75, p[1] - 20, 1.5, 20)
+      g.fillStyle = chip
+      g.beginPath()
+      g.roundRect(left - 13, p[1] - 56, all + 26, 36, 9)
+      g.fill()
+      g.fillStyle = ink
+      g.fillText(name, left, p[1] - 31)
+      mono(700)
+      g.fillText(n, left + w + 12, p[1] - 31)
+    }
+  s.close()
+  c.getContext('webgl2').getExtension('WEBGL_lose_context')?.loseContext()
+  g.fillStyle = ink
+  const say = (font, spacing, text, x, y) => { g.font = font; g.letterSpacing = spacing; g.fillText(text, x, y); g.letterSpacing = '0px' }
+  const big = '640 86px "Repolly Sans Wide"'
+  say(big, '-2.6px', many(D.copies, 'function'), 60, 134)
+  say(big, '-2.6px', 'already existed', 60, 226)
+  say('410 29px "Repolly Sans"', '0px', `out of ${num(D.ran)} in ${D.name}`, 64, 284)
+  g.textAlign = 'right'
+  say('400 28px "JetBrains Mono"', '0px', 'npx repolly', 1540, 90)
 }
 $('snap').onclick = () => { photo(); $('photo').showModal() }
 $('named').onchange = photo
 $('down').onclick = () => $('photo').querySelector('canvas').toBlob((b) => { const a = el('a', { href: URL.createObjectURL(b), download: 'repolly.png' }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000) })
 
 // ---------- start ----------
+const count = el('span')
 const start = (data) => {
-  D = data
+  D = { hello: [], ...data }
   document.title = `${D.name}: ${D.copies ? many(D.copies, 'copy', 'copies') : many(D.drift.length, 'function') + ' that disagree'} · repolly`
-  $('repo').textContent = D.name
-  $('head').textContent = D.copies ? `${many(D.copies, 'function')} here already existed` : 'Nothing here was written twice'
-  $('lead').textContent = D.copies ? 'Every bird is a function. The ones that fly together gave the same answer to every question, whatever they are called and wherever they live. The small ones far away are one of a kind.' : 'Every bird is a function, and every one of them is one of a kind.'
+  $('repo').textContent = D.brand ?? D.name
+  const [copies, title] = [many(D.copies, 'function'), D.copies ? `${D.place ?? 'here'} already existed` : 'Nothing here was written twice']
+  count.textContent = copies
+  $('head').ariaLabel = D.copies ? `${copies} ${title}` : title
+  $('head').replaceChildren(...(D.copies ? [el('span', { textContent: many(D.ran, 'function') }), el('span', {}, count, ' ' + title)] : [title]))
+  $('lead').replaceChildren(
+    el('span', { className: 'ask' }, el('i', { textContent: 'All of them get the same questions. One of them: ' }), el('code', { textContent: '"Hello, World!"' })),
+    el('span', { textContent: `Every bird is a function of yours that was run. ${D.copies ? 'The ones in colour always gave the same answer as another one.' : 'Every one of them is one of a kind.'}` }),
+  )
   cv.setAttribute('aria-label', `${many(D.flocks.length, 'flock')} of functions that do the same`)
   $('dhead').textContent = `${many(D.drift.length, 'function comes', 'functions come')} in versions that no longer agree`
   $('how').textContent = `${num(D.ran)} functions answered ${num(D.asked)} questions in ${D.secs < 100 ? many(D.secs, 'second') : (D.secs / 60).toFixed(1).replace('.0', '') + ' minutes'}.${D.root ? ' They ran in a locked process on this computer, and nothing was sent anywhere.' : ''}${D.maybe ? ` Another ${many(D.maybe, 'group')} looked alike too, but not everything about them could be checked, so they are not counted.` : ''}`
+  $('snap').hidden = !D.copies
   $('flocks').hidden = !D.flocks.length
   $('drift').hidden = !D.drift.length
-  $('pick').replaceChildren(...D.flocks.map((g, i) => el('button', { type: 'button', onclick: () => pick(i) }, el('span', { textContent: g.names[0][0] }), el('b', { textContent: '×' + g.n }))))
+  $('pick').replaceChildren(...D.flocks.map((g, i) => button('', () => pick(i), drawing('tiny', 'tiny', coat(i)), el('span', { textContent: g.names[0][0] }), el('b', { textContent: g.n }))))
   if (D.drift.length) drift(12)
-  size()
+  sharp = Math.min(1.5, devicePixelRatio || 1)
+  fit()
+  raise()
   if (D.flocks.length) pick(0)
 }
 $('rest').onclick = () => drift(Infinity)
-cv.onclick = (e) => {
-  const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top
-  let best = null
-  for (const a of scene.nodes) { const d = Math.hypot(a.x - x, a.y - y) - a.r; if (d < 22 && (!best || d < best[0])) best = [d, a.i] }
-  if (best) { pick(best[1], true); $('pick').children[best[1]].scrollIntoView({ block: 'nearest', inline: 'center' }) }
-}
 new ResizeObserver(() => { if (D && (cv.clientWidth !== W || cv.clientHeight !== H)) size() }).observe(cv)
-new IntersectionObserver((e) => { seen = e.at(-1).isIntersecting; if (seen) kick() }).observe(cv)
-night.addEventListener('change', () => D && size())
-document.fonts?.ready.then(kick)
+new IntersectionObserver((e) => { seen = e.at(-1).isIntersecting; if (seen) { last = performance.now(); kick() } }).observe(cv)
+document.fonts?.ready.then(() => { for (const f of flags) f.w = f.e.offsetWidth })
 if (D) start(D)
 /*SITE:SCRIPT*/
 }

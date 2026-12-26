@@ -4,7 +4,8 @@
 
 First release.
 
-- `repolly` finds functions that always give the same answer, and versions of a function that no longer agree, and shows them on a page that works offline.
+- `repolly` finds functions that always give the same answer, and versions of a function that no longer agree.
+- The results are a sky one can fly through, on a page that works offline. Every function is a bird, copies fly together, and the light follows the time of day.
 - `repolly diff` shows which answers a change has changed, also in functions nobody touched.
 - `repolly find` looks for a function by example.
 - `repolly check` tells whether a new function was there already.

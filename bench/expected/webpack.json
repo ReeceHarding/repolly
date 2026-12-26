@@ -1,0 +1,104 @@
+{
+ "flocks": [
+  [
+   "escapeAttrChar lib/dependencies/html/HtmlInlineHtmlDependency.js:37",
+   "escapeAttrChar lib/dependencies/html/HtmlInlineStyleDependency.js:40",
+   "escapeFragmentAttributeChar lib/html/HtmlGenerator.js:612"
+  ],
+  [
+   "getSchema lib/asset/AssetModulesPlugin.js:56",
+   "getSchema lib/css/CssModulesPlugin.js:236",
+   "getSchema lib/html/HtmlModulesPlugin.js:658"
+  ],
+  [
+   "isControlLetter lib/javascript/regexp.js:374",
+   "isDriveLetter lib/util/path.js:222",
+   "isLetter lib/css/syntax-tokenizer.js:426"
+  ],
+  [
+   "quoteMeta lib/devtool/SourceMapDevToolPlugin.js:224",
+   "quoteMeta lib/optimize/RealContentHashPlugin.js:155",
+   "quoteMeta tooling/generate-types.js:292"
+  ],
+  [
+   "article lib/javascript/syntax-editor.js:115",
+   "withArticle lib/util/SourceProcessor.js:1850"
+  ],
+  [
+   "doctypeOf tooling/compare-html-tools.js:1098",
+   "doctypeOf tooling/compare-xml-tools.js:951"
+  ],
+  [
+   "isAsciiPunctuation lib/markdown/syntax-tokenizer.js:1408",
+   "isAsciiPunctuationLocal lib/markdown/decode-entities.js:147"
+  ],
+  [
+   "isAsciiWhitespace lib/css/syntax-tokenizer.js:402",
+   "isAsciiWhitespace lib/html/syntax-tokenizer.js:287"
+  ],
+  [
+   "isDecimalDigit lib/javascript/regexp.js:401",
+   "isDigit lib/css/syntax-tokenizer.js:409"
+  ],
+  [
+   "isHexDigit lib/css/syntax-tokenizer.js:416",
+   "isHexDigit lib/javascript/regexp.js:407"
+  ],
+  [
+   "isLineBreak lib/javascript/PackedScopeLog.js:178",
+   "isNewLine lib/javascript/syntax-tokenizer.js:146"
+  ],
+  [
+   "isSpace lib/javascript/PackedScopeLog.js:185",
+   "isXmlWhitespace lib/html/syntax-tokenizer.js:5159"
+  ],
+  [
+   "quotePropertyName lib/util/property.js:73",
+   "toStringLiteral lib/css/CssGenerator.js:107"
+  ]
+ ],
+ "drifted": [
+  [
+   "escapeAttrChar lib/dependencies/html/HtmlInlineHtmlDependency.js:37",
+   "escapeTextChar lib/dependencies/html/HtmlInlineStyleDependency.js:52",
+   "escapeTextChar lib/html/HtmlGenerator.js:225"
+  ],
+  [
+   "quoteMeta lib/dependencies/context/ContextDependencyHelpers.js:70",
+   "quoteMeta lib/devtool/SourceMapDevToolPlugin.js:224",
+   "quoteMeta lib/util/compileBooleanMatcher.js:15"
+  ],
+  [
+   "codePointToString lib/javascript/syntax-tokenizer.js:190",
+   "codePointToString lib/markdown/decode-entities.js:73"
+  ],
+  [
+   "compareNumbers lib/optimize/ConcatenatedModule.js:437",
+   "compareNumbers lib/util/comparators.js:206"
+  ],
+  [
+   "escapeControlCharacters lib/stats/DefaultStatsPrinterPlugin.js:1630",
+   "escapeControlCharacters lib/util/escapeControlCharacters.js:16"
+  ],
+  [
+   "isSpace lib/css/syntax-tokenizer.js:392",
+   "isXmlWhitespace lib/html/syntax-tokenizer.js:5159"
+  ],
+  [
+   "isWordCode lib/javascript/replaceExpression.js:19",
+   "isWordCode lib/javascript/syntax-reader.js:665"
+  ],
+  [
+   "quotedPropertyName lib/util/property.js:82",
+   "toPropertyKey lib/define/DefinePlugin.js:620"
+  ],
+  [
+   "splitAlternatives lib/rules/RuleSetCompiler.js:706",
+   "splitExtendedGlobAlternatives lib/util/globUtils.js:619"
+  ],
+  [
+   "toCamelCase lib/javascript/terser-option-names.js:82",
+   "toCamelCase tooling/argv.js:40"
+  ]
+ ]
+}

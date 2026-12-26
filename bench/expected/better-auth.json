@@ -1,0 +1,109 @@
+{
+ "flocks": [
+  [
+   "isObject packages/core/src/db/adapter/utils.ts:32",
+   "isRecord packages/oauth-provider/src/authorize.ts:128",
+   "isRecord packages/oauth-provider/src/client-jwks.ts:43",
+   "isRecord packages/scim/src/active-normalization.ts:3",
+   "isRecord packages/scim/src/attribute-names.ts:33",
+   "isRecord packages/scim/src/group-provisioning.ts:249",
+   "isRecord packages/scim/src/index.ts:71",
+   "isRecord packages/scim/src/null-attributes.ts:13",
+   "isRecord packages/scim/src/resource-attribute-projection.ts:83",
+   "isRecord packages/scim/src/user-patch.ts:116",
+   "isRecord packages/sso/src/provider-reference.ts:118",
+   "isRecord packages/sso/src/routes/providers.ts:89",
+   "isRecord packages/sso/src/user-resolution.ts:23"
+  ],
+  [
+   "decodePathParam packages/oauth-provider/src/oauthResource/endpoints.ts:39",
+   "readSCIMPathIdentifier packages/scim/src/discovery.ts:62",
+   "tryDecode packages/better-auth/src/cookies/cookie-utils.ts:1",
+   "tryDecode packages/better-auth/src/plugins/bearer/index.ts:31"
+  ],
+  [
+   "getAtomKey packages/better-auth/src/client/lynx/index.ts:20",
+   "getAtomKey packages/better-auth/src/client/react/index.ts:20",
+   "getAtomKey packages/better-auth/src/client/solid/index.ts:21",
+   "getAtomKey packages/better-auth/src/client/vue/index.ts:25"
+  ],
+  [
+   "buildResourceRow packages/oauth-provider/src/oauthResource/endpoints.ts:57",
+   "buildSeedRow packages/oauth-provider/src/resources.ts:737"
+  ],
+  [
+   "challengeHeaders packages/oauth-provider/src/resource-challenge.ts:111",
+   "challengeHeaders packages/oauth-provider/src/utils/index.ts:813"
+  ],
+  [
+   "databaseIndexMatches packages/better-auth/src/db/get-migration.ts:181",
+   "prismaIndexMatches packages/cli/src/generators/prisma.ts:126"
+  ],
+  [
+   "estimateEntropy packages/better-auth/src/context/create-context.ts:50",
+   "estimateEntropy packages/better-auth/src/context/secret-utils.ts:10"
+  ],
+  [
+   "getDate packages/api-key/src/utils.ts:3",
+   "getDate packages/better-auth/src/utils/date.ts:1"
+  ],
+  [
+   "getSSOProviderAdditionalFields packages/sso/src/routes/providers.ts:374",
+   "getSSOProviderAdditionalFields packages/sso/src/routes/schemas.ts:20"
+  ],
+  [
+   "hasDriverRowCount packages/drizzle-adapter/src/drizzle-adapter.ts:128",
+   "hasDriverRowCount packages/drizzle-adapter/src/relations-v2/index.ts:74"
+  ],
+  [
+   "hasSessionCookieChanged packages/electron/src/cookies.ts:60",
+   "hasSessionCookieChanged packages/expo/src/client.ts:161"
+  ],
+  [
+   "isPromise packages/better-auth/src/utils/is-promise.ts:1",
+   "isPromiseLike packages/core/src/db/secondary-storage-errors.ts:407"
+  ],
+  [
+   "isRecord packages/cli/src/generators/prisma.ts:29",
+   "isValidationIssue packages/release-tooling/src/ai/generate-structured.ts:31"
+  ],
+  [
+   "normalizeClientCredentialsScopes packages/oauth-provider/src/oauthClient/client-credentials.ts:16",
+   "normalizeMappedRoles packages/scim/src/projection.ts:46"
+  ],
+  [
+   "readDriverRowCount packages/drizzle-adapter/src/drizzle-adapter.ts:109",
+   "readDriverRowCount packages/drizzle-adapter/src/relations-v2/index.ts:56"
+  ]
+ ],
+ "drifted": [
+  [
+   "convertToSnakeCase packages/cli/src/generators/drizzle.ts:15",
+   "convertToSnakeCase packages/drizzle-adapter/src/relations-v2/generate-drizzle-schema.ts:32"
+  ],
+  [
+   "getSetCookie packages/electron/src/cookies.ts:8",
+   "getSetCookie packages/expo/src/client.ts:82"
+  ],
+  [
+   "hasBetterAuthCookies packages/electron/src/cookies.ts:114",
+   "hasBetterAuthCookies packages/expo/src/client.ts:215"
+  ],
+  [
+   "isAbsoluteRedirectUri packages/cimd/src/validate-metadata-document.ts:136",
+   "isSAMLPostBindingLocation packages/sso/src/routes/helpers.ts:269"
+  ],
+  [
+   "isObject packages/core/src/db/adapter/utils.ts:32",
+   "isRecord packages/cli/src/generators/prisma.ts:29"
+  ],
+  [
+   "parseRoles packages/better-auth/src/plugins/admin/routes.ts:53",
+   "parseRoles packages/better-auth/src/plugins/organization/roles.ts:26"
+  ],
+  [
+   "toValidIdentifier packages/cli/src/generators/drizzle.ts:19",
+   "toValidIdentifier packages/drizzle-adapter/src/relations-v2/generate-drizzle-schema.ts:48"
+  ]
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "find": {
+    "input": "\"Hello, World!\"",
+    "output": "\"hello-world\"",
+    "found": [
+      ["slugify", "extensions/markdown-language-features/notebook/index.ts:404"],
+      ["modelRouterNameFromDisplayName", "src/vs/platform/agentHost/common/modelRouter.ts:295"],
+      ["getAgentBranchNameHintFromMessage", "src/vs/platform/agentHost/node/shared/agentBranchNameGenerator.ts:160"],
+      ["tunnelNameFromHostname", "src/vs/platform/remoteTunnel/common/remoteTunnel.ts:127"],
+      ["sanitizeSkillName", "src/vs/workbench/contrib/chat/browser/aiCustomization/customizationMigration.ts:435"],
+      ["createAutomationBlueprintId", "src/vs/workbench/contrib/chat/common/automations/automationBlueprint.ts:154"],
+      ["normalizePluginIdentitySegment", "src/vs/workbench/contrib/chat/common/plugins/agentPluginEnablement.ts:373"],
+      ["normalizePluginToken", "src/vs/workbench/contrib/chat/common/plugins/agentPluginService.ts:200"],
+      ["slugify", "src/vs/workbench/contrib/markdown/browser/markedGfmHeadingIdPlugin.ts:11"]
+    ]
+  },
+  "diff": {
+    "where": "A commit in the AI SDK, December 2026",
+    "commit": "refactor: consolidate duplicate isRecord type guards",
+    "note": "2 functions nobody touched answer differently now",
+    "html": "validateExtractionAnswers({ answers: new Error(\"boom\"), fields: {}, … })\n<span class=\"minus\">- throws AI_InvalidResponseDataError</span>\n<span class=\"plus\">+ undefined</span>"
+  }
+}

@@ -1,7 +1,7 @@
 // How questions and answers are shown to people.
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { byWord, call, plainest, told, worstFirst } from '../lib/print.mjs'
+import { byWord, call, drifted, onlyRounding, plainest, told } from '../lib/print.mjs'
 
 const v = (x) => ({ v: JSON.stringify(x) })
 
@@ -47,5 +47,24 @@ test('the plainest example wins, and what concerns most functions comes first', 
     ],
     show: [odd],
   }
-  assert.deepEqual(worstFirst([strange, small, big]), [big, small, strange])
+  assert.deepEqual(drifted([strange, small, big]), [big, small, strange])
+})
+
+test('knows two numbers that were only rounded on two sides of an edge', () => {
+  const both = (a, b) => onlyRounding([[1], [{ v: a }, { v: b }]])
+  assert.ok(both('9999.00005', '9999.00005001'))
+  assert.ok(both('{"x":-251189,"y":9}', '{"x":-251189,"y":9.00000000003}'))
+  assert.ok(both('23201340163524428', '23201340163524424'))
+  for (const [a, b] of [
+    ['1798288387606', '1798288387607'],
+    ['0.25', '0.2500001'],
+    ['"9999.00005"', '"9999.00005001"'],
+    ['[1.5]', '[1.5,2]'],
+    ['{"x":1.5}', '{"y":1.5}'],
+    ['null', '0.5'],
+    ['1.5', '1.5'],
+  ])
+    assert.ok(!both(a, b), `${a} and ${b}`)
+  const apart = [{ versions: [[0], [1]], show: [[[1], [{ v: '9999.00005' }, { v: '9999.00005001' }]]] }]
+  assert.deepEqual(drifted(apart), [])
 })

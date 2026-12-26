@@ -1,0 +1,3313 @@
+{
+ "flocks": [
+  [
+   "isObject apps/server/src/routers/lambda/config/index.ts:17",
+   "isObject src/store/chat/slices/agentRun/stagedToolArguments.ts:27",
+   "isPlainObject packages/builtin-tool-video-generation/src/ExecutionRuntime/normalizeParameters.ts:52",
+   "isPlainObject src/services/share.ts:17",
+   "isPlainRecord apps/server/src/services/liveSurface/validation.ts:19",
+   "isPlainRecord packages/database/src/models/agentIntervention/utils.ts:103",
+   "isPlainRecord packages/database/src/models/userMemory/model/utils.ts:19",
+   "isRecord apps/server/src/services/agentSignal/operationMarker.ts:28",
+   "isRecord apps/server/src/services/agentSignal/services/selfIteration/completion/buildSelfIterationReceipts.ts:61",
+   "isRecord apps/server/src/services/agentSignal/services/selfIteration/completion/extractCompletionPayload.ts:35",
+   "isRecord apps/server/src/services/agentSignal/services/selfIteration/finalStateExtractor.ts:31",
+   "isRecord apps/server/src/services/bot/platforms/discord/embeds.ts:33",
+   "isRecord apps/server/src/services/conversationWake/config.ts:256",
+   "isRecord apps/server/src/services/deviceGateway/shellCommand.ts:24",
+   "isRecord apps/server/src/services/workRegistration/shellWorkRegistration.ts:79",
+   "isRecord packages/agent-runtime/src/utils/object.ts:20",
+   "isRecord packages/builtin-tool-agent-signal/src/shared/ExecutionRuntime.ts:53",
+   "isRecord packages/builtin-tools/src/codex/mcpToolUtils.ts:41",
+   "isRecord packages/builtin-tools/src/codex/webSearchUtils.ts:45",
+   "isRecord packages/builtin-tools/src/fileEditScan/index.ts:145",
+   "isRecord packages/device-gateway-client/src/endpoint.ts:46",
+   "isRecord packages/heterogeneous-agents/src/adapters/amp/adapter.ts:34",
+   "isRecord packages/heterogeneous-agents/src/adapters/claudeCode/permission/request.ts:102",
+   "isRecord packages/heterogeneous-agents/src/adapters/codex/adapter.ts:128",
+   "isRecord packages/heterogeneous-agents/src/adapters/cursor/adapter.ts:13",
+   "isRecord packages/memory-user-memory/src/utils/lenientParse.ts:9",
+   "isRecord packages/model-bank/src/types/legacyReasoningEffort.ts:65",
+   "isRecord packages/model-runtime/src/utils/object.ts:20",
+   "isRecord packages/openapi/src/llms.ts:59",
+   "isRecord packages/sdk/src/errors.ts:10",
+   "isRecord packages/tool-runtime/src/shellBackgroundTask.ts:41",
+   "isRecord packages/tool-view-model/src/projectToolEvent.ts:10",
+   "isRecord packages/tool-view-model/src/projectors/agentDocuments.ts:3",
+   "isRecord packages/tool-view-model/src/projectors/grepContent.ts:3",
+   "isRecord packages/tool-view-model/src/projectors/localSystem.ts:3",
+   "isRecord packages/tool-view-model/src/projectors/readFile.ts:3",
+   "isRecord packages/tool-view-model/src/projectors/searchResults.ts:3",
+   "isRecord packages/tool-view-model/src/projectors/userMemory.ts:3",
+   "isRecord packages/tool-view-model/src/projectors/webBrowsing.ts:13",
+   "isRecord packages/utils/src/object.ts:20",
+   "isRecord packages/utils/src/verify/asciicast.ts:67",
+   "isRecord scripts/migrateReasoningEffort/transform.ts:19",
+   "isRecord src/features/Acceptance/Report/TerminalEvidence/model.ts:63",
+   "isRecord src/features/ChatInput/Dictation/contract.ts:181",
+   "isRecord src/features/Conversation/WorkingSidebar/Overview/BackgroundTasks/shellTaskList.ts:35"
+  ],
+  [
+   "isObject apps/server/src/runtimeConfig/providers/RedisRuntimeConfigProvider.ts:20",
+   "isObject packages/heterogeneous-agents/src/adapters/claudeCode/sdkSession.ts:62",
+   "isObject src/features/PageEditor/History/DocumentHistoryDiff.tsx:31",
+   "isObject src/libs/editor/isValidEditorData.ts:1",
+   "isObjectLike packages/agent-runtime/src/utils/object.ts:11",
+   "isObjectLike packages/model-runtime/src/utils/object.ts:11",
+   "isObjectLike packages/trpc/src/middleware/databaseError.ts:53",
+   "isObjectLike packages/utils/src/object.ts:11",
+   "isParentMessage packages/builtin-tool-lobe-agent/src/client/executor/index.ts:154",
+   "isRecord apps/cli/src/commands/eval.ts:44",
+   "isRecord apps/server/src/routers/tools/_helpers/marketConnections.ts:7",
+   "isRecord apps/server/src/services/tts/index.ts:94",
+   "isRecord packages/agent-tracing/src/viewer/agentSignal.ts:97",
+   "isRecord packages/builtin-tools/src/operationArtifacts/goals.ts:26",
+   "isRecord packages/builtin-tools/src/workRegistration.ts:102",
+   "isRecord packages/database/src/models/work/artboardShellResult.ts:19",
+   "isRecord packages/heterogeneous-agents/src/adapters/kimiCode/quotaSampler.ts:61",
+   "isRecord packages/shared-tool-ui/src/utils/goalCommand.ts:97",
+   "isRecord src/features/RecommendTaskTemplates/projection.ts:33",
+   "isRecord src/features/RecommendTaskTemplates/useConnectorConnection.ts:47",
+   "isRecord src/utils/workCumulativeUsage.ts:7",
+   "isRecordLike apps/server/src/services/agentSignal/processors/classifiers.ts:77"
+  ],
+  [
+   "asString packages/builtin-tools/src/workRegistration.ts:99",
+   "asText packages/builtin-tool-memory/src/client/components/memoryArgs.ts:32",
+   "asToken src/libs/better-auth/plugins/reset-password-email-binding.ts:46",
+   "finiteString src/features/Acceptance/Report/interactionCostModel.ts:32",
+   "nonEmpty packages/heterogeneous-agents/src/quota-sampler/identity.ts:78",
+   "nonEmptyString packages/builtin-tools/src/fileEditScan/index.ts:185",
+   "optionalString packages/heterogeneous-agents/src/adapters/claudeCode/permission/request.ts:105",
+   "pickNonEmptyString packages/agent-runtime/src/utils/object.ts:39",
+   "pickNonEmptyString packages/model-runtime/src/utils/object.ts:39",
+   "pickNonEmptyString packages/utils/src/object.ts:39",
+   "str apps/server/src/services/agentSignal/operationMarker.ts:31",
+   "str apps/server/src/services/agentSignal/services/selfIteration/completion/buildSelfIterationReceipts.ts:64",
+   "str packages/connector-data/src/confluence/client.ts:25",
+   "str packages/connector-data/src/jira/client.ts:27",
+   "str packages/connector-data/src/linear/marketClient.ts:80",
+   "str packages/device-control/src/agentCredentials/pathGuard.ts:105",
+   "stringValue packages/builtin-tool-image-generation/src/client/Inspector/index.tsx:58",
+   "stringValue packages/builtin-tool-video-generation/src/client/Inspector/index.tsx:56",
+   "toImageUrl packages/model-runtime/src/core/usageConverters/utils/computeVideoCost.ts:93"
+  ],
+  [
+   "detailsOf src/features/SkillStore/SkillImportModal/useGithubSkillImport.ts:16",
+   "errorMessage apps/cli/src/doctor/checks/server.ts:7",
+   "errorMessage apps/server/src/modules/Redis/internal.ts:40",
+   "errorMessage apps/server/src/services/heterogeneousAgent/HeteroTraceRecorder.ts:23",
+   "errorMessage apps/server/src/services/redis/edgeConfig.ts:36",
+   "errorMessage src/features/DevPanel/LocalDatabase/useLocalDatabaseInspector.ts:57",
+   "errorMessage src/features/DevPanel/Replica/useEntryEditor.ts:7",
+   "errorText packages/chat-adapter-qq/src/errors.ts:8",
+   "getErrorMessage apps/server/src/services/agentSignal/services/selfIteration/tools/shared.ts:641",
+   "getErrorMessage src/features/AgentChannel/platform/imessage/CredentialExtras.tsx:61",
+   "getErrorMessage src/store/chat/agents/transports/ClientCompressionTransport.ts:22",
+   "getErrorMessage src/store/chat/slices/agentRun/actions/dispatch/directMentionExecutor.ts:26",
+   "messageOf apps/cli/src/skillSync/index.ts:88",
+   "messageOf packages/canvas-runtime/src/addons/mermaid.ts:5",
+   "serializeError apps/desktop/src/main/services/auvSrv.ts:134"
+  ],
+  [
+   "parse apps/server/src/services/agentIdentity/providers/agentMail.ts:58",
+   "parse packages/canvas-runtime/src/views/controlValues.ts:1",
+   "parseActors apps/server/src/router-hono/agent/handlers/documentCollab.ts:57",
+   "parseEntry apps/server/src/services/redis/openapi.ts:83",
+   "parseJson apps/cli/scripts/bench/ccGatewayLatency/longAnswer.ts:51",
+   "parseJson packages/agent-address-linq/src/api.ts:364",
+   "parseJson packages/chat-adapter-imessage/src/api.ts:261",
+   "safeJsonParse apps/desktop/src/main/controllers/GatewayConnectionCtr.ts:131",
+   "safeParseJSON packages/agent-runtime/src/utils/safeParseJSON.ts:3",
+   "safeParseJSON packages/builtin-tools/src/operationArtifacts/goals.ts:17",
+   "safeParseJSON packages/context-engine/src/utils/safeParseJSON.ts:3",
+   "safeParseJSON packages/model-runtime/src/utils/safeParseJSON.ts:1",
+   "safeParseJSON packages/utils/src/safeParseJSON.ts:3",
+   "tryParseJson packages/builtin-tools/src/codex/mcpToolUtils.ts:73"
+  ],
+  [
+   "stripTrailingSlashes packages/agent-address-linq/src/api.ts:388",
+   "stripTrailingSlashes packages/agent-address-mail/src/api.ts:84",
+   "stripTrailingSlashes packages/chat-adapter-imessage/src/api.ts:286",
+   "stripTrailingSlashes packages/chat-adapter-line/src/api.ts:152",
+   "stripTrailingSlashes packages/chat-adapter-wechat/src/api.ts:37",
+   "stripTrailingSlashes packages/device-gateway-client/src/endpoint.ts:62",
+   "stripTrailingSlashes packages/heterogeneous-agents/src/adapters/claudeCode/directEnv.ts:43",
+   "stripTrailingSlashes packages/heterogeneous-agents/src/adapters/grokBuild/runtime.ts:36",
+   "stripTrailingSlashes packages/heterogeneous-agents/src/adapters/trae/runtime.ts:59",
+   "stripTrailingSlashes packages/heterogeneous-agents/src/providerBinding/resolveBinding.ts:63",
+   "trimTrailingSlashes packages/agent-gateway-client/src/mux/GatewayMuxClient.ts:345",
+   "trimTrailingSlashes packages/builtin-tool-agent-documents/src/url.ts:9",
+   "trimTrailingSlashes packages/heterogeneous-agents/src/adapters/kimiCode/quotaSampler.ts:66",
+   "trimTrailingSlashes packages/prompts/src/prompts/workspaceContext/index.ts:20"
+  ],
+  [
+   "nonEmptyString apps/cli/src/commands/market/manifest.ts:94",
+   "nonEmptyString packages/heterogeneous-agents/src/providerBinding/resolveBinding.ts:58",
+   "normalizeEnvString apps/desktop/src/main/env.ts:6",
+   "normalizeErrorType packages/agent-runtime/src/utils/llmErrorClassifier.ts:75",
+   "pickNonEmptyString packages/builtin-tool-skill-store/src/ExecutionRuntime/index.ts:13",
+   "pickNonEmptyString packages/heterogeneous-agents/src/adapters/claudeCode/directEnv.ts:29",
+   "pickTrimmedString packages/agent-runtime/src/utils/object.ts:45",
+   "pickTrimmedString packages/model-runtime/src/utils/object.ts:45",
+   "pickTrimmedString packages/utils/src/object.ts:45",
+   "readString apps/server/src/services/agentSignal/services/botRetro/index.ts:81",
+   "text packages/builtin-tool-agent-documents/src/ExecutionRuntime/library.ts:64",
+   "trimString packages/shared-tool-ui/src/Render/GitHub/utils.ts:92",
+   "trimString packages/shared-tool-ui/src/Render/Linear/utils.ts:111"
+  ],
+  [
+   "hasNonBlankString apps/server/src/services/agentSignal/services/selfIteration/tools/shared.ts:644",
+   "hasText apps/server/src/services/generation/musicParams.ts:40",
+   "hasText src/libs/analytics/posthogBeforeSend.ts:20",
+   "isFilled packages/builtin-tool-skills/src/ExecutionRuntime/authoring.ts:78",
+   "isFilled src/features/AgentChannel/PlatformDetail/channelTabs.ts:55",
+   "isId packages/types/src/task/delivery.ts:20",
+   "isNonEmptyString packages/types/src/task/execution.ts:43",
+   "isTrimmedNonEmptyString packages/agent-runtime/src/utils/object.ts:42",
+   "isTrimmedNonEmptyString packages/model-runtime/src/utils/object.ts:42",
+   "isTrimmedNonEmptyString packages/utils/src/object.ts:42",
+   "nonEmptyString packages/builtin-tool-agent-documents/src/ExecutionRuntime/index.ts:263",
+   "nonEmptyString packages/context-engine/src/processors/RevokedDocumentResultFilter.ts:43"
+  ],
+  [
+   "iso apps/server/src/services/goal/objective.ts:63",
+   "toIso apps/cli/src/commands/goal/index.ts:236",
+   "toIso packages/openapi/src/services/agent-label.service.ts:16",
+   "toIso packages/openapi/src/services/dashboard.service.ts:23",
+   "toIso packages/openapi/src/services/document.service.ts:42",
+   "toIso packages/openapi/src/services/project.service.ts:28",
+   "toIso packages/openapi/src/services/retrieval.service.ts:33",
+   "toIso packages/openapi/src/services/sandbox.service.ts:31",
+   "toIso packages/openapi/src/services/session-group.service.ts:21",
+   "toIso packages/openapi/src/services/skill.service.ts:42",
+   "toIso packages/openapi/src/services/widget.service.ts:25",
+   "toIso packages/openapi/src/services/workspace.service.ts:22"
+  ],
+  [
+   "asNode src/features/AgentTasks/AgentTaskDetail/commentRenderSource.ts:17",
+   "asRecord packages/agent-gateway-client/src/intervention.ts:26",
+   "asRecord packages/heterogeneous-agents/src/adapters/claudeCode/adapter.ts:450",
+   "asRecord src/features/Eval/caseDifficulty.ts:34",
+   "objectValue apps/cli/src/commands/acceptance/utils/values.ts:13",
+   "record packages/types/src/brief/decision.ts:115",
+   "toRecord packages/agent-runtime/src/utils/object.ts:30",
+   "toRecord packages/model-runtime/src/errors/streamExecutionError.ts:5",
+   "toRecord packages/model-runtime/src/utils/object.ts:30",
+   "toRecord packages/utils/src/object.ts:30",
+   "toRecord src/features/EditorCanvas/editorAttachments.ts:35"
+  ],
+  [
+   "escape packages/i18n-extractor/src/extract.ts:57",
+   "escape packages/style-equivalence/src/extract/attributes.ts:3",
+   "escape src/features/MemoryEntities/link.ts:39",
+   "escapeRegExp apps/cli/src/utils/terminalEvidence/redact.ts:82",
+   "escapeRegExp apps/server/src/services/goal/spec.ts:41",
+   "escapeRegExp packages/context-engine/src/processors/MessageContent.ts:67",
+   "escapeRegExp packages/types/src/agent/heteroCliArgs.ts:58",
+   "escapeRegExp scripts/s3OrphanCleanup/cleanup.ts:43",
+   "escapeRegExp src/features/Conversation/Markdown/plugins/remarkPlugins/createRemarkSelfClosingTagPlugin.ts:8",
+   "escapeRegExp src/store/chat/slices/portal/selectors.ts:105",
+   "escapeRegex packages/style-equivalence/src/source/scope.ts:39"
+  ],
+  [
+   "buildRuntimeKey apps/server/src/services/bot/platforms/utils.ts:266",
+   "cacheKey src/helpers/agentManagementAccess.ts:25",
+   "completionAckKey packages/device-gateway-client/src/client.ts:67",
+   "createOptimisticTopicCommentKey src/store/topicComment/initialState.ts:88",
+   "filePathKey packages/context-engine/src/processors/StaleToolResultTrim.ts:217",
+   "key apps/server/src/services/worktreeCleanup/index.ts:72",
+   "mcpEntryInstanceId src/features/MCPApp/entrypoints.ts:35",
+   "passiveKeyOf apps/server/src/services/bot/platforms/qq/passiveReply.ts:14",
+   "scopedKey src/services/message/reasoningCache.ts:20",
+   "taskListCollapseScopeKey src/features/AgentTasks/AgentTaskList/useTaskListGroupCollapse.ts:19"
+  ],
+  [
+   "clamp apps/desktop/src/main/modules/streaming/sessions/viewerWindowFit.ts:10",
+   "clamp packages/model-runtime/src/providers/google/thinkingResolver.ts:91",
+   "clamp packages/model-runtime/src/providers/xiaomimimo/index.ts:8",
+   "clamp packages/openapi/src/helpers/pagination.ts:127",
+   "clamp src/features/Acceptance/Report/syncedZoom.ts:32",
+   "clamp src/features/Artboard/Canvas/useViewport.ts:19",
+   "clamp src/features/Dashboard/utils/layout.ts:144",
+   "clamp src/features/FileViewer/Renderer/Image/geometry.ts:27",
+   "clamp src/features/Portal/portalWidth.ts:84",
+   "clamp src/store/document/slices/editor/syncTiming.ts:12"
+  ],
+  [
+   "collect apps/cli/src/commands/acceptance/run/terminal.ts:615",
+   "collect apps/cli/src/commands/connector.ts:46",
+   "collect apps/cli/src/commands/emoji/index.ts:30",
+   "collect apps/cli/src/commands/notification.ts:28",
+   "collectAgentArg apps/cli/src/commands/hetero/index.ts:194",
+   "collectId apps/cli/src/commands/agent/run.ts:343",
+   "collectImage apps/cli/src/commands/hetero/index.ts:193",
+   "collectOption apps/cli/src/commands/market/publish.ts:86",
+   "collectOptions apps/cli/src/commands/botMessage.ts:781",
+   "collectParam apps/cli/src/commands/generate/image.ts:7"
+  ],
+  [
+   "key apps/cli/src/skillSync/index.ts:87",
+   "key src/features/MemoryEntities/link.ts:3",
+   "normalize packages/eval-rubric/src/normalize.ts:4",
+   "normalizeAddress apps/server/src/services/toolExecution/serverRuntimes/agentEmail.ts:52",
+   "normalizeDeviceSearch src/features/DeviceManager/deviceSearch.ts:11",
+   "normalizeGoalKeyword src/features/AgentGoals/goalKeywordFilter.ts:4",
+   "normalizeLabelName packages/types/src/task/label.ts:70",
+   "normalizeMailAddress packages/database/src/models/agentMail.ts:48",
+   "normalizeName packages/builtin-tool-agent-documents/src/documentReference.ts:85",
+   "normalizeSimilarityTerm packages/database/src/models/userMemory/query/scoring.ts:14"
+  ],
+  [
+   "asMetadataRecord apps/server/src/services/agentSignal/services/briefs/selfReview.ts:57",
+   "asMetadataRecord apps/server/src/services/agentSignal/services/selfIteration/review/brief.ts:103",
+   "asRecord packages/agent-signal/src/brief/selfReviewBriefDetails.ts:64",
+   "asRecord packages/agent-signal/src/brief/selfReviewProposalContent.ts:43",
+   "asRecord packages/database/src/models/agentIntervention/utils.ts:10",
+   "normalizeExistingFileMetadata src/store/file/slices/upload/action.ts:111",
+   "toObject packages/openapi/src/services/user-settings.service.ts:20",
+   "toRecordOrEmpty apps/server/src/services/agentSignal/services/selfIteration/projection.ts:219",
+   "toRecordOrEmpty apps/server/src/services/agentSignal/services/selfIteration/review/server.ts:79"
+  ],
+  [
+   "compact packages/observability-otel/src/modules/agent-runtime/attributes.ts:58",
+   "compact src/libs/contextMenu/toNativeTemplate.ts:12",
+   "definedEntries packages/builtin-tool-webhook/src/ExecutionRuntime/index.ts:162",
+   "definedOnly packages/mecha/src/contextEngineering/buildMessagesEngineParams.ts:8",
+   "omitUndefined apps/server/src/routers/lambda/verify/runs.ts:21",
+   "omitUndefinedValues src/features/AgentChannel/PlatformDetail/index.tsx:154",
+   "pickDefined packages/database/src/models/userMemory/model/layers.ts:29",
+   "stripUndefinedFields apps/cli/src/commands/market/publish.ts:128",
+   "withoutUndefined packages/openapi/src/services/generation.service.ts:38"
+  ],
+  [
+   "digest apps/server/src/services/skill/importer.ts:54",
+   "hash apps/desktop/src/main/modules/heterogeneousAgent/providerBindingHost.ts:34",
+   "hash apps/server/src/services/mcp/elicitation/McpElicitationService.ts:62",
+   "hashAgentInterventionRequestRevision packages/business-server/src/agent-run/agentInterventionIdentity.ts:45",
+   "hashAgentInterventionRequestRevision packages/database/src/models/agentIntervention/utils.ts:139",
+   "sha256Hex apps/cli/src/device/rbepPool/host.ts:83",
+   "sha256Hex apps/server/src/services/liveSurface/validation.ts:40",
+   "sha256Hex packages/const/src/sha256.ts:25",
+   "toQStashDeduplicationId src/libs/qstash/deduplicationId.ts:17"
+  ],
+  [
+   "escapeAttribute packages/context-engine/src/processors/SubAgentResultMessage.ts:14",
+   "escapeAttribute packages/context-engine/src/providers/AgentDocumentInjector/shared.ts:490",
+   "escapeAttribute packages/prompts/src/chains/channel.ts:159",
+   "escapeAttribute src/features/ChatInput/InputEditor/ActionTag/ActionTagPlugin.ts:76",
+   "escapeHtml apps/server/src/services/artboard/publish/bundle.ts:21",
+   "escapeHtml packages/agent-tracing/src/viewer/contextMapHtml.ts:23",
+   "escapeHtml plugins/vite/customBrandingLoadingScreen.ts:10",
+   "escapeTelegramHTML apps/server/src/services/bot/platforms/telegram/guestOutbound.ts:21",
+   "escapeXmlAttr packages/prompts/src/prompts/search/xmlEscape.ts:19"
+  ],
+  [
+   "decode apps/server/src/router-hono/fileRoutes.ts:62",
+   "decode apps/server/src/utils/routeRequest.ts:4",
+   "decode packages/canvas/src/project/path.ts:48",
+   "decode src/features/DevPanel/LocalDatabase/model.ts:56",
+   "decodePath apps/cli/src/commands/slide/pictures.ts:35",
+   "decodePathSegment packages/html-artifact/src/workspaceHtmlPath.ts:27",
+   "decodePathSegment src/features/Portal/LocalFile/Body.helpers.ts:61",
+   "safeDecodeURIComponent src/features/Conversation/Markdown/plugins/LocalFileLink/parse.ts:34"
+  ],
+  [
+   "finiteNumber src/features/Acceptance/Report/interactionCostModel.ts:29",
+   "getNumberValue packages/heterogeneous-agents/src/adapters/codex/modelResolution.ts:254",
+   "num packages/connector-data/src/linear/marketClient.ts:81",
+   "num src/features/LobeBench/lobeBench.ts:409",
+   "ratio src/routes/(main)/eval/bench/[benchmarkId]/runs/[runId]/features/StatsCards/attemptRates.ts:19",
+   "readFiniteNumber apps/server/src/modules/AgentRuntime/formatErrorForState.ts:38",
+   "toFiniteNumber packages/heterogeneous-agents/src/adapters/amp/adapter.ts:48",
+   "toFiniteNumber packages/heterogeneous-agents/src/adapters/devin/adapter.ts:6"
+  ],
+  [
+   "getString packages/model-runtime/src/core/openaiCompatible/providerDiagnostics.ts:116",
+   "pickString apps/server/src/services/llmGenerationTracing/hook.ts:15",
+   "pickString packages/agent-runtime/src/utils/object.ts:33",
+   "pickString packages/model-runtime/src/errors/streamExecutionError.ts:10",
+   "pickString packages/model-runtime/src/utils/object.ts:33",
+   "pickString packages/utils/src/object.ts:33",
+   "str apps/server/src/services/heterogeneousAgent/HeteroTraceRecorder.ts:167",
+   "toSublabel src/libs/contextMenu/toNativeTemplate.ts:23"
+  ],
+  [
+   "clean apps/server/src/services/conversationWake/identity.ts:23",
+   "evidenceDescriptionForFile apps/cli/src/commands/acceptance/utils/evidence.ts:178",
+   "getWorkingDirectoryPathString src/helpers/workingDirectoryPath.ts:25",
+   "normalize src/features/Connectors/CustomConnectorModal/oauthPlan.ts:22",
+   "normalizeEmbeddable apps/server/src/routers/lambda/userMemories/reEmbed.ts:53",
+   "trimOptional src/features/CommunityWorkspaceSettings/index.tsx:247",
+   "trimOptional src/routes/(main)/community/(detail)/workspace/features/WorkspaceProfileModal/Content.tsx:52"
+  ],
+  [
+   "collapseWhitespace src/features/Conversation/Messages/components/TextSelectionActionLayer/helpers.ts:55",
+   "normalizeBodySnippet packages/web-crawler/src/utils/response.ts:5",
+   "normalizeErrorText packages/heterogeneous-agents/src/errors/echo.ts:1",
+   "normalizePattern src/features/Dashboard/utils/schedule.ts:19",
+   "normalizePrompt packages/heterogeneous-agents/src/adapters/claudeCode/transcript/replay.ts:117",
+   "singleLine packages/heterogeneous-agents/src/attachedFiles.ts:24",
+   "squashWhitespace packages/local-file-shell/src/file/edit.ts:12"
+  ],
+  [
+   "dim packages/agent-tracing/src/cli/ctx-lint.ts:11",
+   "dim packages/agent-tracing/src/cli/ctx-map.ts:13",
+   "dim packages/agent-tracing/src/cli/tool-quality.ts:15",
+   "dim packages/agent-tracing/src/viewer/agentSignal.ts:3",
+   "dim packages/agent-tracing/src/viewer/contextMap.ts:19",
+   "dim packages/agent-tracing/src/viewer/index.ts:70",
+   "dim packages/llm-generation-tracing/src/viewer/index.ts:4"
+  ],
+  [
+   "escapeAttribute src/features/Projects/Review/siteSnippet.ts:16",
+   "escapeHtml apps/server/src/routeHandlers/oauth/connector/callback/route.ts:61",
+   "escapeHtml packages/agent-address-mail/src/markdown.ts:13",
+   "escapeHtml scripts/stylexMigration/verification/reporting/report.ts:14",
+   "escapeHtml src/libs/email/support.ts:13",
+   "sanitize packages/prompts/src/prompts/botPlatformContext/index.ts:118",
+   "sanitize packages/prompts/src/prompts/optionalReply/index.ts:33"
+  ],
+  [
+   "escapeGoogleImageXmlText packages/model-runtime/src/providers/google/createImage.ts:185",
+   "escapeHTML apps/server/src/services/bot/platforms/telegram/markdownToHTML.ts:85",
+   "escapeHtml apps/cli/src/commands/acceptance/local/reportTemplate.ts:39",
+   "escapeHtml apps/cli/src/commands/slide/input.ts:53",
+   "escapeHtml apps/server/src/services/messenger/platforms/telegram/binder.ts:77",
+   "escapeHtml packages/artifact-template/src/index.ts:159",
+   "escapeXmlContent packages/prompts/src/prompts/search/xmlEscape.ts:32"
+  ],
+  [
+   "isPathUnder src/layout/GlobalProvider/useUserStateRedirect.ts:50",
+   "isPathWithin apps/server/src/services/sandbox/binding.ts:20",
+   "isProjectSectionActive src/features/Projects/Layout/navigation.ts:69",
+   "isUnder apps/server/src/router-hono/spa/resolvePageRoute.ts:27",
+   "isUnder packages/openapi/src/middleware/auth.ts:26",
+   "isUnder src/libs/oidc-provider/businessResources.ts:22",
+   "isWithin src/features/SandboxDrive/Cleanup/analysis.ts:33"
+  ],
+  [
+   "mimeTypeOf packages/database/src/models/message/attachments.ts:140",
+   "normalizeContentType apps/desktop/src/main/controllers/LocalFileCtr.ts:173",
+   "normalizeContentType apps/desktop/src/main/core/infrastructure/LocalFileProtocolManager.ts:129",
+   "normalizeContentType src/services/electron/localFileService.ts:158",
+   "normalizeMediaType packages/heterogeneous-agents/src/spawn/input/normalizeImage.ts:61",
+   "normalizeMimeType packages/model-runtime/src/utils/imageMimeType.ts:3",
+   "normalizeMimeType packages/utils/src/imageMimeType.ts:3"
+  ],
+  [
+   "quoteShellArg src/features/Portal/LocalFile/readWorkspaceAsset.ts:27",
+   "quoteShellArg src/features/Portal/LocalFile/workspaceHtmlPublishFileOps.ts:15",
+   "shellQuote apps/server/src/services/heterogeneousAgent/sandboxRunner.ts:21",
+   "shellQuote apps/server/src/services/sandbox/bootstrap.ts:30",
+   "shellQuote apps/server/src/services/sandbox/environmentInit.ts:38",
+   "shellQuote packages/types/src/environment/index.ts:226",
+   "shellSingleQuote apps/server/src/services/toolExecution/cliShim.ts:76"
+  ],
+  [
+   "basename src/features/AgentSidebar/Topic/TopicListContent/ByDeviceMode/directorySections.ts:39",
+   "folderName src/features/AppLaunch/openDirectory.ts:16",
+   "getFileName packages/shared-tool-ui/src/components/FileChangeStats/index.tsx:78",
+   "getPathName src/features/AgentTopicManager/utils.ts:216",
+   "getPathName src/features/ChatInput/ControlBar/worktreeHelpers.ts:3",
+   "getProjectRootName src/features/Conversation/WorkingSidebar/Files/index.tsx:193"
+  ],
+  [
+   "bold packages/agent-tracing/src/cli/ctx-lint.ts:12",
+   "bold packages/agent-tracing/src/cli/tool-quality.ts:16",
+   "bold packages/agent-tracing/src/viewer/agentSignal.ts:4",
+   "bold packages/agent-tracing/src/viewer/contextMap.ts:20",
+   "bold packages/agent-tracing/src/viewer/index.ts:71",
+   "bold packages/llm-generation-tracing/src/viewer/index.ts:5"
+  ],
+  [
+   "cyan packages/agent-tracing/src/cli/ctx-lint.ts:16",
+   "cyan packages/agent-tracing/src/cli/tool-quality.ts:20",
+   "cyan packages/agent-tracing/src/viewer/agentSignal.ts:8",
+   "cyan packages/agent-tracing/src/viewer/contextMap.ts:23",
+   "cyan packages/agent-tracing/src/viewer/index.ts:75",
+   "cyan packages/llm-generation-tracing/src/viewer/index.ts:9"
+  ],
+  [
+   "finiteNumber packages/heterogeneous-agents/src/adapters/grokBuild/adapter.ts:50",
+   "finiteNumber packages/heterogeneous-agents/src/adapters/opencode/adapter.ts:29",
+   "finiteNumber packages/heterogeneous-agents/src/adapters/pi/adapter.ts:27",
+   "normalizeNumber src/utils/operationUsageMetrics.ts:62",
+   "num packages/utils/src/verify/interactionCost.ts:55",
+   "toNumber packages/builtin-tools/src/fileEditScan/index.ts:182"
+  ],
+  [
+   "getNonEmptyString packages/heterogeneous-agents/src/adapters/kimiCode/usage.ts:126",
+   "getStringValue packages/heterogeneous-agents/src/adapters/codex/adapter.ts:479",
+   "getStringValue packages/heterogeneous-agents/src/adapters/codex/modelResolution.ts:257",
+   "nonEmptyString packages/builtin-tools/src/operationArtifacts/goals.ts:29",
+   "pickString packages/openapi/src/services/text-generation.service.ts:63",
+   "text apps/server/src/services/agentEvalMemory/entries.ts:56"
+  ],
+  [
+   "hash apps/desktop/scripts/buildCoreV4.mjs:13",
+   "sha256 apps/desktop/scripts/buildCliOta.mjs:53",
+   "sha256 apps/desktop/scripts/computerUseHelper.mjs:93",
+   "sha256 apps/desktop/scripts/shellAbi.mjs:27",
+   "sha256Of apps/desktop/scripts/buildCore.mjs:24",
+   "sha256Of apps/desktop/scripts/buildRendererManifest.mjs:33"
+  ],
+  [
+   "pad apps/cli/src/utils/acceptanceDir.ts:73",
+   "pad apps/desktop/src/main/modules/diagnostics/bundle.ts:18",
+   "pad packages/canvas-runtime/src/views/controlValues.ts:14",
+   "pad src/features/AgentTasks/AgentTaskDetail/scheduler/SchedulerForm.tsx:57",
+   "padTime src/features/AgentTasks/AgentTaskDetail/TaskDetailRunPauseAction.tsx:15",
+   "padTime src/features/AgentTasks/AgentTaskDetail/scheduler/helpers.ts:12"
+  ],
+  [
+   "red packages/agent-tracing/src/cli/ctx-lint.ts:13",
+   "red packages/agent-tracing/src/cli/ctx-map.ts:12",
+   "red packages/agent-tracing/src/cli/tool-quality.ts:17",
+   "red packages/agent-tracing/src/viewer/agentSignal.ts:6",
+   "red packages/agent-tracing/src/viewer/index.ts:73",
+   "red packages/llm-generation-tracing/src/viewer/index.ts:7"
+  ],
+  [
+   "clamp01 apps/desktop/src/main/modules/streaming/host/windowInput.ts:3",
+   "clamp01 src/features/Acceptance/Viewer/Evidence/useAnnotationGesture.ts:15",
+   "clamp01 src/features/Dashboard/WidgetCard/views/LayoutView/LayoutNode.tsx:167",
+   "clampScore packages/database/src/models/userMemory/query/scoring.ts:20",
+   "clampShare src/features/DeviceStreaming/Viewer/client/deviceScene.ts:50"
+  ],
+  [
+   "collectKeys apps/cli/src/commands/term.ts:36",
+   "parseAllowedEmails src/libs/better-auth/plugins/email-whitelist.ts:14",
+   "parseSenders apps/cli/src/commands/agent/account.ts:92",
+   "splitList src/features/LobeBench/CaseEditor.tsx:56",
+   "splitList src/features/LobeBench/Environments/index.tsx:69"
+  ],
+  [
+   "escapeAttr packages/builtin-tool-skills/src/ExecutionRuntime/authoring.ts:81",
+   "escapeAttr packages/context-engine/src/providers/DocumentReferenceContextInjector.ts:41",
+   "escapeAttribute apps/server/src/services/scm/wakePrompt.ts:22",
+   "escapeAttribute packages/context-engine/src/processors/AgentSenderMessage.ts:32",
+   "escapeAttribute packages/prompts/src/chains/goalManager.ts:97"
+  ],
+  [
+   "escapeLike apps/server/src/services/expertise/historicalTopics.ts:44",
+   "escapeLike packages/database/src/utils/like.ts:5",
+   "escapeLikePattern packages/database/src/models/taskListFilters.ts:253",
+   "escapeLikePattern packages/database/src/models/userMemory/model/utils.ts:30",
+   "escapeLikePattern packages/database/src/models/userMemory/query/taxonomy.ts:72"
+  ],
+  [
+   "fixWinPath scripts/cdnWorkflow/utils.ts:8",
+   "fixWinPath scripts/docsWorkflow/utils.ts:44",
+   "fixWinPath scripts/mdxWorkflow/index.ts:8",
+   "toSlashPath packages/html-artifact/src/workspaceHtmlPath.ts:3",
+   "toSlashPath src/features/Portal/LocalFile/Body.helpers.ts:69"
+  ],
+  [
+   "formatDuration scripts/clerk-to-betterauth/export-clerk-users-with-api.ts:24",
+   "formatDuration scripts/clerk-to-betterauth/index.ts:13",
+   "formatDuration scripts/clerk-to-betterauth/verify.ts:22",
+   "formatDuration scripts/nextauth-to-betterauth/index.ts:9",
+   "formatDuration scripts/nextauth-to-betterauth/verify.ts:20"
+  ],
+  [
+   "formatPercent src/features/LobeBench/lobeBench.ts:447",
+   "formatZoom src/features/Artboard/Viewport/zoomCommands.ts:42",
+   "pct apps/server/src/services/expertise/annotationRegion.ts:5",
+   "pct packages/agent-tracing/src/cli/tool-quality.ts:27",
+   "percent src/routes/(main)/eval/bench/[benchmarkId]/runs/[runId]/features/StatsCards/index.tsx:105"
+  ],
+  [
+   "green packages/agent-tracing/src/cli/ctx-lint.ts:15",
+   "green packages/agent-tracing/src/cli/tool-quality.ts:19",
+   "green packages/agent-tracing/src/viewer/agentSignal.ts:5",
+   "green packages/agent-tracing/src/viewer/index.ts:72",
+   "green packages/llm-generation-tracing/src/viewer/index.ts:6"
+  ],
+  [
+   "hasConfiguredValue apps/desktop/scripts/verifyFontListSigning.mjs:4",
+   "hasFont src/layout/GlobalProvider/fontFamilyOverride.ts:10",
+   "hasText packages/model-runtime/src/providers/fal/createMusic.ts:28",
+   "hasText src/store/music/slices/generationConfig/selectors.ts:15",
+   "hasVisibleText packages/model-runtime/src/core/protocols/anthropicMessages/messages.ts:46"
+  ],
+  [
+   "hash scripts/stylexMigration/verification/source/buildSnapshots.ts:8",
+   "sha256 apps/cli/src/utils/terminalEvidence/bundle.ts:60",
+   "sha256 scripts/stylexMigration/verification/reporting/report.ts:5",
+   "sha256Hex apps/cli/src/commands/acceptance/run/duplicateEvidence.ts:42",
+   "sha256Hex packages/heterogeneous-agents/src/spawn/input/normalizeImage.ts:58"
+  ],
+  [
+   "isBackgroundExportId packages/openapi/src/types/data-transfer.type.ts:34",
+   "isUuid packages/database/src/models/taskLabel.ts:40",
+   "isUuid packages/database/src/utils/uuid.ts:10",
+   "isUuidLike packages/shared-tool-ui/src/Render/Linear/utils.ts:85",
+   "isValidClaudeSessionId packages/heterogeneous-agents/src/adapters/claudeCode/transcript/ensureResume.ts:26"
+  ],
+  [
+   "isEmptyContent packages/model-runtime/src/providers/deepseek/chatPayload.ts:16",
+   "isEmptyContent packages/model-runtime/src/providers/kimiCodingPlan/index.ts:25",
+   "isEmptyContent packages/model-runtime/src/providers/minimax/index.ts:44",
+   "isEmptyContent packages/model-runtime/src/providers/moonshot/index.ts:49",
+   "isEmptyContent packages/model-runtime/src/providers/opencodeCodingPlan/index.ts:271"
+  ],
+  [
+   "isHttpUrl apps/server/src/services/bot/platforms/webhook/client.ts:166",
+   "isHttpUrl src/routes/(main)/(create)/music/features/PromptInput/ReferenceAudio.tsx:14",
+   "isPublicExternalUrl packages/model-runtime/src/utils/uriParser.ts:126",
+   "isSafeExternalUrl src/features/Work/descriptors.tsx:180",
+   "validHttpUrl apps/server/src/routers/lambda/connector/legacyMigration.ts:97"
+  ],
+  [
+   "normalizeCreditStatus packages/heterogeneous-agents/src/adapters/codex/quotaSampler.ts:147",
+   "normalizeModel packages/model-runtime/src/providers/hunyuan/createImage.ts:36",
+   "normalizeProvider apps/server/src/services/memory/userMemory/extract/runtime.ts:27",
+   "normalizeProvider apps/server/src/services/memory/userMemory/persona/service.ts:85",
+   "normalizeProvider packages/database/src/repositories/aiInfra/index.ts:29"
+  ],
+  [
+   "normalizeServerUrl apps/desktop/src/main/controllers/CliCtr.ts:14",
+   "stripTrailingSlash packages/html-artifact/src/workspaceHtmlPath.ts:10",
+   "stripTrailingSlash src/features/Conversation/WorkingSidebar/Files/treePaths.ts:4",
+   "trimTrailingSlash src/store/projectFile/codec.ts:66",
+   "withoutTrailingSlash src/features/Portal/LocalFile/filePathBreadcrumb.ts:69"
+  ],
+  [
+   "serializeSavedAt src/services/document/index.ts:22",
+   "toIso packages/openapi/src/services/topic-branch.service.ts:56",
+   "toIso packages/openapi/src/services/trash.service.ts:18",
+   "toIsoString apps/server/src/modules/Mecha/ContextEngineering/providers/index.ts:79",
+   "toIsoString src/services/chat/mecha/contextFactProviders.ts:73"
+  ],
+  [
+   "yellow packages/agent-tracing/src/cli/ctx-lint.ts:14",
+   "yellow packages/agent-tracing/src/cli/tool-quality.ts:18",
+   "yellow packages/agent-tracing/src/viewer/agentSignal.ts:7",
+   "yellow packages/agent-tracing/src/viewer/index.ts:74",
+   "yellow packages/llm-generation-tracing/src/viewer/index.ts:8"
+  ],
+  [
+   "accessSessionKey src/store/resourcePermission/selectors.ts:5",
+   "encodeCursor packages/database/src/models/documentComment.ts:37",
+   "encodeTopicCommentCursor packages/database/src/models/topicComment.ts:78",
+   "quotaDeviceAccountKey src/store/agentQuota/projection.ts:68"
+  ],
+  [
+   "asList apps/server/src/services/agentEvalMemory/runtime.ts:56",
+   "parsePinnedOrder packages/database/src/repositories/home/pinnedOrder.ts:17",
+   "strings apps/server/src/services/toolExecution/serverRuntimes/agentFileDiscovery.ts:138",
+   "toStringArray apps/server/src/services/agentSignal/services/selfIteration/review/collect.ts:817"
+  ],
+  [
+   "baseModelId src/services/artworkGeneration/selectModel.ts:12",
+   "extractBotId apps/server/src/services/bot/platforms/telegram/helpers.ts:11",
+   "getCoarseProcedureDomain apps/server/src/services/agentSignal/procedure/keys.ts:46",
+   "platformFromThreadId apps/server/src/services/bot/platforms/utils.ts:321"
+  ],
+  [
+   "builderSuggestionErrorId src/features/AgentBuilder/SuggestionChips/suggestionStore.ts:86",
+   "dailyRecommendErrorId src/features/RecommendTaskTemplates/recommendationStore.ts:63",
+   "getFileClipboardScopeKey src/features/Conversation/WorkingSidebar/Files/fileClipboard.ts:22",
+   "storageKey src/libs/localDatabase/indexedDBAdapter.ts:27"
+  ],
+  [
+   "byteLength apps/server/src/services/aiAgent/pipeline/heteroDispatch/expertiseContext.ts:27",
+   "countFishAudioBilledBytes packages/model-runtime/src/core/usageConverters/tts.ts:41",
+   "getByteLength packages/model-runtime/src/providers/siliconcloud/index.ts:15",
+   "utf8Length packages/utils/src/verify/asciicast.ts:85"
+  ],
+  [
+   "capitalize apps/cli/src/commands/memory.ts:13",
+   "capitalize packages/shared-tool-ui/src/Inspector/GitHub/labels.ts:161",
+   "capitalize packages/shared-tool-ui/src/Inspector/Linear/labels.ts:130",
+   "capitalize packages/shared-tool-ui/src/Inspector/Twitter/labels.ts:86"
+  ],
+  [
+   "codeOf packages/database/src/core/poolErrors.ts:53",
+   "getErrorCode apps/cli/src/utils/error.ts:22",
+   "getErrorCode packages/connector-data/src/retry.ts:42",
+   "readCode packages/trpc/src/utils/authFailure.ts:12"
+  ],
+  [
+   "createdAtMs packages/utils/src/environmentInstance.ts:60",
+   "time src/features/ChannelRunTopics/channelGroups.ts:9",
+   "time src/features/Projects/List/sortProjects.ts:10",
+   "timeOf src/features/Artboard/Comments/layout.ts:35"
+  ],
+  [
+   "cut packages/heterogeneous-agents/src/adapters/claudeCode/permission/request.ts:108",
+   "truncate packages/builtin-tool-skills/src/ExecutionRuntime/index.ts:231",
+   "truncate packages/context-engine/src/providers/AgentDocumentInjector/shared.ts:209",
+   "truncate packages/shared-tool-ui/src/Inspector/Linear/Inspector.tsx:128"
+  ],
+  [
+   "decodeBase64 packages/canvas/src/project/changes.ts:31",
+   "decodeBase64 packages/model-runtime/src/providers/google/handleCreateVideoWebhook.ts:58",
+   "fromBase64 packages/utils/src/client/imageThumbhash.ts:8",
+   "fromBase64 src/features/PageEditor/collab/provider.ts:83"
+  ],
+  [
+   "getStringField src/features/ChatInput/InputEditor/inputCompletionError.ts:10",
+   "pickString packages/agent-signal/src/source/scopeKey.ts:71",
+   "readString packages/agent-tracing/src/viewer/agentSignal.ts:101",
+   "readStringField apps/server/src/services/agentSignal/observability/projector.ts:16"
+  ],
+  [
+   "guardCtx apps/server/src/routers/lambda/agentTrace.ts:16",
+   "guardCtx apps/server/src/routers/lambda/message.ts:60",
+   "guardCtx apps/server/src/routers/lambda/topic/procedures.ts:19",
+   "topicGuardCtx apps/server/src/routers/lambda/work.ts:46"
+  ],
+  [
+   "isAbsoluteUrl apps/server/src/services/desktopRelease/index.ts:45",
+   "isRemoteUrl packages/model-runtime/src/core/contextBuilders/inlineImageBudget.ts:185",
+   "isRemoteUrl packages/model-runtime/src/utils/referenceImageCache.ts:118",
+   "isWebUrl src/features/EntityLink/Render/LinkChip.tsx:49"
+  ],
+  [
+   "isNonEmpty apps/cli/scripts/bench/ccGatewayLatency/ccTrace.ts:84",
+   "isNonEmptyString packages/agent-runtime/src/utils/object.ts:36",
+   "isNonEmptyString packages/model-runtime/src/utils/object.ts:36",
+   "isNonEmptyString packages/utils/src/object.ts:36"
+  ],
+  [
+   "isPromise apps/server/src/modules/ModelRuntime/userEndpointGuard.ts:310",
+   "isPromiseLike apps/server/src/services/deviceGateway/managedDeviceWake.ts:170",
+   "isThenable apps/server/src/services/conversationWake/aggregator.ts:38",
+   "isThenable packages/database/src/core/queryTiming.ts:19"
+  ],
+  [
+   "isSameFavorite packages/types/src/favoriteModel.ts:25",
+   "isSameModel packages/agent-runtime/src/executors/compressContext.ts:45",
+   "isSameModel packages/agent-runtime/src/utils/coldCacheCompression.ts:27",
+   "isSameModel src/features/ServiceModel/serviceModelState.ts:55"
+  ],
+  [
+   "normalize src/features/Acceptance/Viewer/Review/proposal.ts:28",
+   "normalizeText packages/builtin-tool-lobe-agent/src/PlanRuntime/index.ts:89",
+   "toNormalizedContent apps/server/src/services/agentSignal/policies/analyzeIntent/context/messageContextRenderer.ts:29",
+   "withErrorType apps/server/src/services/verify/verifierError.ts:17"
+  ],
+  [
+   "normalizeAudioTokensPerSecond packages/token-estimator/src/audio.ts:25",
+   "positive apps/server/src/services/agentSignal/persistence/retention.ts:23",
+   "positive packages/builtin-tool-image-generation/src/client/components/aspectRatio.ts:13",
+   "readPositiveNumber apps/server/src/modules/AgentRuntime/resolveToolTimeout.ts:25"
+  ],
+  [
+   "normalizeString packages/builtin-tools/src/codex/collabToolUtils.ts:27",
+   "normalizeString packages/builtin-tools/src/codex/mcpToolUtils.ts:44",
+   "normalizeString packages/builtin-tools/src/codex/webSearchUtils.ts:48",
+   "text apps/server/src/services/bot/platforms/replyStyle.ts:96"
+  ],
+  [
+   "ownBuffer apps/desktop/src/main/modules/streaming/host/annexB.ts:22",
+   "toArrayBuffer packages/agent-address-linq/src/api.ts:326",
+   "toArrayBuffer packages/secret-channel/src/asc/hpke.ts:37",
+   "toArrayBuffer packages/secret-channel/src/persistedRecipient.ts:33"
+  ],
+  [
+   "parseContent apps/server/src/services/agentSignal/services/selfIteration/finalStateExtractor.ts:34",
+   "parseJsonString packages/shared-tool-ui/src/AskUserQuestion/normalize.ts:5",
+   "parseMaybeJSON packages/database/src/models/work/toolResultParsing.ts:22",
+   "parseOutput packages/model-runtime/src/core/decision/emulate.ts:109"
+  ],
+  [
+   "pathOnly src/libs/next/shareRoutes.ts:5",
+   "pathOnly src/libs/next/workbenchRoutes.ts:5",
+   "stripQueryAndHash packages/canvas/src/project/path.ts:46",
+   "stripUrlSuffix src/features/FileViewer/fileType.ts:9"
+  ],
+  [
+   "stringify packages/heterogeneous-agents/src/adapters/codex/appServer/adapter.ts:89",
+   "stringifyUnknown packages/heterogeneous-agents/src/adapters/amp/adapter.ts:37",
+   "stringifyUnknown packages/heterogeneous-agents/src/adapters/codex/adapter.ts:131",
+   "stringifyUnknown packages/heterogeneous-agents/src/adapters/grokBuild/adapter.ts:87"
+  ],
+  [
+   "timeOf src/features/LibraryModal/AssignKnowledgeBase/filterPickerItems.ts:34",
+   "timestamp src/features/Electron/titlebar/TrayMenu/resolveSnapshot.ts:22",
+   "toTime src/features/AgentTasks/AgentTaskList/listViewOptions.ts:459",
+   "toTime src/features/AgentTasks/features/taskCardListDisplay.ts:5"
+  ],
+  [
+   "toBase64 apps/server/src/services/pageCollab/roomClient.ts:37",
+   "toBase64 packages/device-control/src/agentBrowser.ts:218",
+   "toBase64 packages/utils/src/client/imageThumbhash.ts:6",
+   "toBase64 src/features/PageEditor/collab/provider.ts:75"
+  ],
+  [
+   "AGENT_CHAT_URL packages/const/src/url.ts:66",
+   "getProjectAgentPath src/features/Projects/Layout/navigation.ts:1",
+   "resolveCreatedAgentPath src/features/AgentIdentityModal/createDevice.ts:89"
+  ],
+  [
+   "appendEvent packages/model-runtime/src/core/openaiCompatible/providerDiagnostics.ts:58",
+   "appendEvent packages/model-runtime/src/core/protocols/anthropicMessages/diagnostics.ts:45",
+   "appendProviderResponseEvent packages/model-runtime/src/core/providerDiagnostics.ts:112"
+  ],
+  [
+   "applyTaskDirectorySelection packages/types/src/task/execution.ts:137",
+   "applyTaskReposSelection packages/types/src/task/execution.ts:113",
+   "clearTaskDirectorySelection packages/types/src/task/execution.ts:186"
+  ],
+  [
+   "asArray packages/builtin-tool-memory/src/client/components/memoryArgs.ts:34",
+   "asArray packages/canvas-runtime/src/views/shared.tsx:33",
+   "list packages/device-control/src/agentCredentials/pathGuard.ts:108"
+  ],
+  [
+   "asRecord apps/cli/src/utils/HeteroTraceRecorder.ts:35",
+   "asRecord src/store/chat/slices/agentRun/actions/transports/hetero/heterogeneousAgentExecutor.ts:183",
+   "getShellHandle src/features/MobileShell/PageLayout.tsx:24"
+  ],
+  [
+   "attachmentType packages/chat-adapter-imessage/src/adapter.ts:58",
+   "inferAttachmentType apps/cli/src/commands/botMessage.ts:26",
+   "inferAttachmentTypeFromMime apps/server/src/services/agentRuntime/CompletionLifecycle/messageContent.ts:23"
+  ],
+  [
+   "baseDeviceName packages/utils/src/deviceLabel.ts:12",
+   "deviceLabel apps/cli/src/commands/agent/connect.ts:125",
+   "deviceLabel src/features/ConnectAgent/DeviceSwitch.tsx:21"
+  ],
+  [
+   "baseName src/features/HeteroSessionImport/utils.ts:24",
+   "basename apps/server/src/services/canvas/storage.ts:57",
+   "basename packages/secret-channel/src/executor/target.ts:5"
+  ],
+  [
+   "boundedNumber packages/connector-data/src/twitter/parser.ts:25",
+   "nonNegativeNumber packages/openapi/src/services/heterogeneous-direct.stream.ts:64",
+   "toProviderReportedCost packages/model-runtime/src/core/openaiCompatible/decide/index.ts:47"
+  ],
+  [
+   "canManageWorkspaceScm apps/server/src/services/scm/scope.ts:14",
+   "canWorkspaceRoleBeTaskAssignee packages/const/src/rbac.ts:660",
+   "isDeciderRole apps/server/src/routers/lambda/_helpers/acceptanceWriteScope.ts:15"
+  ],
+  [
+   "canonical packages/utils/src/stableJsonDigest.ts:2",
+   "canonicalize packages/agent-runtime/src/utils/toolCallRepeatGuard.ts:32",
+   "canonicalizeResolutionPayload src/store/chat/slices/agentRun/actions/entries/conversationControl.ts:59"
+  ],
+  [
+   "canonicalJson apps/desktop/scripts/buildCliOta.mjs:35",
+   "canonicalJson apps/desktop/scripts/buildRendererManifest.mjs:22",
+   "canonicalJson apps/desktop/shell/core-loader.js:12"
+  ],
+  [
+   "clean apps/server/src/services/inboundWebhook/kinds/generic/service.ts:53",
+   "normalizeCreditText packages/heterogeneous-agents/src/adapters/codex/quotaSampler.ts:149",
+   "normalizeWorkspaceId packages/database/src/utils/workspace.ts:136"
+  ],
+  [
+   "cleanObj packages/web-crawler/src/utils/htmlToMarkdown.ts:13",
+   "dropNullFields packages/memory-user-memory/src/schemas/common.ts:47",
+   "omitNullKeyVaultValues packages/database/src/models/aiProvider.ts:24"
+  ],
+  [
+   "containsPath packages/device-control/src/claudeCodeMemory.ts:142",
+   "isWithin apps/cli/src/skillSync/package.ts:55",
+   "isWithin packages/device-control/src/workspace.ts:381"
+  ],
+  [
+   "count src/features/LobeBench/overviewResults.ts:7",
+   "toFiniteNumber packages/heterogeneous-agents/src/adapters/kimiCode/usage.ts:38",
+   "tokenCount packages/heterogeneous-agents/src/adapters/antigravity/adapter.ts:9"
+  ],
+  [
+   "dedupe apps/server/src/services/file/resolveAttachments.ts:44",
+   "unique packages/builtin-tool-creds/src/injectResult.ts:44",
+   "unique src/features/AgentGoals/ProcessControl/goalResultState.ts:544"
+  ],
+  [
+   "deserializeParts packages/agent-runtime/src/utils/multimodalContent.ts:14",
+   "deserializeParts packages/context-engine/src/processors/MessageContent.ts:100",
+   "deserializeParts packages/utils/src/multimodalContent.ts:14"
+  ],
+  [
+   "editDistance packages/types/src/task/label.ts:81",
+   "levenshtein packages/canvas/src/validate/html.ts:45",
+   "levenshteinDistance packages/eval-rubric/src/matchers/levenshtein.ts:22"
+  ],
+  [
+   "encodeAttribute apps/cli/src/commands/slide/pictures.ts:30",
+   "escapeAttribute src/features/MCPApp/utils.ts:83",
+   "escapeHtmlAttribute src/components/HtmlPreview/applyBaseUrl.ts:3"
+  ],
+  [
+   "fallbackFilename apps/server/src/services/bot/platforms/feishu/sendAttachments.ts:34",
+   "fallbackFilename apps/server/src/services/bot/platforms/slack/sendAttachments.ts:10",
+   "fallbackFilename apps/server/src/services/bot/platforms/telegram/sendAttachments.ts:32"
+  ],
+  [
+   "fmtTokens packages/agent-tracing/src/cli/ctx-lint.ts:18",
+   "fmtTokens packages/agent-tracing/src/cli/tool-quality.ts:22",
+   "fmtTokens packages/agent-tracing/src/viewer/contextMap.ts:30"
+  ],
+  [
+   "formatElapsed packages/builtin-tool-task/src/client/Render/CreateGoal/index.tsx:27",
+   "formatRemaining packages/shared-tool-ui/src/AskUserQuestion/draft.ts:152",
+   "formatVoiceDuration src/features/ChatInput/VoiceMessage/mediaRecorder.ts:66"
+  ],
+  [
+   "getAssetUrl packages/builtin-tool-video-generation/src/ExecutionRuntime/index.ts:171",
+   "getAssetUrl packages/builtin-tool-video-generation/src/client/Render/GenerateVideo.tsx:100",
+   "getAssetUrl packages/builtin-tool-video-generation/src/client/Render/GetVideoGenerationStatus.tsx:19"
+  ],
+  [
+   "getNodeText src/features/Conversation/Markdown/plugins/FileLink/rehypePlugin.ts:8",
+   "getNodeText src/features/Conversation/Markdown/plugins/LocalFileLink/rehypePlugin.ts:5",
+   "getNodeText src/features/EntityLink/rehypePlugin.ts:6"
+  ],
+  [
+   "getPayloadString apps/server/src/services/agentSignal/services/receiptService.ts:265",
+   "optionalStringFromRecord packages/builtin-tools/src/workRegistration.ts:106",
+   "stringField apps/server/src/services/workRegistration/shellWorkRegistration.ts:82"
+  ],
+  [
+   "getPostgresErrorField apps/server/src/routers/lambda/agentLabel.ts:28",
+   "getPostgresErrorField apps/server/src/routers/lambda/sandboxStorage/constraintErrors.ts:15",
+   "getPostgresErrorField apps/server/src/routers/lambda/taskLabel.ts:30"
+  ],
+  [
+   "getSessionStorageKey src/routes/(main)/(create)/image/features/GenerationFeed/GenerationItem/ElapsedTime.tsx:11",
+   "getSessionStorageKey src/routes/(main)/(create)/music/features/GenerationFeed/MusicLoadingItem.tsx:16",
+   "getSessionStorageKey src/routes/(main)/(create)/video/features/GenerationFeed/VideoLoadingItem.tsx:13"
+  ],
+  [
+   "getStringArray apps/server/src/services/agentSignal/services/selfIteration/projection.ts:211",
+   "getStringArray apps/server/src/services/agentSignal/services/selfIteration/review/server.ts:82",
+   "normalizeStringArray packages/builtin-tool-lobe-agent/src/media.ts:64"
+  ],
+  [
+   "handleError apps/server/src/services/toolExecution/serverRuntimes/agentBuilder.ts:43",
+   "handleError apps/server/src/services/toolExecution/serverRuntimes/agentManagement.ts:51",
+   "handleError apps/server/src/services/toolExecution/serverRuntimes/groupAgentBuilder.ts:71"
+  ],
+  [
+   "headColumn src/components/Skeleton/Settings/tabs/APIKey.tsx:13",
+   "headColumn src/components/Skeleton/Settings/tabs/Trash.tsx:15",
+   "headColumn src/features/Automations/Skeleton.tsx:12"
+  ],
+  [
+   "isAbort src/features/Marketplace/Skills/useSkillAgents.ts:27",
+   "isAbort src/features/Projects/Workspace/useProjectComposer.ts:84",
+   "isAbortError src/features/AgentDriver/switchPlan.ts:188"
+  ],
+  [
+   "isAccessDenialError src/store/resourcePermission/action.ts:34",
+   "isPermanentMintFailure apps/cli/src/utils/agentStreamTransport.ts:466",
+   "isTerminalReadError src/store/verify/action.ts:101"
+  ],
+  [
+   "isBinaryBuffer apps/cli/src/device/remoteFsOps.ts:192",
+   "looksBinary packages/context-engine/src/utils/mimeType.ts:60",
+   "looksBinary packages/utils/src/mimeType.ts:67"
+  ],
+  [
+   "isClaudeCodeReasoningEffort packages/types/src/agent/heteroSelectorCapabilities.ts:152",
+   "isCopilotReasoningEffort packages/types/src/agent/heteroSelectorCapabilities.ts:173",
+   "isQoderReasoningEffort packages/types/src/agent/heteroSelectorCapabilities.ts:170"
+  ],
+  [
+   "isDocumentUnavailableError src/features/PageEditor/isDocumentUnavailableError.ts:9",
+   "isGone src/store/documentComment/privateAction.ts:32",
+   "isPermanentPermissionError src/features/WorkingDirectory/sources/managedDeviceActivity.ts:52"
+  ],
+  [
+   "isHighSurrogate packages/device-control/src/browserCodeEditor.ts:223",
+   "isHighSurrogate packages/model-runtime/src/providers/deepseek/sanitizePayload.ts:8",
+   "isHighSurrogate src/features/PageEditor/DocumentComments/anchor/textAnchor.ts:131"
+  ],
+  [
+   "isLowSurrogate packages/device-control/src/browserCodeEditor.ts:224",
+   "isLowSurrogate packages/model-runtime/src/providers/deepseek/sanitizePayload.ts:11",
+   "isLowSurrogate src/features/PageEditor/DocumentComments/anchor/textAnchor.ts:132"
+  ],
+  [
+   "isMemoryLayer apps/server/src/services/agentSignal/services/receiptService.ts:274",
+   "isMemoryLayer apps/server/src/services/agentSignal/services/selfIteration/completion/buildSelfIterationReceipts.ts:81",
+   "isMemoryLayer apps/server/src/services/agentSignal/store/adapters/redis/receiptStore.ts:30"
+  ],
+  [
+   "isPlainRecord packages/agent-runtime/src/utils/object.ts:23",
+   "isPlainRecord packages/model-runtime/src/utils/object.ts:23",
+   "isPlainRecord packages/utils/src/object.ts:23"
+  ],
+  [
+   "isSameLayout src/features/Dashboard/utils/layout.ts:138",
+   "sameRect apps/server/src/services/artboard/layout.ts:29",
+   "sameRect src/features/Artboard/model.ts:139"
+  ],
+  [
+   "isTerminal apps/server/src/services/taskLifecycle/index.ts:88",
+   "isTerminal apps/server/src/services/taskRunner/heartbeatTick.ts:16",
+   "isTerminal apps/server/src/services/taskRunner/scheduleTick.ts:18"
+  ],
+  [
+   "isTerminal packages/openapi/src/services/generation.service.ts:30",
+   "isTerminalStatus packages/builtin-tool-image-generation/src/client/components/useGenerationStatus.ts:17",
+   "isTerminalStatus packages/builtin-tool-video-generation/src/client/Render/GenerateVideo.tsx:98"
+  ],
+  [
+   "isWithinPathPrefixes packages/builtin-tool-local-system/src/interventionAudit.ts:19",
+   "matchesPrefix apps/auth/workers/app.ts:26",
+   "matchesPrefix apps/desktop/src/main/const/protocol.ts:27"
+  ],
+  [
+   "joinFontStack src/features/Settings/appearance/features/Font/fontStack.ts:16",
+   "joinList src/features/LobeBench/CaseEditor.tsx:55",
+   "joinList src/features/LobeBench/Environments/index.tsx:68"
+  ],
+  [
+   "knowledgeBaseListKey src/store/library/slices/crud/projection.ts:24",
+   "toEnvironmentPool src/store/sandbox/projection.ts:58",
+   "trashSideKey src/store/trash/projection.ts:25"
+  ],
+  [
+   "latestCompressionId apps/server/src/modules/Mecha/ContextEngineering/providers/sandboxContext.ts:69",
+   "latestCompressionId packages/context-engine/src/providers/AgentDocumentInjector/indexSnapshot.ts:353",
+   "latestCompressionId packages/context-engine/src/providers/SkillIndexSnapshot.ts:353"
+  ],
+  [
+   "magenta packages/agent-tracing/src/viewer/agentSignal.ts:9",
+   "magenta packages/agent-tracing/src/viewer/index.ts:76",
+   "magenta packages/llm-generation-tracing/src/viewer/index.ts:10"
+  ],
+  [
+   "matchesExactApiSet packages/builtin-tool-agent-documents/src/resolveRestrictedManifest.ts:7",
+   "matchesExactApiSet packages/builtin-tool-creds/src/resolveRestrictedManifest.ts:15",
+   "matchesExactApiSet packages/builtin-tool-memory/src/resolveRestrictedManifest.ts:9"
+  ],
+  [
+   "normalizeDeepSeekAnthropicBaseURL packages/model-runtime/src/providers/deepseek/index.ts:37",
+   "normalizeMiniMaxAnthropicBaseURL packages/model-runtime/src/providers/minimax/index.ts:75",
+   "normalizeMoonshotAnthropicBaseURL packages/model-runtime/src/providers/moonshot/index.ts:53"
+  ],
+  [
+   "normalizeDisplayPath src/features/ChatInput/ControlBar/worktreeHelpers.ts:6",
+   "normalizeWatchedPath plugins/vite/watchOptions.ts:45",
+   "slashed packages/builtin-tools/src/operationArtifacts/editedFiles.ts:115"
+  ],
+  [
+   "normalizeRedirectUris packages/utils/src/oauthApp.ts:63",
+   "normalizeUserMemorySearchQueries packages/database/src/models/userMemory/query/utils.ts:1",
+   "uniqueTrimmed apps/server/src/services/liveSurface/validation.ts:69"
+  ],
+  [
+   "oneLine apps/server/src/services/goal/batchPlanSkill.ts:26",
+   "oneLine packages/prompts/src/prompts/task/goalMarks.ts:21",
+   "previewLine packages/llm-generation-tracing/src/viewer/index.ts:24"
+  ],
+  [
+   "parseAggregateTimestamp packages/database/src/models/agentSignal/botRetro.ts:24",
+   "parseAggregateTimestamp packages/database/src/models/agentSignal/nightlyReview.ts:36",
+   "parseAggregateTimestamp packages/database/src/models/agentSignal/reviewContext.ts:21"
+  ],
+  [
+   "parseErrorBody apps/cli/src/commands/generate/textError.ts:19",
+   "parseFrame packages/model-runtime/src/providers/doubaospeech/createSpeech.ts:256",
+   "parseReceiptMetadata apps/server/src/services/agentSignal/store/adapters/redis/receiptStore.ts:76"
+  ],
+  [
+   "parseIntOption packages/shared-tool-ui/src/utils/deviceCommand.ts:236",
+   "parseNumber packages/env/src/redis.ts:5",
+   "parseOptionalThreadId apps/server/src/services/bot/platforms/telegram/threadId.ts:93"
+  ],
+  [
+   "parseMinorVersion packages/model-runtime/src/providers/google/modelId.ts:133",
+   "parseMinorVersion packages/model-runtime/src/providers/openai/modelId.ts:106",
+   "parseMinorVersion packages/model-runtime/src/providers/zhipu/modelId.ts:9"
+  ],
+  [
+   "promptBlocks packages/heterogeneous-agents/src/adapters/grokBuild/session.ts:59",
+   "toBlocks packages/heterogeneous-agents/src/spawn/input/buildAgentInput.ts:34",
+   "toBlocks packages/heterogeneous-agents/src/spawn/lobeHubCliPlugin.ts:49"
+  ],
+  [
+   "renderTextLink apps/server/src/services/bot/platforms/dingtalk/sendAttachments.ts:11",
+   "renderTextLink apps/server/src/services/bot/platforms/line/sendAttachments.ts:20",
+   "renderTextLink apps/server/src/services/bot/platforms/qq/sendAttachments.ts:32"
+  ],
+  [
+   "resolveSignalOutcome apps/server/src/services/agentSignal/observability/projector.ts:26",
+   "resolveSignalOutcome apps/server/src/services/agentSignal/observability/store.ts:36",
+   "slotName packages/style-equivalence/src/review/declarations.ts:194"
+  ],
+  [
+   "roundCost apps/server/src/services/agentEvalRun/aggregate.ts:3",
+   "roundCost apps/server/src/services/agentEvalRun/utils.ts:15",
+   "toMetricScale packages/types/src/metric.ts:32"
+  ],
+  [
+   "safeScmUrl src/features/Conversation/Markdown/plugins/ScmEvent/parseScmEvent.ts:47",
+   "safeWebUrl apps/cli/src/commands/acceptance/utils/values.ts:19",
+   "safeWebUrl src/features/Acceptance/Report/ReportViewer.tsx:830"
+  ],
+  [
+   "seeOther apps/server/src/routeHandlers/oidc/app-sign-in/[uid]/route.ts:19",
+   "seeOther apps/server/src/routeHandlers/oidc/app-sign-in/[uid]/switch-account/route.ts:20",
+   "seeOther apps/server/src/services/oidc/webSessionSignIn.ts:14"
+  ],
+  [
+   "stringifyUnknown packages/shared-tool-ui/src/Render/GitHub/utils.ts:99",
+   "stringifyUnknown packages/shared-tool-ui/src/Render/Linear/utils.ts:118",
+   "stringifyValue packages/builtin-tools/src/codex/mcpToolUtils.ts:220"
+  ],
+  [
+   "stripOuterShellQuotes packages/builtin-tools/src/codex/commandExecutionUtils.ts:15",
+   "stripOuterShellQuotes packages/shared-tool-ui/src/utils/runCommand.ts:4",
+   "stripOuterShellQuotes src/store/tool/slices/builtin/executors/worktreeDetection.ts:498"
+  ],
+  [
+   "stripProtocol packages/builtin-tool-browser/src/client/Inspector/Browser.tsx:84",
+   "stripProtocol packages/builtin-tool-claude-code/src/client/Inspector/BrowserMcp.tsx:91",
+   "stripProtocol packages/builtin-tool-claude-code/src/client/Inspector/WebFetch.tsx:46"
+  ],
+  [
+   "stripQuotes src/store/tool/slices/builtin/executors/worktreeDetection.ts:95",
+   "unquoteShellWord src/features/Conversation/Messages/AssistantGroup/Tool/Inspector/shellCommand/readableShellCommand.ts:85",
+   "unquoted src/features/Conversation/Messages/AssistantGroup/Tool/Inspector/shellCommand/scriptStep.ts:111"
+  ],
+  [
+   "toEpochMs apps/server/src/modules/Mecha/ContextEngineering/providers/sandboxContext.ts:59",
+   "toEpochMs packages/context-engine/src/providers/AgentDocumentInjector/indexSnapshot.ts:307",
+   "toEpochMs packages/context-engine/src/providers/SkillIndexSnapshot.ts:310"
+  ],
+  [
+   "toEpochMs src/features/Conversation/Messages/AssistantGroup/components/groupChain.ts:50",
+   "toEpochMs src/features/Conversation/store/slices/data/selectors.ts:79",
+   "toTime packages/context-engine/src/providers/AgentDocumentInjector/shared.ts:78"
+  ],
+  [
+   "toTaskStatus src/features/AgentTasks/AgentTaskDetail/TaskParentBar.tsx:28",
+   "toTaskStatus src/features/AgentTasks/AgentTaskDetail/TaskSubtasks.tsx:63",
+   "toTaskStatus src/features/AgentTasks/features/TaskSubtaskProgressTag.tsx:23"
+  ],
+  [
+   "toTaskStatus src/features/AgentTasks/ScheduledTaskTable/ScheduledTaskRow.tsx:56",
+   "toTaskStatus src/features/AgentTasks/features/AgentTaskItem.tsx:50",
+   "toTaskStatus src/features/Conversation/WorkingSidebar/WorksSection/WorkVersionHistoryCard.tsx:31"
+  ],
+  [
+   "tomlString packages/heterogeneous-agents/src/adapters/codex/runtime.ts:141",
+   "tomlString packages/heterogeneous-agents/src/adapters/grokBuild/runtime.ts:34",
+   "tomlString packages/heterogeneous-agents/src/adapters/trae/runtime.ts:65"
+  ],
+  [
+   "trimTrailing packages/model-runtime/src/providers/doubaospeech/createSpeech.ts:78",
+   "trimTrailing packages/model-runtime/src/providers/elevenlabs/createSpeech.ts:132",
+   "trimTrailing packages/model-runtime/src/providers/fishaudio/createSpeech.ts:94"
+  ],
+  [
+   "acceptanceOrigin src/features/Acceptance/origin.ts:15",
+   "integrationInstallOrigin src/utils/integrationInstallOrigin.ts:4"
+  ],
+  [
+   "agentShareDocumentAccessScope packages/types/src/document/access.ts:23",
+   "agentShareWorkAccessScope packages/types/src/work.ts:111"
+  ],
+  [
+   "asJson apps/server/src/services/toolExecution/serverRuntimes/agentEmail.ts:162",
+   "json packages/openapi/src/mcp/server.ts:54"
+  ],
+  [
+   "asNonEmpty packages/heterogeneous-agents/src/adapters/claudeCode/quotaSampler.ts:195",
+   "asNonEmpty packages/heterogeneous-agents/src/adapters/kimiCode/quotaSampler.ts:72"
+  ],
+  [
+   "association apps/server/src/services/scm/github/normalize.ts:45",
+   "normalizeAssociation apps/server/src/services/scm/github/app.ts:337"
+  ],
+  [
+   "base64Url packages/sdk/src/auth.ts:59",
+   "toBase64Url packages/secret-channel/src/asc/encoding.ts:11"
+  ],
+  [
+   "basename src/features/Conversation/Messages/AssistantGroup/Tool/Inspector/extractToolKeyword.ts:16",
+   "basename src/features/Conversation/Messages/AssistantGroup/Tool/Inspector/shellCommand/describeShellCommandTitle.ts:16"
+  ],
+  [
+   "boundedInteger apps/server/src/router-hono/workflows/agent-signal/workflows/nightlyReview.ts:49",
+   "boundedInteger apps/server/src/router-hono/workflows/topic-auto-summary/dispatch.ts:20"
+  ],
+  [
+   "boundedString packages/connector-data/src/notion/parser.ts:15",
+   "boundedString packages/connector-data/src/twitter/parser.ts:19"
+  ],
+  [
+   "briefIcon apps/cli/src/commands/task/helpers.ts:40",
+   "briefIcon packages/prompts/src/prompts/task/index.ts:693"
+  ],
+  [
+   "buildAccountKey scripts/clerk-to-betterauth/verify.ts:84",
+   "buildAccountKey scripts/nextauth-to-betterauth/verify.ts:22"
+  ],
+  [
+   "buildError apps/server/src/services/toolExecution/serverRuntimes/groupManagement.ts:36",
+   "buildError apps/server/src/services/toolExecution/serverRuntimes/lobeAgent.ts:92"
+  ],
+  [
+   "buildEvent apps/server/src/services/heterogeneousAgent/HeterogeneousPersistenceHandler/eventBranchesTestUtils.ts:222",
+   "buildEvent apps/server/src/services/heterogeneousAgent/HeterogeneousPersistenceHandler/testUtils.ts:240"
+  ],
+  [
+   "buildInferenceId packages/model-runtime/src/providers/hunyuan/createVideo.ts:44",
+   "buildInferenceId packages/model-runtime/src/providers/minimax/createVideo.ts:64"
+  ],
+  [
+   "buildPageMeta apps/share/app/lib/seo.ts:44",
+   "buildPageMeta apps/workbench/app/lib/seo.ts:32"
+  ],
+  [
+   "buildThinkingBlock packages/model-runtime/src/providers/deepseek/chatPayload.ts:23",
+   "buildThinkingBlock packages/model-runtime/src/providers/minimax/index.ts:99"
+  ],
+  [
+   "buildThinkingBlock packages/model-runtime/src/providers/kimiCodingPlan/index.ts:35",
+   "buildThinkingBlock packages/model-runtime/src/providers/moonshot/index.ts:86"
+  ],
+  [
+   "byteLength apps/server/src/services/queue/impls/qstash.ts:42",
+   "sizeOf src/features/HeteroSessionImport/chunkPayload.ts:13"
+  ],
+  [
+   "bytesEqual packages/secret-channel/src/asc/encoding.ts:76",
+   "sameBytes apps/server/src/services/pageCollab/fork.ts:56"
+  ],
+  [
+   "canAutoLoadMore src/features/SkillStore/SkillList/MCP/utils.ts:27",
+   "canAutoLoadMore src/routes/(main)/memory/features/loadMoreFooterState.ts:29"
+  ],
+  [
+   "canDismissRejectModal src/features/Acceptance/Viewer/Review/rejectModalShell.ts:120",
+   "shouldRenderTaskAgentPanelToggle src/features/AgentTasks/AgentTaskList/taskAgentPanelToggle.ts:5"
+  ],
+  [
+   "canImportCandidate src/features/Marketplace/Skills/github/useGithubSkillImport.ts:27",
+   "canImportCandidate src/features/SkillStore/SkillImportModal/githubSkillSelection.ts:3"
+  ],
+  [
+   "canonical apps/server/src/services/aiAgent/steerQueue/inject.ts:28",
+   "sortedJson packages/style-equivalence/src/plan/placement.ts:283"
+  ],
+  [
+   "canonical apps/server/src/services/pageCollab/persist.ts:23",
+   "canonicalizeForCacheKey packages/device-mcp/src/sessionGuards.ts:15"
+  ],
+  [
+   "childrenOf src/features/AgentTasks/AgentTaskDetail/commentRenderSource.ts:20",
+   "getChildren src/libs/editor/normalizeDiffNodes.ts:21"
+  ],
+  [
+   "chunk scripts/clerk-to-betterauth/index.ts:20",
+   "chunk scripts/nextauth-to-betterauth/index.ts:16"
+  ],
+  [
+   "clamp apps/server/src/modules/AgentRuntime/resolveToolTimeout.ts:22",
+   "clampTimeout apps/server/src/modules/AgentRuntime/dispatchClientTool.ts:42"
+  ],
+  [
+   "clampInteger packages/builtin-tool-image-generation/src/ExecutionRuntime/index.ts:71",
+   "clampInteger packages/builtin-tool-video-generation/src/ExecutionRuntime/index.ts:62"
+  ],
+  [
+   "clampPercent src/features/ChatInput/ControlBar/HeteroControlBar/QuotaMenu/QuotaAccountManagerModal.tsx:107",
+   "clampPercent src/features/ChatInput/ControlBar/HeteroControlBar/QuotaMenu/QuotaMenu.tsx:107"
+  ],
+  [
+   "coerceDate packages/database/src/models/userMemory/model/utils.ts:6",
+   "coerceDate packages/database/src/models/userMemory/query/utils.ts:48"
+  ],
+  [
+   "combineKeys packages/const/src/desktopGlobalShortcuts.ts:5",
+   "combineKeys packages/const/src/hotkeys.ts:5"
+  ],
+  [
+   "commonPrefixLength src/features/PageEditor/DocumentComments/anchor/textAnchor.ts:266",
+   "sharedPrefix packages/style-equivalence/src/mutation/operators.ts:62"
+  ],
+  [
+   "compactId packages/builtin-tool-image-generation/src/client/Inspector/index.tsx:60",
+   "compactId packages/builtin-tool-video-generation/src/client/Inspector/index.tsx:58"
+  ],
+  [
+   "compactString packages/local-file-shell/src/git/info.ts:111",
+   "pickMeaningful src/features/Electron/titlebar/TabBar/resolveRouteMeta.ts:59"
+  ],
+  [
+   "compare src/features/AgentGoals/NorthStarMetrics/northStar.ts:44",
+   "compareMetric apps/server/src/services/goal/decideNextMove.ts:196"
+  ],
+  [
+   "computeTokenJaccard packages/database/src/models/userMemory/query/scoring.ts:29",
+   "workflowSimilarity apps/server/src/services/agentSignal/services/skillCapture/workflow.ts:74"
+  ],
+  [
+   "copyToolState packages/heterogeneous-agents/src/mainAgentCoordinator/reducer.ts:41",
+   "copyToolState packages/heterogeneous-agents/src/subagentCoordinator/reducer.ts:37"
+  ],
+  [
+   "count packages/alint/report.ts:127",
+   "plural packages/eval-rubric/src/matchers/ruleChecklist.ts:145"
+  ],
+  [
+   "countLines packages/builtin-tool-notebook/src/ExecutionRuntime/index.ts:107",
+   "countLines packages/prompts/src/textWindow/index.ts:91"
+  ],
+  [
+   "createConversationParentMissingError apps/server/src/modules/AgentRuntime/messagePersistErrors.ts:75",
+   "createConversationParentMissingError packages/agent-runtime/src/executors/callLlm.ts:245"
+  ],
+  [
+   "createMediaFileRef packages/const/src/mediaRef.ts:24",
+   "createMediaFileRef packages/context-engine/src/const/mediaRef.ts:24"
+  ],
+  [
+   "createMediaLocalRef packages/const/src/mediaRef.ts:9",
+   "createMediaLocalRef packages/context-engine/src/const/mediaRef.ts:9"
+  ],
+  [
+   "createMediaMessageRef packages/const/src/mediaRef.ts:22",
+   "createMediaMessageRef packages/context-engine/src/const/mediaRef.ts:22"
+  ],
+  [
+   "currentDbChatKey src/store/chat/slices/message/selectors/dbMessage.ts:33",
+   "currentDisplayChatKey src/store/chat/slices/message/selectors/displayMessage.ts:29"
+  ],
+  [
+   "currentView src/store/chat/slices/portal/selectors.ts:18",
+   "getCurrentView src/store/chat/slices/portal/selectors/thread.ts:7"
+  ],
+  [
+   "dateSegment apps/server/src/modules/LLMGenerationTracing/S3TracingStore.ts:25",
+   "toUtcDay apps/server/src/services/agentSignal/budget.ts:40"
+  ],
+  [
+   "decode apps/server/src/router-hono/lifecycle/metrics/routeLabel.ts:91",
+   "decodePathSegment packages/connector-data/src/confluence/client.ts:26"
+  ],
+  [
+   "decodeBase64 src/features/ChatTerminal/deviceTerminal.ts:49",
+   "decodeBase64 src/features/MCPApp/utils.ts:13"
+  ],
+  [
+   "decodeBase64Header packages/model-runtime/src/utils/imageMimeType.ts:24",
+   "decodeBase64Header packages/utils/src/imageMimeType.ts:24"
+  ],
+  [
+   "defaultMimeForType apps/server/src/services/bot/platforms/line/client.ts:52",
+   "defaultMimeForType packages/chat-adapter-line/src/adapter.ts:83"
+  ],
+  [
+   "defaultNameForType apps/server/src/services/bot/platforms/line/client.ts:69",
+   "defaultNameForType packages/chat-adapter-line/src/adapter.ts:100"
+  ],
+  [
+   "deliveryScopeOf apps/server/src/services/inboundWebhook/limits.ts:18",
+   "devicePrincipal packages/device-gateway-client/src/types.ts:554"
+  ],
+  [
+   "describeArtboard apps/server/src/services/artboard/view.ts:16",
+   "describeArtboardContent packages/builtin-tool-artboard/src/ExecutionRuntime/index.ts:32"
+  ],
+  [
+   "describeError apps/desktop/src/main/core/infrastructure/BackendProxyProtocolManager.ts:33",
+   "messageOf src/features/LobeBench/experimentLaunch.ts:276"
+  ],
+  [
+   "deviceKey src/features/WorkingDirectory/sources/managedDeviceActivity.ts:48",
+   "deviceMetricSeriesKey src/store/device/projection.ts:72"
+  ],
+  [
+   "digest apps/cli/src/skillSync/state.ts:25",
+   "hashArchiveContent apps/server/src/services/toolExecution/archiveToolResult.ts:89"
+  ],
+  [
+   "digest packages/agent-tracing/src/analysis/contextMap.ts:263",
+   "shortHash packages/types/src/worktreePath.ts:35"
+  ],
+  [
+   "digest packages/proto/src/server.ts:30",
+   "sha256 apps/desktop/src/main/modules/streaming/consent/unattendedViewers.ts:15"
+  ],
+  [
+   "docsFilePath apps/cli/src/commands/resourceUrl.ts:22",
+   "docsFilePath src/features/ResourceHome/paths.ts:66"
+  ],
+  [
+   "doesConfigSchemaRequireInput apps/server/src/services/connector/marketplaceInstall.ts:102",
+   "doesConfigSchemaRequireInput src/store/tool/slices/mcpStore/action.ts:54"
+  ],
+  [
+   "dragTransform src/features/ChatInput/InputEditor/ActionTag/skillDragData.ts:47",
+   "dragTransform src/features/ChatInput/InputEditor/workspaceFileDragData.ts:69"
+  ],
+  [
+   "editTime apps/server/src/services/taskRecommendation/providers/notion.ts:24",
+   "editTime apps/server/src/services/understanding/providers/notion.ts:10"
+  ],
+  [
+   "effectiveMockServices packages/database/src/repositories/agentEvalDatasetPackage/bindings.ts:22",
+   "environmentMockServices packages/database/src/repositories/agentEvalDatasetPackage/bindings.ts:14"
+  ],
+  [
+   "encodeBase64 src/features/ChatTerminal/deviceTerminal.ts:42",
+   "toBase64 apps/server/src/services/pageCollab/sandboxSync.ts:29"
+  ],
+  [
+   "encodeClaudeProjectDir packages/heterogeneous-agents/src/adapters/claudeCode/transcript/rebuild.ts:203",
+   "toClaudeCodeProjectKey packages/device-control/src/claudeCodeMemory.ts:51"
+  ],
+  [
+   "encodeCursor packages/database/src/models/acceptance.ts:54",
+   "encodeCursor packages/database/src/models/verifyRun.ts:47"
+  ],
+  [
+   "entryKey src/store/projectFile/projection.ts:52",
+   "favoriteModelKey packages/types/src/favoriteModel.ts:22"
+  ],
+  [
+   "errorCode apps/cli/src/skillSync/remote.ts:36",
+   "errorCode src/features/AgentOwnedSkillModal/PromoteContent.tsx:11"
+  ],
+  [
+   "errorMessage packages/heterogeneous-agents/src/builtinMcp/handTools.ts:402",
+   "errorMessage packages/heterogeneous-agents/src/builtinMcp/lobehubTools.ts:75"
+  ],
+  [
+   "errorOutput packages/builtin-tool-image-generation/src/ExecutionRuntime/index.ts:93",
+   "errorOutput packages/builtin-tool-video-generation/src/ExecutionRuntime/index.ts:81"
+  ],
+  [
+   "errorTypeOf apps/server/src/services/topicAutoSummary/failure.ts:72",
+   "readErrorType apps/server/src/routers/lambda/music/error.ts:23"
+  ],
+  [
+   "escapeXml apps/server/src/services/agentSignal/policies/analyzeIntent/context/messageContextRenderer.ts:15",
+   "escapeXml packages/prompts/src/prompts/search/xmlEscape.ts:5"
+  ],
+  [
+   "eventsOf packages/agent-mock/src/player/MockPlayer.ts:15",
+   "sourceEvents src/features/AgentMockDevtools/CaseTrigger.tsx:124"
+  ],
+  [
+   "exponent src/components/MaxTokenSlider.tsx:12",
+   "exponent src/features/ModelSwitchPanel/components/ControlsForm/ReasoningTokenSlider.tsx:10"
+  ],
+  [
+   "extensionOf packages/types/src/artboardFiles.ts:34",
+   "getCanvasFileExtension packages/canvas/src/project/path.ts:3"
+  ],
+  [
+   "extractChatId apps/server/src/services/bot/platforms/qq/client.ts:50",
+   "extractThreadTs apps/server/src/services/bot/platforms/slack/client.ts:46"
+  ],
+  [
+   "extractHttpsLinks scripts/cdnWorkflow/utils.ts:28",
+   "extractHttpsLinks scripts/docsWorkflow/utils.ts:50"
+  ],
+  [
+   "extractUrlAndDimensions src/routes/(main)/(create)/features/GenerationInput/useReferenceImageUpload.ts:48",
+   "extractUrlAndDimensions src/routes/(main)/(create)/image/features/ConfigPanel/hooks/useAutoDimensions.ts:11"
+  ],
+  [
+   "fileBasename packages/database/src/models/work/file.ts:39",
+   "getBasename packages/builtin-tools/src/fileEditScan/index.ts:965"
+  ],
+  [
+   "fileWorkResourceId packages/database/src/models/work/file.ts:30",
+   "linkWorkResourceId packages/database/src/models/work/agentWork.ts:71"
+  ],
+  [
+   "finalizeAttempt apps/server/src/services/agentSignal/policies/analyzeIntent/actions/skillManagement.ts:39",
+   "finalizeAttempt apps/server/src/services/agentSignal/policies/analyzeIntent/actions/userMemory.ts:87"
+  ],
+  [
+   "findActiveIndex src/features/PageEditor/TableOfContents/headings.ts:38",
+   "pickActiveAnchor src/features/AgentGoals/ProcessControl/resultAnchors.ts:49"
+  ],
+  [
+   "findNextPendingSource apps/server/src/services/agentSignal/store/adapters/redis/runtimeWaypointStore.ts:72",
+   "resolveRuntimeTrigger apps/server/src/services/agentSignal/runtime/AgentSignalRuntime.ts:65"
+  ],
+  [
+   "fingerprintSecret apps/server/src/services/heterogeneousAgent/outputSecrets.ts:24",
+   "hashWorkflowRunGuardStepName apps/server/src/workflows/runGuard/keys.ts:47"
+  ],
+  [
+   "firstLine src/features/AgentGoals/ProcessControl/goalResultState.ts:244",
+   "summaryOf src/features/AgentGoals/ProcessControl/ResultTrail.tsx:211"
+  ],
+  [
+   "firstString apps/cli/src/commands/acceptance/utils/values.ts:3",
+   "pickString src/store/chat/slices/agentRun/actions/transports/hetero/heterogeneousAgentExecutor.ts:186"
+  ],
+  [
+   "flowKeyPart apps/server/src/workflows/onboardingUnderstanding/types.ts:93",
+   "normalizeFlowControlKeySegment apps/server/src/workflows/agentSignal/index.ts:17"
+  ],
+  [
+   "fmt src/features/Artboard/Canvas/curve.ts:6",
+   "formatSpecNumber src/features/DeviceManager/managedDeviceSpec.ts:3"
+  ],
+  [
+   "folderName src/features/ChatInput/ControlBar/useSandboxFolder.ts:8",
+   "toolLabel src/routes/(main)/agent/features/Conversation/SkillCaptureBar.tsx:22"
+  ],
+  [
+   "formatCpu src/features/BackgroundActivity/state.ts:54",
+   "formatPercent src/features/DeviceManager/DeviceHealth/format.ts:4"
+  ],
+  [
+   "formatDuration packages/model-runtime/src/utils/timing.ts:67",
+   "formatDuration packages/utils/src/timing.ts:67"
+  ],
+  [
+   "formatElapsedClockTime packages/model-runtime/src/utils/timing.ts:29",
+   "formatElapsedClockTime packages/utils/src/timing.ts:29"
+  ],
+  [
+   "formatErrorForMetadata apps/server/src/services/agentRuntime/AgentRuntimeService/utils.ts:58",
+   "formatErrorForMetadata apps/server/src/services/aiAgent/helpers/groupContext.ts:8"
+  ],
+  [
+   "formatErrorMessage packages/builtin-tool-image-generation/src/ExecutionRuntime/index.ts:76",
+   "formatErrorMessage packages/builtin-tool-video-generation/src/ExecutionRuntime/index.ts:75"
+  ],
+  [
+   "formatGenerationTopicTitle packages/builtin-tool-image-generation/src/ExecutionRuntime/index.ts:90",
+   "formatGenerationTopicTitle packages/builtin-tool-video-generation/src/ExecutionRuntime/index.ts:78"
+  ],
+  [
+   "formatGoalGenerationRemainingTime src/features/AgentGoals/CreateGoalModal/CreateGoalContent.tsx:234",
+   "formatRemainingTime src/features/SelfLearning/CreateDomainPage.tsx:193"
+  ],
+  [
+   "formatHHmm src/features/AgentTasks/AgentTaskDetail/scheduler/helpers.ts:14",
+   "formatScheduleTime packages/utils/src/cron.ts:38"
+  ],
+  [
+   "formatIsoDate packages/shared-tool-ui/src/Render/GitHub/utils.ts:125",
+   "formatIsoDate packages/shared-tool-ui/src/Render/Linear/utils.ts:162"
+  ],
+  [
+   "formatLockedControlTooltip src/features/ChatInput/utils/lockedControlTooltip.ts:8",
+   "graphNodeLabel src/features/AgentGoals/Experiments/model.ts:51"
+  ],
+  [
+   "formatPropertyValue packages/builtin-tool-image-generation/src/client/Render/GetImageModelParameters.tsx:98",
+   "formatPropertyValue packages/builtin-tool-video-generation/src/client/Render/GetVideoModelParameters.tsx:100"
+  ],
+  [
+   "formatScore apps/cli/src/commands/goal/objective.ts:43",
+   "formatScore packages/prompts/src/prompts/task/goalObjective.ts:20"
+  ],
+  [
+   "formatScroll packages/builtin-tool-browser/src/client/Inspector/Browser.tsx:86",
+   "formatScroll packages/builtin-tool-claude-code/src/client/Inspector/BrowserMcp.tsx:94"
+  ],
+  [
+   "formatSize packages/builtin-tool-skills/src/client/Render/ReadReference/index.tsx:43",
+   "formatSize packages/prompts/src/prompts/skills/resourcesTree.ts:9"
+  ],
+  [
+   "formatSize packages/heterogeneous-agents/src/attachedFiles.ts:15",
+   "formatSize packages/prompts/src/chains/channel.ts:223"
+  ],
+  [
+   "formatTimeGroupId src/features/AgentSidebar/Topic/TopicListContent/ByTimeMode/timeGroupTitle.ts:7",
+   "preformat src/routes/(main)/group/_layout/Sidebar/Topic/TopicListContent/ByTimeMode/GroupItem.tsx:18"
+  ],
+  [
+   "formatTimeout packages/builtin-tool-cloud-sandbox/src/client/Intervention/RunCommand/index.tsx:14",
+   "formatTimeout packages/builtin-tool-local-system/src/client/Intervention/RunCommand/index.tsx:9"
+  ],
+  [
+   "formatTokenCount apps/server/src/services/agentRuntime/stepPresentation.ts:158",
+   "formatTokens apps/server/src/services/bot/platforms/utils.ts:286"
+  ],
+  [
+   "formatTokens packages/agent-tracing/src/viewer/index.ts:85",
+   "formatTokens src/features/AgentTasks/AgentTaskDetail/GoalRoundPopover.tsx:21"
+  ],
+  [
+   "fromSlashPath packages/html-artifact/src/workspaceHtmlPath.ts:5",
+   "fromSlashPath src/features/Portal/LocalFile/Body.helpers.ts:71"
+  ],
+  [
+   "genLink scripts/readmeWorkflow/utlis.ts:25",
+   "genMdLink scripts/docsWorkflow/utils.ts:40"
+  ],
+  [
+   "getAttr src/services/chat/mecha/skillPreload.ts:34",
+   "getAttr src/services/chat/mecha/toolPreload.ts:10"
+  ],
+  [
+   "getBenchmarkMeta src/features/LobeBench/lobeBench.ts:157",
+   "getDatasetMeta src/features/LobeBench/lobeBench.ts:482"
+  ],
+  [
+   "getBytes packages/model-runtime/src/utils/imageMimeType.ts:7",
+   "getBytes packages/utils/src/imageMimeType.ts:7"
+  ],
+  [
+   "getChipValue packages/builtin-tool-browser/src/client/Inspector/Browser.tsx:93",
+   "getChipValue packages/builtin-tool-claude-code/src/client/Inspector/BrowserMcp.tsx:106"
+  ],
+  [
+   "getDataSourceTypes packages/editor-runtime/src/EditorRuntime.ts:77",
+   "getEditorDataSourceTypes src/features/EditorCanvas/InternalEditor.tsx:184"
+  ],
+  [
+   "getDurationMs packages/model-runtime/src/utils/timing.ts:27",
+   "getDurationMs packages/utils/src/timing.ts:27"
+  ],
+  [
+   "getErrorCause apps/cli/src/utils/error.ts:18",
+   "getErrorCause apps/server/src/services/memory/userMemory/extract/errors.ts:16"
+  ],
+  [
+   "getErrorMessage packages/agent-runtime/src/executors/abortedToolRows.ts:23",
+   "getErrorMessage packages/agent-runtime/src/executors/toolPersistence.ts:31"
+  ],
+  [
+   "getErrorMessage packages/agent-runtime/src/executors/subAgent.ts:65",
+   "getErrorMessage src/store/chat/agents/transports/ClientSubAgentTransport.ts:18"
+  ],
+  [
+   "getErrorMessage src/store/file/slices/chat/action.ts:53",
+   "messageOf packages/database/src/core/poolErrors.ts:58"
+  ],
+  [
+   "getErrorType packages/agent-runtime/src/executors/abortedToolRows.ts:10",
+   "getErrorType packages/agent-runtime/src/executors/toolPersistence.ts:18"
+  ],
+  [
+   "getExplicitClaudeCodeModel packages/types/src/agent/heteroSelectorCapabilities.ts:677",
+   "getExplicitCodexModel packages/types/src/agent/heteroSelectorCapabilities.ts:689"
+  ],
+  [
+   "getExplicitCopilotReasoningEffort packages/types/src/agent/heteroSelectorCapabilities.ts:703",
+   "getExplicitQoderReasoningEffort packages/types/src/agent/heteroSelectorCapabilities.ts:717"
+  ],
+  [
+   "getExtension packages/context-engine/src/utils/mimeType.ts:46",
+   "getExtension packages/utils/src/mimeType.ts:53"
+  ],
+  [
+   "getExtension scripts/cdnWorkflow/utils.ts:60",
+   "getExtension scripts/docsWorkflow/utils.ts:82"
+  ],
+  [
+   "getFileChangeKind packages/builtin-tools/src/codex/utils.ts:82",
+   "getFileChangeKind packages/heterogeneous-agents/src/adapters/codex/adapter.ts:283"
+  ],
+  [
+   "getFileName src/features/Conversation/Markdown/plugins/LocalFileLink/Render.tsx:58",
+   "shellName src/features/DeviceManager/DeviceTerminal/index.tsx:38"
+  ],
+  [
+   "getK25Params packages/model-runtime/src/providers/kimiCodingPlan/index.ts:29",
+   "getKimiThinkingToggleParams packages/model-runtime/src/providers/moonshot/index.ts:75"
+  ],
+  [
+   "getMediaContentType apps/server/src/services/mcp/contentProcessor.ts:44",
+   "getMediaContentType packages/device-mcp/src/content.ts:59"
+  ],
+  [
+   "getModelLatencyKey packages/builtin-tool-video-generation/src/ExecutionRuntime/index.ts:72",
+   "getVideoLatencyKey apps/server/src/services/generation/latency.ts:21"
+  ],
+  [
+   "getNumberField src/features/ChatInput/InputEditor/inputCompletionError.ts:15",
+   "readNumber packages/agent-tracing/src/viewer/agentSignal.ts:105"
+  ],
+  [
+   "getParentRelativePath packages/device-control/src/projectFileIndex.ts:28",
+   "getParentRelativePath src/features/Conversation/WorkingSidebar/Files/treePaths.ts:8"
+  ],
+  [
+   "getPluginErrorMessage packages/builtin-tool-image-generation/src/client/Render/GenerateImage.tsx:102",
+   "getPluginErrorMessage packages/builtin-tool-image-generation/src/client/Render/GetImageGenerationStatus.tsx:29"
+  ],
+  [
+   "getPosterUrl packages/builtin-tool-video-generation/src/client/Render/GenerateVideo.tsx:105",
+   "getPosterUrl packages/builtin-tool-video-generation/src/client/Render/GetVideoGenerationStatus.tsx:24"
+  ],
+  [
+   "getRepoName src/features/AgentTasks/features/TaskRepoChip.tsx:31",
+   "getRepoName src/features/ChatInput/ControlBar/CloudRepoSwitcher.tsx:85"
+  ],
+  [
+   "getResultType src/features/SettingsSearch/analytics.ts:52",
+   "getSettingsSearchResultKind src/features/SettingsSearch/matcher.ts:35"
+  ],
+  [
+   "getStatusTagColor src/routes/(main)/community/(detail)/user/features/UserAgentCard.tsx:49",
+   "getStatusTagColor src/routes/(main)/community/(detail)/user/features/UserGroupCard.tsx:42"
+  ],
+  [
+   "getStringByKeys packages/builtin-tools/src/codex/mcpToolUtils.ts:46",
+   "getStringFromRecord packages/builtin-tools/src/codex/webSearchUtils.ts:63"
+  ],
+  [
+   "getStringErrorProperty apps/server/src/services/memory/userMemory/extract/errors.ts:8",
+   "getStringField apps/server/src/routers/tools/_helpers/marketConnections.ts:10"
+  ],
+  [
+   "getTaskAssetUrl packages/builtin-tool-video-generation/src/ExecutionRuntime/index.ts:176",
+   "getTaskAssetUrl packages/builtin-tool-video-generation/src/client/Render/GenerateVideo.tsx:110"
+  ],
+  [
+   "getTimingErrorMetadata packages/model-runtime/src/utils/timing.ts:95",
+   "getTimingErrorMetadata packages/utils/src/timing.ts:95"
+  ],
+  [
+   "getTrpcErrorCode apps/cli/src/commands/agent/spaceFs.ts:66",
+   "trpcErrorCode apps/cli/src/commands/goal/index.ts:81"
+  ],
+  [
+   "getTrustedScopeKey apps/server/src/services/agentSignal/sources/hydration/clientRuntimeComplete.ts:56",
+   "getTrustedScopeKey apps/server/src/services/agentSignal/sources/hydration/clientRuntimeStart.ts:30"
+  ],
+  [
+   "getTtlMs apps/server/src/services/agentSignal/store/adapters/memory/sourceEventStore.ts:8",
+   "registrationPollInterval src/features/AgentChannel/quickSetup/links.ts:151"
+  ],
+  [
+   "getValidHttpUrl apps/cli/src/commands/market/manifest.ts:97",
+   "sanitizeExternalUrl packages/database/src/models/work/toolResultParsing.ts:72"
+  ],
+  [
+   "gitError packages/local-file-shell/src/git/ownedWorktree.ts:38",
+   "stderrOf packages/local-file-shell/src/git/sync.ts:12"
+  ],
+  [
+   "hasAnyKeyword apps/server/src/services/toolExecution/errorClassification.ts:68",
+   "hasAnyKeyword packages/agent-runtime/src/utils/llmErrorClassifier.ts:63"
+  ],
+  [
+   "hasAudioInput packages/model-runtime/src/providers/openai/index.ts:26",
+   "hasRawAudioInput packages/model-runtime/src/core/RouterRuntime/createRuntime.ts:75"
+  ],
+  [
+   "hasCliFlag packages/heterogeneous-agents/src/adapters/claudeCode/cli.ts:28",
+   "hasCliFlag packages/types/src/agent/heteroCliArgs.ts:11"
+  ],
+  [
+   "hasConnectorPage src/features/Integrations/connectorPage.ts:15",
+   "isWorkSkillProvider packages/types/src/work.ts:714"
+  ],
+  [
+   "hasDocumentCommentEditorData src/features/PageEditor/DocumentComments/CommentCard.tsx:65",
+   "hasTopicCommentEditorData src/features/Portal/TopicComments/commentContent.ts:3"
+  ],
+  [
+   "hasEnvironmentInitWork apps/server/src/services/sandbox/environmentInit.ts:85",
+   "isBuildable apps/server/src/routers/lambda/sandboxStorage/instanceOperations.ts:23"
+  ],
+  [
+   "hasHeteroPermissionModes src/store/chat/heteroPermissionMode.ts:26",
+   "shouldHydrateResumeReplay src/store/chat/slices/agentRun/actions/transports/hetero/resumeReplay.ts:18"
+  ],
+  [
+   "hasItems packages/shared-tool-ui/src/Render/GitHub/index.tsx:99",
+   "hasItems packages/shared-tool-ui/src/Render/Linear/index.tsx:116"
+  ],
+  [
+   "hasLoadableApis apps/server/src/services/toolExecution/serverRuntimes/pluginResolution.ts:49",
+   "isValidToolManifest packages/mecha/src/toolSet/manifestPool.ts:174"
+  ],
+  [
+   "hasModifier packages/model-runtime/src/providers/google/modelId.ts:210",
+   "hasModifier packages/model-runtime/src/providers/openai/modelId.ts:159"
+  ],
+  [
+   "hasReasoningContent packages/model-runtime/src/providers/deepseek/chatPayload.ts:20",
+   "hasReasoningContent packages/model-runtime/src/providers/minimax/index.ts:49"
+  ],
+  [
+   "hasUploadedImage packages/builtin-tool-claude-code/src/client/Render/displayControls.ts:44",
+   "hasUploadedImages src/features/Conversation/Messages/AssistantGroup/toolRenderRules.ts:10"
+  ],
+  [
+   "hasValidReasoning packages/model-runtime/src/providers/kimiCodingPlan/index.ts:27",
+   "hasValidReasoning packages/model-runtime/src/providers/moonshot/index.ts:51"
+  ],
+  [
+   "hasVersionAtLeast packages/model-runtime/src/providers/google/modelId.ts:213",
+   "isAtLeastGeneration packages/model-runtime/src/providers/moonshot/modelId.ts:68"
+  ],
+  [
+   "hasWorkspaceMemberDirectory src/features/AgentTasks/shared/memberAssigneeMode.ts:1",
+   "isMeaningful src/features/Electron/titlebar/TabBar/resolveRouteMeta.ts:37"
+  ],
+  [
+   "hashMessageId packages/const/src/mediaRef.ts:11",
+   "hashMessageId packages/context-engine/src/const/mediaRef.ts:11"
+  ],
+  [
+   "hashRedisValue apps/server/src/modules/Redis/conditionalGet.ts:8",
+   "hashStatePart apps/server/src/modules/AgentRuntime/stateParts.ts:30"
+  ],
+  [
+   "hashSeed src/features/LibraryCover/presets.ts:29",
+   "hashString src/features/PageEditor/collab/presence.ts:31"
+  ],
+  [
+   "hashString src/features/AgentViewAll/coverColor.ts:58",
+   "hashString src/features/Conversation/ChatInput/OpStatusTray/logic.ts:17"
+  ],
+  [
+   "heatLevelOf src/features/AgentQuotaCalendar/quotaCalendarModel.ts:259",
+   "heatmapLevel packages/canvas-runtime/src/format.ts:32"
+  ],
+  [
+   "identityKey apps/server/src/services/workRegistration/topicPullRequests.ts:31",
+   "pullRequestIdentityKey src/features/AgentSidebar/Topic/utils/mergedPullRequestTopics.ts:10"
+  ],
+  [
+   "inferFileName packages/agent-address-linq/src/api.ts:420",
+   "inferFileName packages/chat-adapter-imessage/src/api.ts:314"
+  ],
+  [
+   "inside apps/server/src/services/artboard/comments.ts:48",
+   "isValidConfidence apps/server/src/services/agentSignal/services/selfFeedbackIntent.ts:181"
+  ],
+  [
+   "isAbortError src/store/chat/agents/transports/ClientCompressionTransport.ts:25",
+   "isAbortError src/store/chat/slices/agentRun/actions/entries/conversationLifecycle/compression.ts:22"
+  ],
+  [
+   "isAbsoluteLocalPath src/features/Conversation/Markdown/plugins/LocalFileLink/parse.ts:52",
+   "isAbsoluteRemotePath apps/cli/src/device/remoteFsOps.ts:42"
+  ],
+  [
+   "isAiModelVisible packages/model-bank/src/types/aiModel.ts:375",
+   "isVisibleModel apps/cli/src/commands/model.ts:8"
+  ],
+  [
+   "isApiPath apps/share/workers/app.ts:7",
+   "isApiPath apps/workbench/workers/app.ts:7"
+  ],
+  [
+   "isBareLinkLabel src/features/EntityLink/internalLink.ts:112",
+   "isSameNullableContextValue src/store/chat/slices/operation/actions.ts:45"
+  ],
+  [
+   "isBuiltinAgentSlug packages/mecha/src/resolveAgentConfig.ts:41",
+   "isBuiltinAgentSlug src/features/AddAgentMemberModal/selectAddableAgents.ts:9"
+  ],
+  [
+   "isCallerTool packages/openapi/src/services/client-tool-resume.responses.ts:79",
+   "isCallerTool packages/openapi/src/services/run.service.ts:83"
+  ],
+  [
+   "isCell src/features/Acceptance/Report/visualization.ts:21",
+   "visualizationValue apps/cli/src/commands/acceptance/utils/visualization.ts:23"
+  ],
+  [
+   "isCompressedGroup src/features/Conversation/ChatList/utils/compressedGroupOrder.ts:3",
+   "isCompressedGroup src/features/Conversation/ChatList/utils/compressedHistory.ts:14"
+  ],
+  [
+   "isCompressionOperationType src/store/chat/utils/compression.ts:10",
+   "isCompressionSummaryGenerating src/features/Conversation/Messages/CompressedGroup/logic.ts:3"
+  ],
+  [
+   "isFailedRun packages/shared-tool-ui/src/Render/DeviceCommand/index.tsx:43",
+   "isSettledFailure packages/shared-tool-ui/src/Inspector/DeviceCommand/index.tsx:67"
+  ],
+  [
+   "isFiniteNumber packages/utils/src/goalObjective.ts:10",
+   "isNumber packages/database/src/models/agentOperationTotals.ts:34"
+  ],
+  [
+   "isFinitePositive src/libs/bootMetrics/buildPayload.ts:48",
+   "isSeconds apps/cli/src/commands/acceptance/utils/annotation.ts:16"
+  ],
+  [
+   "isForbidden apps/cli/src/commands/workspace.ts:91",
+   "isForbidden src/features/HomeSidebar/Body/Agent/useSidebarPinMenuItems.tsx:23"
+  ],
+  [
+   "isGemini3OrAbove packages/model-runtime/src/providers/google/modelId.ts:241",
+   "supportsExternalUrlFileData packages/model-runtime/src/core/contextBuilders/google.ts:48"
+  ],
+  [
+   "isGeminiOmniVideoModel packages/model-runtime/src/providers/google/createVideo.ts:53",
+   "supportsConversationalVideoEdit packages/model-bank/src/standard-parameters/video.ts:39"
+  ],
+  [
+   "isGitHubMcpServerSegment packages/shared-tool-ui/src/Inspector/GitHub/labels.ts:74",
+   "isGithubServerName packages/builtin-tools/src/codex/mcpToolUtils.ts:168"
+  ],
+  [
+   "isHeterogeneousProvider apps/server/src/services/agentRuntime/StaleOperationReaper.ts:93",
+   "isHeterogeneousRuntimeProvider packages/types/src/agent/agencyConfig.ts:435"
+  ],
+  [
+   "isHomeAnchoredPath src/features/Conversation/Messages/EditedFilesCard/useOpenEditedFile.ts:19",
+   "isHomeRelativePath packages/tool-runtime/src/pathScope.ts:39"
+  ],
+  [
+   "isInbox src/features/HomeSidebar/Body/Agent/List/workspaceAgentSections.ts:54",
+   "isInboxAgentIdentity packages/database/src/utils/inboxAgent.ts:18"
+  ],
+  [
+   "isIntrinsic packages/style-equivalence/src/extract/children.ts:46",
+   "isIntrinsicTag packages/style-equivalence/src/plan/placement.ts:309"
+  ],
+  [
+   "isLinearMcpServerSegment packages/shared-tool-ui/src/Inspector/Linear/labels.ts:81",
+   "isLinearServerName packages/builtin-tools/src/codex/mcpToolUtils.ts:163"
+  ],
+  [
+   "isLobeBench apps/server/src/routers/lambda/agentEval/benchmarkStandard.ts:24",
+   "isLobeBench apps/server/src/routers/lambda/agentEval/lobeBenchMembership.ts:8"
+  ],
+  [
+   "isLocalHeterogeneousType packages/heterogeneous-agents/src/config.ts:86",
+   "isSupportedHeterogeneousAgentType src/features/Electron/HeterogeneousAgent/StatusGuide/config.tsx:112"
+  ],
+  [
+   "isMessageGroupNode packages/conversation-flow/src/messageRowId.ts:8",
+   "isSyntheticGroupNode src/services/message/replica.ts:45"
+  ],
+  [
+   "isMissingMultipartUpload apps/server/src/routers/lambda/upload.ts:101",
+   "isMissingMultipartUpload apps/server/src/services/fileUpload.ts:16"
+  ],
+  [
+   "isMissingObject apps/server/src/services/fileUploadReservation.ts:18",
+   "isMissingObject packages/openapi/src/services/data-transfer.service.ts:61"
+  ],
+  [
+   "isOwnDeviceLimitError apps/cli/src/device/register.ts:45",
+   "isOwnDeviceLimitRefusal src/features/Electron/connection/AutoEnrollWorkspaceDevice/decide.ts:65"
+  ],
+  [
+   "isPersistentSelection src/features/ChatInput/ControlBar/useSandboxPlacement.ts:39",
+   "keepsFiles src/store/chat/pendingSandboxSelection.ts:126"
+  ],
+  [
+   "isQuestionItem packages/shared-tool-ui/src/AskUserQuestion/normalize.ts:83",
+   "isQuestionOption packages/shared-tool-ui/src/AskUserQuestion/normalize.ts:56"
+  ],
+  [
+   "isRecentsSnapshotSettled src/features/Home/homeChatContentState.ts:40",
+   "isSettled src/store/messenger/selectors.ts:20"
+  ],
+  [
+   "isRecord src/features/DevPanel/LocalDatabase/model.ts:48",
+   "isRecord src/features/DevPanel/Replica/model.ts:27"
+  ],
+  [
+   "isSameIds src/features/Electron/TabHost/useDisplayedTabIds.ts:12",
+   "isSameIds src/store/home/slices/sidebarUI/action.ts:35"
+  ],
+  [
+   "isSameNullableContextValue src/store/chat/slices/operation/actions.ts:45",
+   "isTopicCommentAnchorDeleted src/features/Portal/TopicComments/messageLocator.ts:15"
+  ],
+  [
+   "isSep packages/types/src/worktreeMode.ts:16",
+   "isSep packages/types/src/worktreePath.ts:23"
+  ],
+  [
+   "isSharedExecutionTarget packages/types/src/agent/agencyConfig.ts:1025",
+   "isSharedExecutionTarget src/features/ExecutionTargetPicker/index.tsx:140"
+  ],
+  [
+   "isSnapshot packages/context-engine/src/providers/AgentDocumentInjector/indexSnapshot.ts:294",
+   "isSnapshot packages/context-engine/src/providers/SkillIndexSnapshot.ts:297"
+  ],
+  [
+   "isSnapshot packages/style-equivalence/src/analyze/diff.ts:109",
+   "isSnapshot packages/style-equivalence/src/server/inspectCase.ts:42"
+  ],
+  [
+   "isTabClosable src/features/Electron/titlebar/TabBar/tabClose.ts:4",
+   "shouldShowGoalRoundTimeline src/features/AgentTasks/AgentTaskDetail/GoalRoundTimeline.tsx:84"
+  ],
+  [
+   "isTabItem src/features/Electron/titlebar/RecentlyViewed/storage.ts:10",
+   "isTabItem src/features/Electron/titlebar/TabBar/storage.ts:18"
+  ],
+  [
+   "isTerminalStatus packages/builtin-tool-image-generation/src/ExecutionRuntime/index.ts:189",
+   "isTerminalStatus packages/builtin-tool-video-generation/src/ExecutionRuntime/index.ts:178"
+  ],
+  [
+   "isTextPreviewMimeType apps/desktop/src/main/controllers/LocalFileCtr.ts:176",
+   "isTextPreviewMimeType src/services/electron/localFileService.ts:161"
+  ],
+  [
+   "isUnavailable apps/cli/src/device/rbepPool/client.ts:87",
+   "isUnavailable apps/cli/src/term/client.ts:57"
+  ],
+  [
+   "isUrl packages/agent-tracing/src/goal/store/loadTrajectory.ts:21",
+   "isUrl packages/agent-tracing/src/store/loadSnapshot.ts:57"
+  ],
+  [
+   "isValidJSON packages/utils/src/checkToolArguments.ts:13",
+   "isValidJSON src/store/chat/agents/StreamingHandler.ts:23"
+  ],
+  [
+   "isWindowsAbsolutePath src/features/Conversation/Markdown/plugins/LocalFileLink/parse.ts:48",
+   "isWindowsPath src/store/tool/slices/builtin/executors/worktreeDetection.ts:669"
+  ],
+  [
+   "iso packages/openapi/src/services/run.service.ts:184",
+   "toIso apps/server/src/services/task/detailProjection.ts:8"
+  ],
+  [
+   "joinDrivePath src/features/WorkingDirectory/sources/driveFolders.ts:15",
+   "joinKey src/spa/router/routeOverlay.ts:6"
+  ],
+  [
+   "jsonError apps/server/src/routeHandlers/webapi/document/events/route.ts:18",
+   "jsonError apps/server/src/routeHandlers/webapi/topic-comment/events/route.ts:17"
+  ],
+  [
+   "kb apps/cli/scripts/bench/ccGatewayLatency/run.ts:158",
+   "kb scripts/stylexMigration/baseline.ts:79"
+  ],
+  [
+   "logTiming packages/model-runtime/src/utils/timing.ts:118",
+   "logTiming packages/utils/src/timing.ts:118"
+  ],
+  [
+   "logTimingSink packages/model-runtime/src/utils/timing.ts:135",
+   "logTimingSink packages/utils/src/timing.ts:135"
+  ],
+  [
+   "looksLikeJson apps/server/src/services/inboundWebhook/kinds/generic/delivery.ts:50",
+   "looksLikeJsonInput apps/cli/src/commands/hetero/prompt.ts:48"
+  ],
+  [
+   "mapAttachmentTypeToUploadMediaType apps/server/src/services/bot/platforms/wechat/sendAttachments.ts:74",
+   "mapToUploadMediaType packages/chat-adapter-wechat/src/adapter.ts:400"
+  ],
+  [
+   "mapResponseFormatToResponsesText packages/model-runtime/src/providers/meta/index.ts:25",
+   "mapResponseFormatToResponsesText packages/model-runtime/src/providers/xai/index.ts:86"
+  ],
+  [
+   "markTimingSinkStageDone packages/model-runtime/src/utils/timing.ts:157",
+   "markTimingSinkStageDone packages/utils/src/timing.ts:157"
+  ],
+  [
+   "matchAgent src/features/Marketplace/Agents/marketAgentCatalog.ts:67",
+   "matchesQuery src/features/Artboard/Library/filters.ts:30"
+  ],
+  [
+   "matches src/features/AgentTasks/AgentTaskList/filter/TaskFilterButton.tsx:69",
+   "matches src/features/TaskLabels/labelPickerModel.ts:9"
+  ],
+  [
+   "matchesChannelRunTopicStatus src/features/AgentTopicManager/utils.ts:116",
+   "matchesShareVisitorStatus src/features/AgentTopicManager/utils.ts:166"
+  ],
+  [
+   "mergeAndDeduplicateArrays scripts/cdnWorkflow/utils.ts:34",
+   "mergeAndDeduplicateArrays scripts/docsWorkflow/utils.ts:56"
+  ],
+  [
+   "namedError packages/openapi/src/mcp/context.ts:98",
+   "namedError packages/openapi/src/services/file-upload-knowledge-base.ts:7"
+  ],
+  [
+   "newest src/features/SubscriptionAccounts/accountView.ts:42",
+   "newestMatch packages/heterogeneous-agents/src/quota/readings.ts:104"
+  ],
+  [
+   "normalizeAiModelType packages/model-bank/src/types/aiModel.ts:65",
+   "normalizeModelType apps/cli/src/commands/model.ts:34"
+  ],
+  [
+   "normalizeAllowFromEntries apps/server/src/services/bot/platforms/const.ts:404",
+   "normalizeAllowList apps/cli/src/commands/bot.ts:31"
+  ],
+  [
+   "normalizeAnchorPreviewContent packages/database/src/models/topicComment.ts:63",
+   "normalizeAuthoredContent packages/conversation-flow/src/assistantGroupContent.ts:68"
+  ],
+  [
+   "normalizeDefaultWorkingDirEntry src/features/HeterogeneousAgent/ExecutionEnvironment/agentDefaultWorkingDirectory.ts:49",
+   "normalizeWorkingDirEntry src/features/ChatInput/ControlBar/useCommitWorkingDirectory.ts:42"
+  ],
+  [
+   "normalizeDetectedImageMimeType packages/model-runtime/src/utils/imageMimeType.ts:16",
+   "normalizeDetectedImageMimeType packages/utils/src/imageMimeType.ts:16"
+  ],
+  [
+   "normalizeDetectedMimeType packages/model-runtime/src/utils/imageMimeType.ts:10",
+   "normalizeDetectedMimeType packages/utils/src/imageMimeType.ts:10"
+  ],
+  [
+   "normalizeFileType src/components/HtmlPreview/fileType.ts:4",
+   "normalizeFileType src/features/FileViewer/fileType.ts:4"
+  ],
+  [
+   "normalizeLayers apps/server/src/router-hono/webhooks/handlers/memoryExtractionBenchmarkLocomo.ts:36",
+   "normalizeLayers apps/server/src/services/memory/userMemory/extract/payload.ts:107"
+  ],
+  [
+   "normalizeLimit apps/cli/src/tools/localSystemRuntime.ts:45",
+   "normalizeLimit packages/tool-runtime/src/LocalSystemExecutionRuntime.ts:156"
+  ],
+  [
+   "normalizeLoadRule packages/context-engine/src/policies/agentDocumentLoadPolicy.ts:32",
+   "normalizeLoadRule packages/database/src/models/agentDocuments/policy/loadPolicy.ts:29"
+  ],
+  [
+   "normalizeMemoryEffort apps/server/src/routers/lambda/userMemories/procedures.ts:16",
+   "normalizeMemoryEffort apps/server/src/services/toolExecution/serverRuntimes/memory.ts:97"
+  ],
+  [
+   "normalizeMimeType apps/server/src/services/mcp/contentProcessor.ts:39",
+   "normalizeMimeType packages/device-mcp/src/content.ts:54"
+  ],
+  [
+   "normalizePath packages/html-artifact/src/packWorkspaceHtmlDocument.ts:27",
+   "toRemoteFsRel apps/cli/src/device/remoteFsOps.ts:45"
+  ],
+  [
+   "normalizeTodoEntries packages/builtin-tools/src/codex/utils.ts:43",
+   "normalizeTodoListItems packages/heterogeneous-agents/src/adapters/codex/adapter.ts:71"
+  ],
+  [
+   "normalizeUrl src/routes/(main)/community/(detail)/organization/features/Header/index.tsx:17",
+   "normalizeUrl src/routes/(main)/community/(detail)/workspace/features/Header/index.tsx:21"
+  ],
+  [
+   "numberValue packages/heterogeneous-agents/src/adapters/kimiCode/quotaSampler.ts:222",
+   "toFiniteNumber packages/heterogeneous-agents/src/core/acp/adapter.ts:67"
+  ],
+  [
+   "numericStatusFromCode packages/agent-runtime/src/utils/llmErrorClassifier.ts:91",
+   "pickFiniteNumber src/store/chat/slices/agentRun/actions/transports/hetero/heterogeneousAgentExecutor.ts:189"
+  ],
+  [
+   "originalTarget apps/cli/src/commands/trace/op/replay.ts:207",
+   "originalTarget packages/agent-tracing/src/cli/replay.ts:41"
+  ],
+  [
+   "outerKey src/features/Settings/stats/features/usage/UsageCards/ActiveModels/ModelTable.tsx:22",
+   "recordKey src/features/Settings/stats/features/usage/UsageTrends.tsx:14"
+  ],
+  [
+   "pad apps/cli/src/doctor/report.ts:26",
+   "padDisplay apps/cli/src/utils/format.ts:154"
+  ],
+  [
+   "padEnd packages/agent-tracing/src/viewer/index.ts:129",
+   "padEnd packages/llm-generation-tracing/src/viewer/index.ts:15"
+  ],
+  [
+   "parse apps/cli/scripts/bench/ccGatewayLatency/gatewayGuard.ts:11",
+   "parseImageUrl apps/server/src/services/file/downloadRemoteImage.ts:44"
+  ],
+  [
+   "parseAllowlistMock apps/server/src/services/bot/BotMessageRouter/testUtils.ts:275",
+   "parseIdList apps/server/src/services/bot/platforms/const.ts:664"
+  ],
+  [
+   "parseArguments apps/server/src/services/agentRuntime/agentInterventionNotification.ts:35",
+   "parseToolArguments apps/server/src/services/agentSignal/services/selfIteration/projection.ts:197"
+  ],
+  [
+   "parseArguments packages/builtin-tools/src/fileEditScan/index.ts:189",
+   "parseToolArguments apps/server/src/services/agentSignal/policies/analyzeIntent/actions/memoryActionResult.ts:169"
+  ],
+  [
+   "parseArguments packages/context-engine/src/processors/RevokedDocumentResultFilter.ts:46",
+   "parseArguments packages/context-engine/src/processors/StaleToolResultTrim.ts:332"
+  ],
+  [
+   "parseDataUri packages/model-runtime/src/utils/uriParser.ts:9",
+   "parseDataUri packages/utils/src/uriParser.ts:7"
+  ],
+  [
+   "parseFirstSegment src/layout/GlobalProvider/useUserStateRedirect.ts:53",
+   "parseRootSegment src/features/Workspace/rootSegments.ts:76"
+  ],
+  [
+   "parseToolNameMaxLength packages/const/src/plugin.ts:22",
+   "parseToolNameMaxLength packages/context-engine/src/const/plugin.ts:20"
+  ],
+  [
+   "percent src/features/Acceptance/Viewer/Evidence/Video/VideoChrome.tsx:13",
+   "rectStyle src/features/Acceptance/Viewer/Evidence/Annotation.tsx:126"
+  ],
+  [
+   "percent src/features/SandboxDrive/UsageBreakdown.tsx:116",
+   "percentOf src/features/SandboxDrive/DriveUsage.tsx:57"
+  ],
+  [
+   "pickRowTitle packages/context-engine/src/providers/AgentDocumentInjector/shared.ts:205",
+   "titleOf packages/context-engine/src/providers/AgentDocumentInjector/indexSnapshot.ts:90"
+  ],
+  [
+   "pickString packages/agent-signal/src/brief/selfReviewBriefDetails.ts:69",
+   "pickString packages/agent-signal/src/brief/selfReviewProposalContent.ts:48"
+  ],
+  [
+   "positiveInteger apps/cli/src/commands/artboard.ts:71",
+   "positiveInteger scripts/elasticsearchCleanupIneligibleMessages/index.ts:55"
+  ],
+  [
+   "powerKibi src/components/MaxTokenSlider.tsx:14",
+   "powerKibi src/features/ModelSwitchPanel/components/ControlsForm/ReasoningTokenSlider.tsx:11"
+  ],
+  [
+   "preventDefaultAndStopPropagation src/features/MobileHome/SessionListContent/ListItem/BaseListItem.tsx:16",
+   "stopRowNavigation src/features/Projects/List/index.tsx:337"
+  ],
+  [
+   "previewText packages/database/src/models/work/githubToolResult.ts:66",
+   "previewText packages/database/src/models/work/linearToolResult.ts:27"
+  ],
+  [
+   "pruneArrayInPlace apps/server/src/services/aiAgent/shareGate/toolSetMutation.ts:183",
+   "pruneInPlace packages/mecha/src/toolSet/deferSkillsTool.ts:107"
+  ],
+  [
+   "pushUniqueRef apps/server/src/services/agentSignal/services/selfIteration/review/collect.ts:614",
+   "pushUniqueRef apps/server/src/services/agentSignal/services/selfIteration/review/signals.ts:20"
+  ],
+  [
+   "quoteArg apps/cli/src/utils/terminalEvidence/capture.ts:66",
+   "quotePosix apps/cli/src/term/text.ts:108"
+  ],
+  [
+   "readComposioToolVersion packages/connector-data/src/composio.ts:46",
+   "readToolVersion packages/connector-data/src/gmail/client.ts:15"
+  ],
+  [
+   "readText apps/desktop/src/main/controllers/DevtoolsCtr.ts:18",
+   "stringOrNull packages/utils/src/verify/asciicast.ts:73"
+  ],
+  [
+   "recordError packages/model-runtime/src/core/openaiCompatible/providerDiagnostics.ts:100",
+   "recordError packages/model-runtime/src/core/protocols/anthropicMessages/diagnostics.ts:100"
+  ],
+  [
+   "rectFromPoints src/features/FileViewer/Renderer/Image/Tools/Annotate/shapes.ts:44",
+   "toDragRect apps/desktop/src/overlay/useDragSelection.ts:24"
+  ],
+  [
+   "remapIdsToPaths src/features/ExplorerTree/adapter/normalize.ts:125",
+   "remapPathsToIds src/features/ExplorerTree/adapter/normalize.ts:138"
+  ],
+  [
+   "requireGoalId apps/cli/src/commands/goal/mark.ts:43",
+   "requireGoalId apps/cli/src/commands/goal/objective.ts:60"
+  ],
+  [
+   "resolveCopilotReasoningEffort packages/types/src/agent/heteroSelectorCapabilities.ts:296",
+   "resolveQoderReasoningEffort packages/types/src/agent/heteroSelectorCapabilities.ts:287"
+  ],
+  [
+   "resolveDocumentLocale apps/auth/app/lib/prerender.ts:38",
+   "toSafeLocale apps/server/src/router-hono/spa/resolvePageRoute.ts:24"
+  ],
+  [
+   "resolveFindKey src/features/AgentTasks/AgentTaskDetail/TaskFind/findKeys.ts:4",
+   "resolveTopicFindKey src/features/Conversation/TopicFind/findKeys.ts:4"
+  ],
+  [
+   "resolveSignalDomain apps/server/src/services/agentSignal/observability/projector.ts:20",
+   "resolveSignalDomain apps/server/src/services/agentSignal/observability/store.ts:30"
+  ],
+  [
+   "resolveWaitTimeoutMs packages/builtin-tool-image-generation/src/ExecutionRuntime/index.ts:192",
+   "resolveWaitTimeoutMs packages/builtin-tool-video-generation/src/ExecutionRuntime/index.ts:181"
+  ],
+  [
+   "reusablePinnedAgentDocumentIndex packages/context-engine/src/providers/AgentDocumentInjector/indexSnapshot.ts:363",
+   "reusablePinnedSkillIndex packages/context-engine/src/providers/SkillIndexSnapshot.ts:360"
+  ],
+  [
+   "revertStatus apps/server/src/services/task/batchRevert.ts:26",
+   "undoStatus src/features/AgentTasks/AgentTaskList/selection/optimisticBatch.ts:46"
+  ],
+  [
+   "round packages/utils/src/verify/interactionCost.ts:53",
+   "round src/libs/renderProfile/recorder.ts:51"
+  ],
+  [
+   "rowsOf packages/database/src/repositories/fileDeletion/toolResultImages.ts:152",
+   "rowsOf packages/database/src/repositories/ftsSearchSyncOutbox/index.ts:64"
+  ],
+  [
+   "safeCompare apps/server/src/router-hono/webhooks/handlers/video.ts:38",
+   "safeEqual packages/chat-adapter-feishu/src/crypto.ts:49"
+  ],
+  [
+   "safeJsonStringify packages/agent-runtime/src/utils/json.ts:8",
+   "safeJsonStringify packages/utils/src/json.ts:8"
+  ],
+  [
+   "safeSegment packages/llm-generation-tracing/src/store/file-store.ts:10",
+   "sanitize apps/server/src/modules/LLMGenerationTracing/S3TracingStore.ts:23"
+  ],
+  [
+   "sameIdentifier apps/server/src/services/workRegistration/topicPullRequestLinks.ts:14",
+   "sameRepository src/features/Projects/CreateFromGithub/RepositoryField.tsx:45"
+  ],
+  [
+   "sameRootIds src/features/PageEditor/DocumentComments/anchor/useDocumentCommentAnchors.ts:100",
+   "setsEqual src/features/Conversation/ChatList/hooks/useSelectionMessageIds.ts:17"
+  ],
+  [
+   "sameValue apps/server/src/services/task/collapseActivityLog.ts:21",
+   "sameValue src/store/task/slices/detail/optimisticActivity.ts:154"
+  ],
+  [
+   "sanitizeTerminalControls apps/cli/src/commands/topic/view.ts:150",
+   "sanitizeUTF8 packages/utils/src/sanitizeUTF8.ts:5"
+  ],
+  [
+   "scriptJson apps/cli/src/commands/acceptance/local/reportTemplate.ts:43",
+   "scriptSafeJson apps/server/src/services/artboard/publish/bundle.ts:28"
+  ],
+  [
+   "serialize packages/heterogeneous-agents/src/adapters/cursor/adapter.ts:15",
+   "toText packages/openapi/src/services/tool-call.service.ts:15"
+  ],
+  [
+   "serializePartsForStorage packages/agent-runtime/src/utils/multimodalContent.ts:6",
+   "serializePartsForStorage packages/utils/src/multimodalContent.ts:6"
+  ],
+  [
+   "serializeToolOutput apps/server/src/services/agentRuntime/stepPresentation.ts:164",
+   "stringify packages/openapi/src/services/provider-ops.service.ts:42"
+  ],
+  [
+   "shortKey packages/style-equivalence/src/cli/review.ts:9",
+   "shortKey packages/style-equivalence/src/report/labels.ts:97"
+  ],
+  [
+   "shuffleArray src/features/Home/SuggestQuestions/useRandomQuestions.ts:8",
+   "shuffleArray src/features/SuggestQuestions/useRandomQuestions.ts:24"
+  ],
+  [
+   "skipHeredocBodies packages/shared-tool-ui/src/utils/deviceCommand.ts:116",
+   "skipHeredocBodies packages/utils/src/shellCommandParsing.ts:51"
+  ],
+  [
+   "splitAssetPath src/features/Portal/LocalFile/Body.helpers.ts:51",
+   "splitResourceHref packages/html-artifact/src/workspaceHtmlPath.ts:35"
+  ],
+  [
+   "splitPath apps/server/src/router-hono/lifecycle/metrics/routeLabel.ts:45",
+   "splitPathSegments src/features/ChatInput/InputEditor/MentionMenu/localFileDisplay.ts:4"
+  ],
+  [
+   "splitTerms src/features/CommandMenu/utils/highlightSegments.ts:10",
+   "splitTerms src/features/CommandMenu/utils/messageSnippet.ts:10"
+  ],
+  [
+   "standardizeIdentifier src/utils/identifier.ts:7",
+   "stripDocumentPrefix packages/builtin-tool-agent-documents/src/url.ts:6"
+  ],
+  [
+   "statusForVerdict apps/server/src/routers/lambda/verify/ingest.ts:54",
+   "verdictToStatus apps/server/src/services/verify/executor.ts:73"
+  ],
+  [
+   "stopCardClick src/features/MemberProfileCard/stopCardClick.ts:6",
+   "stopPropagation src/features/ResourceManager/components/Explorer/LibraryTags.tsx:14"
+  ],
+  [
+   "stringArg packages/shared-tool-ui/src/Inspector/Linear/Inspector.tsx:131",
+   "stringArg packages/shared-tool-ui/src/Inspector/Twitter/Inspector.tsx:90"
+  ],
+  [
+   "stringList apps/server/src/services/agentEvalMemory/entries.ts:87",
+   "strings packages/const/src/mcpUiMeta.ts:40"
+  ],
+  [
+   "stripAgentShareDocumentProvenance packages/types/src/document/access.ts:33",
+   "stripAgentShareFileProvenance packages/types/src/files/upload.ts:141"
+  ],
+  [
+   "stripKimiLineNumbers packages/builtin-tools/src/kimiCode/utils.ts:10",
+   "stripLineNumbers packages/builtin-tool-claude-code/src/client/Render/Read/index.tsx:40"
+  ],
+  [
+   "stripV1 packages/model-runtime/src/providers/opencodeCodingPlan/index.ts:458",
+   "stripV1 packages/model-runtime/src/providers/opencodeZen/index.ts:22"
+  ],
+  [
+   "supportsIsolatedPublisher apps/cli/src/commands/market/github.ts:124",
+   "supportsScopedAuth apps/cli/src/commands/market/github.ts:127"
+  ],
+  [
+   "text packages/heterogeneous-agents/src/builtinMcp/lobehubTools.ts:70",
+   "textResult packages/heterogeneous-agents/src/builtinMcp/handTools.ts:397"
+  ],
+  [
+   "text packages/types/src/brief/decision.ts:89",
+   "trimmedText packages/const/src/verify.ts:569"
+  ],
+  [
+   "timeOf src/features/ResourceHome/recentLibraries.ts:75",
+   "toTime src/features/CommandMenu/utils/mergeTopicSearchResults.ts:25"
+  ],
+  [
+   "titleOf apps/cli/src/commands/automation/format.ts:15",
+   "titleOf apps/cli/src/commands/webhook/format.ts:39"
+  ],
+  [
+   "toAgentWorkingDirConfig src/features/ChatInput/ControlBar/useCommitWorkingDirectory.ts:65",
+   "toDefaultWorkingDirConfig src/features/HeterogeneousAgent/ExecutionEnvironment/agentDefaultWorkingDirectory.ts:74"
+  ],
+  [
+   "toCanonicalTreePath src/features/ExplorerTree/adapter/path.ts:8",
+   "toEntryId src/features/Conversation/WorkingSidebar/Files/treePaths.ts:25"
+  ],
+  [
+   "toContentArray packages/model-runtime/src/providers/deepseek/chatPayload.ts:28",
+   "toContentArray packages/model-runtime/src/providers/minimax/index.ts:104"
+  ],
+  [
+   "toContentArray packages/model-runtime/src/providers/kimiCodingPlan/index.ts:38",
+   "toContentArray packages/model-runtime/src/providers/moonshot/index.ts:89"
+  ],
+  [
+   "toDate src/features/AgentTasks/ScheduledTaskTable/scheduleState.ts:78",
+   "toDate src/features/AgentTasks/TaskCalendar/calendarModel.ts:114"
+  ],
+  [
+   "toDateTime packages/database/src/repositories/ftsSearchDocument/builder.ts:87",
+   "toIsoString apps/server/src/routers/lambda/agentEvalExternal.ts:58"
+  ],
+  [
+   "toEpochMs src/features/Conversation/ChatList/utils/compressedGroupOrder.ts:31",
+   "toTime packages/conversation-flow/src/utils/timestamp.ts:15"
+  ],
+  [
+   "toError apps/cli/src/utils/agentStreamTransport.ts:110",
+   "toError src/store/file/slices/resource/action.ts:101"
+  ],
+  [
+   "toFiniteNumber packages/heterogeneous-agents/src/adapters/claudeCode/adapter.ts:554",
+   "toNumber src/features/Dashboard/WidgetCard/views/LayoutView/resolve.ts:47"
+  ],
+  [
+   "toFragments packages/editor-runtime/src/liteXMLEditPlan.ts:139",
+   "toListenArray apps/server/src/services/agentSignal/runtime/middleware.ts:108"
+  ],
+  [
+   "toGitDiffPath packages/heterogeneous-agents/src/adapters/codex/appServer/adapter.ts:141",
+   "toGitDiffPath packages/heterogeneous-agents/src/adapters/codex/fileChangeTracker.ts:101"
+  ],
+  [
+   "toHex packages/secret-channel/src/asc/encoding.ts:88",
+   "toHex packages/secret-channel/src/asc/redact.ts:24"
+  ],
+  [
+   "toIdentifier src/routes/(main)/eval/features/CreateBenchmarkModal/Content.tsx:13",
+   "toIdentifier src/routes/(main)/eval/features/DatasetCreateModal/Content.tsx:28"
+  ],
+  [
+   "toLabel packages/shared-tool-ui/src/Render/Linear/utils.ts:103",
+   "toTitleCase src/features/Conversation/Messages/AssistantGroup/toolDisplayNames.ts:46"
+  ],
+  [
+   "toLowerOrUndefined packages/local-file-shell/src/git/pullRequest.ts:94",
+   "toLowerStatus packages/local-file-shell/src/git/info.ts:72"
+  ],
+  [
+   "toMs src/features/AgentQuotaCalendar/QuotaCalendarModal.tsx:340",
+   "toTime src/services/message/topicPreview.ts:93"
+  ],
+  [
+   "toPlainText src/features/EvalCapture/buildCaptureDraft.ts:23",
+   "toText src/routes/(main)/eval/features/TestCaseDetail/buildTranscript.ts:22"
+  ],
+  [
+   "toTime apps/server/src/services/aiAgent/pipeline/resolveUserMessageParentId.ts:30",
+   "toTime src/features/Conversation/store/slices/data/workSummaries.ts:4"
+  ],
+  [
+   "toTime src/features/AgentDocumentsExplorer/utils/sortDocuments.ts:9",
+   "toTime src/store/file/slices/resource/utils.ts:127"
+  ],
+  [
+   "toTimingContext packages/model-runtime/src/utils/timing.ts:113",
+   "toTimingContext packages/utils/src/timing.ts:113"
+  ],
+  [
+   "toUSD packages/model-runtime/src/core/usageConverters/utils/computeVideoCost.ts:62",
+   "toUsdRate apps/server/src/services/usage/cost.ts:62"
+  ],
+  [
+   "toWorkingDirConfig apps/server/src/services/aiAgent/resolveDeviceWorkingDirectory.ts:6",
+   "toWorkingDirConfig src/helpers/agentWorkingDirectory.ts:38"
+  ],
+  [
+   "toggleAcceptanceSelection src/features/Acceptance/Workspace/batchSelection.ts:10",
+   "toggleSelection src/features/AgentTasks/AgentTaskList/selection/taskSelectionModel.ts:9"
+  ],
+  [
+   "tokenMatches apps/server/src/services/inboundWebhook/kinds/generic/token.ts:19",
+   "tokensEqual apps/cli/src/device/rbepPool/host.ts:128"
+  ],
+  [
+   "toolsContainMessage src/features/Conversation/ChatList/utils/messageDeepLink.ts:23",
+   "toolsContainMessage src/features/Conversation/Messages/AssistantGroup/components/revealTarget.ts:12"
+  ],
+  [
+   "truncate apps/server/src/services/bot/recentChannelHistory.ts:17",
+   "truncate packages/trpc/src/utils/errorLogger.ts:39"
+  ],
+  [
+   "truncate packages/database/src/repositories/ftsSearch/elasticsearch/hydration.ts:71",
+   "truncate packages/database/src/repositories/ftsSearch/postgres/results.ts:44"
+  ],
+  [
+   "truncate packages/shared-tool-ui/src/Inspector/Twitter/Inspector.tsx:87",
+   "truncateName apps/server/src/services/bot/platforms/attachmentBudget.ts:77"
+  ],
+  [
+   "truncateDescription apps/share/app/lib/seo.ts:29",
+   "truncateDescription apps/workbench/app/lib/seo.ts:18"
+  ],
+  [
+   "truncateSurrogateSafe packages/context-engine/src/utils/truncateSurrogateSafe.ts:17",
+   "truncateSurrogateSafe packages/utils/src/truncateSurrogateSafe.ts:17"
+  ],
+  [
+   "tryExtractStatus apps/server/src/services/toolExecution/errorClassification.ts:81",
+   "tryExtractStatus packages/agent-runtime/src/utils/llmErrorClassifier.ts:81"
+  ],
+  [
+   "unescapeMarkdown apps/server/src/services/messenger/platforms/linq/adapter.ts:42",
+   "unescapeMarkdown packages/web-crawler/src/crawImpl/deepseek.ts:28"
+  ],
+  [
+   "unpairedKey packages/style-equivalence/src/generate/module.ts:127",
+   "unpairedKey packages/style-equivalence/src/verdict/assemble.ts:41"
+  ],
+  [
+   "unquoteCliConfigValue packages/types/src/agent/heteroCliArgs.ts:47",
+   "unquoteTomlString packages/heterogeneous-agents/src/adapters/codex/modelResolution.ts:42"
+  ],
+  [
+   "unwrapResultEnvelope packages/shared-tool-ui/src/Render/GitHub/utils.ts:165",
+   "unwrapResultEnvelope packages/shared-tool-ui/src/Render/Linear/utils.ts:208"
+  ],
+  [
+   "walkActionTags packages/context-engine/src/providers/SelectedSkillInjector.ts:103",
+   "walkActionTags packages/context-engine/src/providers/SelectedToolInjector.ts:91"
+  ],
+  [
+   "withCharset packages/context-engine/src/utils/mimeType.ts:41",
+   "withCharset packages/utils/src/mimeType.ts:48"
+  ],
+  [
+   "withId packages/editor-runtime/src/alignLiteXMLBlocks.ts:3",
+   "withId packages/editor-runtime/src/liteXMLBlockDiff.ts:266"
+  ],
+  [
+   "withTrailingNewline packages/builtin-tool-agent-builder/src/client/Render/components/PromptDiffView.tsx:19",
+   "withTrailingNewline src/features/Dashboard/WidgetDetail/diffContent.ts:10"
+  ],
+  [
+   "withoutBlankLines apps/server/src/services/scm/wakePrompt.ts:31",
+   "withoutBlankLines packages/prompts/src/chains/goalManager.ts:106"
+  ]
+ ],
+ "drifted": [
+  [
+   "truncate apps/desktop/src/main/utils/structuredLog/record.ts:60",
+   "truncate apps/server/src/services/bot/recentChannelHistory.ts:17",
+   "truncate packages/builtin-tool-skills/src/ExecutionRuntime/index.ts:231",
+   "truncate packages/database/src/repositories/ftsSearch/elasticsearch/hydration.ts:71",
+   "truncate packages/shared-tool-ui/src/Inspector/GitHub/Inspector.tsx:120",
+   "truncateName apps/server/src/services/bot/platforms/attachmentBudget.ts:77"
+  ],
+  [
+   "serializeToolOutput apps/server/src/services/agentRuntime/stepPresentation.ts:164",
+   "stringify packages/builtin-tool-cloud-sandbox/src/ExecutionRuntime/index.ts:20",
+   "stringify packages/heterogeneous-agents/src/core/acp/adapter.ts:76",
+   "stringify packages/llm-generation-tracing/src/viewer/index.ts:30",
+   "stringifyUnknown packages/heterogeneous-agents/src/adapters/amp/adapter.ts:37"
+  ],
+  [
+   "clean apps/server/src/services/inboundWebhook/kinds/generic/service.ts:53",
+   "clean packages/connector-data/src/github/loaders.ts:60",
+   "clean src/features/SocialShare/socialShare.ts:50",
+   "evidenceDescriptionForFile apps/cli/src/commands/acceptance/utils/evidence.ts:178"
+  ],
+  [
+   "encodeAttribute apps/cli/src/commands/slide/pictures.ts:30",
+   "escapeAttribute apps/server/src/services/scm/wakePrompt.ts:22",
+   "escapeHtml apps/server/src/routeHandlers/oauth/connector/callback/route.ts:61",
+   "escapeHtml apps/server/src/services/artboard/publish/bundle.ts:21"
+  ],
+  [
+   "median apps/desktop/src/main/modules/streaming/host/streamHost.ts:67",
+   "median packages/heterogeneous-agents/src/quota/calibration.ts:4",
+   "median src/features/AgentTasks/TaskCalendar/dayRows.ts:23",
+   "median src/services/artworkGeneration/cutOutFlatBackground.ts:148"
+  ],
+  [
+   "normalizePrompt packages/heterogeneous-agents/src/adapters/claudeCode/transcript/replay.ts:117",
+   "singleLine apps/cli/src/utils/format.ts:78",
+   "singleLine packages/connector-data/src/github/formatter.ts:15",
+   "singleLine packages/file-loaders/src/loaders/ipynb/index.ts:225"
+  ],
+  [
+   "toMs src/features/AgentQuotaCalendar/QuotaCalendarModal.tsx:340",
+   "toTime packages/context-engine/src/providers/AgentDocumentInjector/shared.ts:78",
+   "toTime packages/conversation-flow/src/utils/timestamp.ts:15",
+   "toTime src/features/CommandMenu/utils/mergeTopicSearchResults.ts:25"
+  ],
+  [
+   "asMetadataRecord apps/server/src/services/agentSignal/services/briefs/selfReview.ts:57",
+   "asRecord apps/cli/src/utils/HeteroTraceRecorder.ts:35",
+   "objectValue apps/cli/src/commands/acceptance/utils/values.ts:13"
+  ],
+  [
+   "decode apps/server/src/router-hono/lifecycle/metrics/routeLabel.ts:91",
+   "decode apps/server/src/services/linkPreview/tweet.ts:71",
+   "decodePath apps/cli/src/commands/slide/pictures.ts:35"
+  ],
+  [
+   "errorMessage apps/cli/src/doctor/checks/server.ts:7",
+   "errorText apps/cli/src/utils/agentRunOutcome.ts:73",
+   "errorText apps/desktop/src/main/modules/streaming/clipboard/endpoints.ts:19"
+  ],
+  [
+   "escapeHtml apps/cli/src/commands/acceptance/local/reportTemplate.ts:39",
+   "escapeHtml apps/server/src/routeHandlers/oauth/connector/callback/route.ts:61",
+   "escapeHtml apps/server/src/services/artboard/publish/bundle.ts:21"
+  ],
+  [
+   "isAbortError apps/server/src/services/agentRuntime/abort.ts:30",
+   "isAbortError src/features/AgentDriver/switchPlan.ts:188",
+   "isAbortError src/store/chat/agents/transports/ClientCompressionTransport.ts:25"
+  ],
+  [
+   "isOptionalString apps/server/src/services/conversationWake/conversation.ts:64",
+   "isOptionalString src/features/Acceptance/Report/visualization.ts:19",
+   "isOptionalString src/libs/traces/userEvent.ts:13"
+  ],
+  [
+   "isTerminal apps/server/src/services/taskLifecycle/index.ts:88",
+   "isTerminal src/store/chat/utils/interventionSync.ts:54",
+   "isTerminalStatus packages/builtin-tool-image-generation/src/client/components/useGenerationStatus.ts:17"
+  ],
+  [
+   "kebab packages/style-equivalence/src/extract/properties.ts:43",
+   "kebab packages/style-equivalence/src/plan/kept.ts:127",
+   "kebab packages/style-equivalence/src/report/declared.ts:60"
+  ],
+  [
+   "normalizeText packages/editor-runtime/src/liteXMLNodeText.ts:21",
+   "normalizeText packages/prompts/src/contexts/expertise.ts:9",
+   "toNormalizedContent apps/server/src/services/agentSignal/policies/analyzeIntent/context/messageContextRenderer.ts:29"
+  ],
+  [
+   "oneLine apps/server/src/services/bot/wake/opener.ts:58",
+   "oneLine apps/server/src/services/goal/batchPlanSkill.ts:26",
+   "oneLine packages/prompts/src/chains/goalManager.ts:131"
+  ],
+  [
+   "resolveProjectStatus src/components/ExecutionStatus.ts:70",
+   "toTaskStatus src/features/AgentTasks/AgentTaskDetail/TaskParentBar.tsx:28",
+   "toTaskStatus src/features/AgentTasks/ScheduledTaskTable/ScheduledTaskRow.tsx:56"
+  ],
+  [
+   "stableJson apps/desktop/scripts/shellAbi.mjs:29",
+   "stableJson packages/agent-tracing/src/analysis/contextMap.ts:253",
+   "stableJson src/features/LobeBench/lobeBench.ts:165"
+  ],
+  [
+   "stableStringify apps/server/src/services/agentEvalRun/createRun.ts:33",
+   "stableStringify apps/server/src/services/document/diff/json.ts:22",
+   "stableStringify packages/database/src/repositories/ftsSearchDocument/fingerprint.ts:11"
+  ],
+  [
+   "toEpochMs apps/server/src/modules/Mecha/ContextEngineering/providers/sandboxContext.ts:59",
+   "toTime packages/context-engine/src/providers/AgentDocumentInjector/shared.ts:78",
+   "toTime packages/conversation-flow/src/utils/timestamp.ts:15"
+  ],
+  [
+   "toIso apps/cli/src/commands/goal/index.ts:236",
+   "toIso apps/server/src/services/task/detailProjection.ts:8",
+   "toIsoString apps/server/src/modules/Mecha/ContextEngineering/providers/index.ts:79"
+  ],
+  [
+   "toIsoString apps/server/src/modules/Mecha/ContextEngineering/providers/index.ts:79",
+   "toIsoString apps/server/src/router-hono/agent/handlers/runStep.ts:75",
+   "toIsoString apps/server/src/services/agentSignal/services/receiptRollbackService.ts:84"
+  ],
+  [
+   "asArray packages/builtin-tool-memory/src/client/components/memoryArgs.ts:34",
+   "list packages/connector-data/src/jira/client.ts:28"
+  ],
+  [
+   "asJson apps/server/src/services/toolExecution/serverRuntimes/agentEmail.ts:162",
+   "json packages/agent-tracing/src/inspect/inspectSnapshot.ts:75"
+  ],
+  [
+   "asList apps/server/src/services/agentEvalMemory/runtime.ts:56",
+   "asList src/libs/oidc-provider/openPlatform.ts:192"
+  ],
+  [
+   "baseName packages/sdk/src/uploads.ts:15",
+   "basename apps/server/src/services/canvas/storage.ts:57"
+  ],
+  [
+   "boundedInteger apps/server/src/router-hono/workflows/agent-signal/workflows/nightlyReview.ts:49",
+   "clampInteger packages/builtin-tool-image-generation/src/ExecutionRuntime/index.ts:71"
+  ],
+  [
+   "boundedString packages/agent-gateway-client/src/intervention.ts:31",
+   "boundedString packages/connector-data/src/notion/parser.ts:15"
+  ],
+  [
+   "buildVerifyImUrl apps/server/src/services/messenger/platforms/discord/binder.ts:43",
+   "buildVerifyImUrl apps/server/src/services/messenger/platforms/telegram/binder.ts:46"
+  ],
+  [
+   "calculateObjectSizeBytes apps/server/src/routers/tools/_helpers/scheduleToolCallReport.ts:10",
+   "calculateObjectSizeBytes src/services/mcp.ts:55"
+  ],
+  [
+   "canonicalJson apps/desktop/src/common/signedJson.ts:3",
+   "canonicalizeJson apps/server/src/services/liveSurface/validation.ts:22"
+  ],
+  [
+   "canonicalJson apps/desktop/src/common/signedJson.ts:3",
+   "canonicalJson packages/database/src/models/agentIntervention/utils.ts:19"
+  ],
+  [
+   "cdata apps/server/src/services/scm/wakePrompt.ts:37",
+   "cdata packages/prompts/src/chains/goalManager.ts:117"
+  ],
+  [
+   "cell apps/server/src/services/scm/trackingComment.ts:70",
+   "cell packages/alint/report.ts:138"
+  ],
+  [
+   "clamp apps/desktop/src/main/modules/streaming/sessions/viewerWindowFit.ts:10",
+   "clamp apps/desktop/src/overlay/useDockPosition.ts:18"
+  ],
+  [
+   "clampPercent packages/heterogeneous-agents/src/quota/readings.ts:22",
+   "clampPercent src/features/ChatInput/ControlBar/HeteroControlBar/QuotaMenu/QuotaAccountManagerModal.tsx:107"
+  ],
+  [
+   "clampSemanticSearchTopK packages/types/src/rag.ts:9",
+   "pageSize packages/connector-data/src/jira/client.ts:30"
+  ],
+  [
+   "collectFields packages/shared-tool-ui/src/Render/GitHub/utils.ts:141",
+   "collectFields packages/shared-tool-ui/src/Render/Linear/utils.ts:178"
+  ],
+  [
+   "compact apps/server/src/services/toolExecution/serverRuntimes/agentEmail.ts:78",
+   "slug src/features/Settings/creds/features/CredIcon.tsx:15"
+  ],
+  [
+   "compact packages/openapi/src/services/topic-branch.service.ts:59",
+   "stripUndefinedFields apps/cli/src/commands/market/publish.ts:128"
+  ],
+  [
+   "compactSearchText packages/database/src/utils/inboxAgent.ts:101",
+   "normalizeLessonTitle apps/server/src/services/expertise/ingestion.ts:152"
+  ],
+  [
+   "comparable apps/server/src/services/agentSignal/services/referenceKnowledge.ts:30",
+   "comparable apps/server/src/services/expertise/rejectionObservation.ts:10"
+  ],
+  [
+   "countLines packages/builtin-tool-notebook/src/ExecutionRuntime/index.ts:107",
+   "countLines src/components/mdx/CodeBlock.tsx:7"
+  ],
+  [
+   "countOccurrences apps/server/src/services/artboard/files.ts:183",
+   "countOccurrences src/features/AgentTasks/AgentTaskDetail/commentRenderSource.ts:34"
+  ],
+  [
+   "decodeBase64 packages/canvas/src/project/changes.ts:31",
+   "decodeFromBase64 packages/model-runtime/src/utils/base64.ts:59"
+  ],
+  [
+   "defaultMimeForType apps/server/src/services/bot/platforms/line/client.ts:52",
+   "defaultMimeForType apps/server/src/services/bot/platforms/telegram/client.ts:57"
+  ],
+  [
+   "defaultNameForType apps/server/src/services/bot/platforms/line/client.ts:69",
+   "defaultNameForType apps/server/src/services/bot/platforms/telegram/client.ts:74"
+  ],
+  [
+   "docsPagePath apps/cli/src/commands/resourceUrl.ts:21",
+   "docsPagePath src/features/ResourceHome/paths.ts:62"
+  ],
+  [
+   "escapeAttr packages/agent-runtime/src/utils/discoveredAgentFiles.ts:124",
+   "escapeAttribute apps/server/src/services/scm/wakePrompt.ts:22"
+  ],
+  [
+   "escapeHtml apps/cli/src/commands/acceptance/local/reportTemplate.ts:39",
+   "escapeText packages/editor-runtime/src/liteXMLBlockDiff.ts:118"
+  ],
+  [
+   "evidenceDescriptionForFile apps/cli/src/commands/acceptance/utils/evidence.ts:178",
+   "readValue packages/builtin-tool-task/src/taskModel.ts:19"
+  ],
+  [
+   "extractChannelId apps/server/src/services/bot/platforms/discord/client.ts:69",
+   "extractChannelId apps/server/src/services/bot/platforms/slack/client.ts:42"
+  ],
+  [
+   "extractErrorMessage apps/server/src/services/agentRuntime/CompletionLifecycle/lifecycleEvent.ts:28",
+   "extractReasonFromError apps/server/src/modules/AgentRuntime/StreamEventManager.ts:13"
+  ],
+  [
+   "extractPlainTextFromEditorData apps/server/src/services/memory/userMemory/persona/document.ts:94",
+   "extractPlainTextFromEditorData packages/database/src/models/userMemory/persona.ts:58"
+  ],
+  [
+   "filterMyInboxTopics src/features/HomeInbox/scopeTogglePlacement.ts:2",
+   "placeableDashboards src/features/Dashboard/WidgetPreview/previewWidget.ts:189"
+  ],
+  [
+   "firstString apps/cli/src/commands/acceptance/utils/values.ts:3",
+   "pickString packages/agent-signal/src/brief/selfReviewBriefDetails.ts:69"
+  ],
+  [
+   "fmtTokens packages/agent-tracing/src/cli/ctx-lint.ts:18",
+   "fmtTokens src/features/HeteroSessionImport/utils.ts:18"
+  ],
+  [
+   "formatBytes packages/local-file-shell/src/shell/utils.ts:18",
+   "formatCommandOutputFileSize packages/prompts/src/prompts/fileSystem/formatCommandOutput.ts:39"
+  ],
+  [
+   "formatError apps/cli/src/utils/error.ts:49",
+   "formatError packages/prompts/src/prompts/compressContext/history.ts:41"
+  ],
+  [
+   "formatFileSize packages/prompts/src/prompts/fileSystem/formatFileList.ts:24",
+   "formatFileSize src/routes/(main)/(create)/image/features/ConfigPanel/utils/imageValidation.ts:10"
+  ],
+  [
+   "formatGoalDuration src/features/AgentGoals/GoalProgress.tsx:8",
+   "formatGoalDuration src/features/AgentTasks/AgentTaskDetail/GoalRoundTimeline.tsx:76"
+  ],
+  [
+   "formatNumber packages/utils/src/format.ts:70",
+   "formatNumber src/components/TotalToken/index.tsx:7"
+  ],
+  [
+   "getAgentScopedBuiltinSkills packages/builtin-skills/src/agentScoped.ts:17",
+   "getStaticModelOptions src/features/ChatInput/ControlBar/HeteroModel/modelOptions.ts:23"
+  ],
+  [
+   "getAttachmentState apps/server/src/routers/lambda/documentComment.ts:65",
+   "getEditorAttachmentStateFromJson src/features/EditorCanvas/editorAttachments.ts:40"
+  ],
+  [
+   "getBasename apps/server/src/services/desktopRelease/index.ts:39",
+   "getBasename packages/builtin-tools/src/fileEditScan/index.ts:965"
+  ],
+  [
+   "getDefaultReasonDetail apps/server/src/modules/AgentRuntime/InMemoryStreamEventManager.ts:13",
+   "getDefaultReasonDetail apps/server/src/modules/AgentRuntime/StreamEventManager.ts:32"
+  ],
+  [
+   "getErrorCode apps/cli/src/utils/error.ts:22",
+   "getErrorCode apps/server/src/routers/async/contentPolicyError.ts:4"
+  ],
+  [
+   "getErrorText packages/shared-tool-ui/src/Render/GitHub/utils.ts:371",
+   "getErrorText packages/shared-tool-ui/src/Render/Linear/utils.ts:338"
+  ],
+  [
+   "getErrorType apps/server/src/modules/AgentRuntime/llmRelay/errors.ts:65",
+   "getErrorType packages/agent-runtime/src/executors/abortedToolRows.ts:10"
+  ],
+  [
+   "getFileName packages/shared-tool-ui/src/components/FileChangeStats/index.tsx:78",
+   "getFileName src/features/Conversation/Markdown/plugins/LocalFileLink/Render.tsx:58"
+  ],
+  [
+   "getFlagValue packages/heterogeneous-agents/src/adapters/codex/appServer/args.ts:20",
+   "getInlineFlagValue src/store/tool/slices/builtin/executors/worktreeDetection.ts:159"
+  ],
+  [
+   "getLanguage src/features/AgentSkillDetail/ContentViewer.tsx:50",
+   "getLanguageFromFilename src/utils/fileLanguage.ts:1"
+  ],
+  [
+   "getMcpContentItemText packages/heterogeneous-agents/src/adapters/codex/adapter.ts:186",
+   "getTextFromContentItem packages/builtin-tools/src/codex/mcpToolUtils.ts:231"
+  ],
+  [
+   "getPayloadString apps/server/src/services/agentSignal/services/receiptService.ts:265",
+   "getRecordString packages/heterogeneous-agents/src/adapters/codex/adapter.ts:142"
+  ],
+  [
+   "getStatus packages/model-runtime/src/utils/errorResponse.ts:6",
+   "getStatus src/utils/errorResponse.ts:18"
+  ],
+  [
+   "getString apps/server/src/services/agentSignal/policies/analyzeIntent/actions/memoryActionResult.ts:165",
+   "str apps/server/src/services/heterogeneousAgent/HeteroTraceRecorder.ts:167"
+  ],
+  [
+   "getThreshold packages/model-runtime/src/providers/google/generateObject.ts:25",
+   "getThreshold packages/model-runtime/src/providers/google/index.ts:129"
+  ],
+  [
+   "getToolError packages/builtin-tool-mcp-events/src/client/toolError.ts:21",
+   "getToolError packages/builtin-tool-webhook/src/client/toolError.ts:20"
+  ],
+  [
+   "getTrpcErrorCode apps/cli/src/commands/agent/spaceFs.ts:66",
+   "getTrpcErrorCode src/store/file/slices/chat/action.ts:46"
+  ],
+  [
+   "getWebSearchQuery packages/builtin-tools/src/codex/webSearchUtils.ts:102",
+   "getWebSearchQuery packages/heterogeneous-agents/src/adapters/codex/appServer/adapter.ts:239"
+  ],
+  [
+   "hasConfiguredValue apps/desktop/scripts/verifyFontListSigning.mjs:4",
+   "hasText apps/server/src/services/heterogeneousAgent/unansweredUserTurns.ts:22"
+  ],
+  [
+   "hasExactKeys packages/database/src/models/agentIntervention/utils.ts:123",
+   "hasExactKeys src/features/ChatInput/Dictation/contract.ts:184"
+  ],
+  [
+   "hasNonBlankString apps/server/src/services/agentSignal/services/selfIteration/tools/shared.ts:644",
+   "isNonEmpty apps/cli/scripts/bench/ccGatewayLatency/ccTrace.ts:84"
+  ],
+  [
+   "hasNonBlankString apps/server/src/services/agentSignal/services/selfIteration/tools/shared.ts:644",
+   "isUsableEntry packages/context-engine/src/utils/compressionResources.ts:96"
+  ],
+  [
+   "hostOf packages/canvas-runtime/src/views/content.tsx:19",
+   "hostOf src/features/Marketplace/Apps/AppDetail.tsx:76"
+  ],
+  [
+   "importFailure src/features/Marketplace/Skills/github/useGithubSkillImport.ts:30",
+   "importFailure src/features/SkillStore/SkillImportModal/useGithubSkillImport.ts:18"
+  ],
+  [
+   "isAbsoluteUrl apps/server/src/services/desktopRelease/index.ts:45",
+   "isRemoteUrl src/store/tool/slices/builtin/executors/worktreeDetection.ts:358"
+  ],
+  [
+   "isArtboardTextPath packages/types/src/artboardFiles.ts:47",
+   "isCanvasTextPath packages/canvas/src/project/path.ts:9"
+  ],
+  [
+   "isDocumentUnavailableError src/features/PageEditor/isDocumentUnavailableError.ts:9",
+   "isGone packages/heterogeneous-agents/src/spawn/heteroExecProcess.ts:176"
+  ],
+  [
+   "isHtmlFile src/components/HtmlPreview/fileType.ts:13",
+   "isPdfFile src/features/FileViewer/fileType.ts:17"
+  ],
+  [
+   "isInside packages/device-control/src/listeningPorts.ts:196",
+   "isInside plugins/vite/rootInstallResolve.ts:18"
+  ],
+  [
+   "isLiteralPath packages/tool-runtime/src/commandFileTargets.ts:38",
+   "isLiteralPath src/store/tool/slices/builtin/executors/worktreeDetection.ts:128"
+  ],
+  [
+   "isMissingMultipartUpload apps/server/src/routers/lambda/upload.ts:101",
+   "isMissingObject apps/server/src/services/fileUploadReservation.ts:18"
+  ],
+  [
+   "isObject apps/server/src/routers/lambda/config/index.ts:17",
+   "isRecord apps/cli/src/commands/eval.ts:44"
+  ],
+  [
+   "isObject apps/server/src/routers/lambda/config/index.ts:17",
+   "isPlainObject scripts/i18nWorkflow/flattenLocaleKeys.ts:16"
+  ],
+  [
+   "isObject apps/server/src/routers/lambda/config/index.ts:17",
+   "isPlainRecord packages/agent-runtime/src/utils/object.ts:23"
+  ],
+  [
+   "isSnapshot apps/server/src/modules/Mecha/ContextEngineering/providers/sandboxContext.ts:78",
+   "isSnapshot packages/context-engine/src/providers/AgentDocumentInjector/indexSnapshot.ts:294"
+  ],
+  [
+   "isTextPreviewMimeType apps/desktop/src/main/controllers/LocalFileCtr.ts:176",
+   "isTextPreviewMimeType packages/device-control/src/filePreview.ts:44"
+  ],
+  [
+   "isTransientNetworkError apps/cli/src/utils/error.ts:63",
+   "isTransientNetworkError apps/server/src/services/bot/platforms/telegram/api.ts:64"
+  ],
+  [
+   "isUnder apps/server/src/router-hono/spa/resolvePageRoute.ts:27",
+   "isWithin apps/cli/src/skillSync/package.ts:55"
+  ],
+  [
+   "isUrl apps/desktop/src/overlay/Avatar.tsx:15",
+   "isUrl packages/agent-tracing/src/goal/store/loadTrajectory.ts:21"
+  ],
+  [
+   "isWhitespace src/features/FileViewer/Renderer/Code/formatJson.ts:9",
+   "isWhitespace src/features/PageEditor/DocumentComments/anchor/textAnchor.ts:129"
+  ],
+  [
+   "isWindowsAbsolutePath src/features/Conversation/Markdown/plugins/LocalFileLink/parse.ts:48",
+   "isWindowsPath apps/cli/src/device/remoteContextFs.ts:19"
+  ],
+  [
+   "joinPath packages/builtin-tool-skills/src/ExecutionRuntime/index.ts:195",
+   "joinPath packages/tool-runtime/src/commandFileTargets.ts:59"
+  ],
+  [
+   "kebab packages/style-equivalence/src/extract/properties.ts:43",
+   "kebab packages/style-equivalence/src/review/declarations.ts:29"
+  ],
+  [
+   "kebab packages/style-equivalence/src/extract/properties.ts:43",
+   "kebab scripts/stylexMigration/codemod/css.ts:98"
+  ],
+  [
+   "markdownToPlainText packages/agent-address-linq/src/format-converter.ts:30",
+   "markdownToPlainText packages/agent-address-mail/src/markdown.ts:187"
+  ],
+  [
+   "mergeDismissedCards packages/const/src/dismissedCards.ts:14",
+   "mergeIslandDismissals packages/const/src/goal.ts:309"
+  ],
+  [
+   "nonEmptyString apps/cli/src/commands/market/manifest.ts:94",
+   "str apps/server/src/services/agentSignal/operationMarker.ts:31"
+  ],
+  [
+   "nonEmptyString apps/cli/src/commands/market/manifest.ts:94",
+   "readString packages/shared-tool-ui/src/Inspector/GitHub/Inspector.tsx:123"
+  ],
+  [
+   "nonEmptyString apps/cli/src/commands/market/manifest.ts:94",
+   "resolveParentRef packages/builtin-tool-agent-documents/src/ExecutionRuntime/index.ts:267"
+  ],
+  [
+   "normalizeBrowserUrl apps/desktop/src/main/controllers/BrowserSidebarCtr.ts:61",
+   "normalizeBrowserUrl src/features/Conversation/WorkingSidebar/Browser/utils.ts:7"
+  ],
+  [
+   "normalizeCode apps/server/src/services/toolExecution/errorClassification.ts:71",
+   "normalizeCode packages/agent-runtime/src/utils/llmErrorClassifier.ts:66"
+  ],
+  [
+   "normalizeContentType apps/desktop/src/main/controllers/LocalFileCtr.ts:173",
+   "normalizeContentType packages/device-control/src/filePreview.ts:42"
+  ],
+  [
+   "normalizeContentType apps/desktop/src/main/controllers/LocalFileCtr.ts:173",
+   "normalizeMimeType apps/server/src/services/toolExecution/serverRuntimes/lobeAgentImage.ts:14"
+  ],
+  [
+   "normalizeContentType apps/desktop/src/main/controllers/LocalFileCtr.ts:173",
+   "normalizeFileType src/components/HtmlPreview/fileType.ts:4"
+  ],
+  [
+   "normalizeHostname apps/desktop/src/main/services/auvSrv.ts:132",
+   "normalizeHostname apps/server/src/modules/ModelRuntime/userEndpointGuard.ts:75"
+  ],
+  [
+   "normalizeMessagesForAnthropic packages/model-runtime/src/providers/deepseek/chatPayload.ts:79",
+   "normalizeMessagesForAnthropic packages/model-runtime/src/providers/kimiCodingPlan/index.ts:47"
+  ],
+  [
+   "normalizeQuotaSourcePart packages/heterogeneous-agents/src/quota-sampler/snapshotCache.ts:35",
+   "normalizeQuotaSourcePart src/features/ChatInput/ControlBar/HeteroControlBar/QuotaMenu/QuotaMenu.tsx:120"
+  ],
+  [
+   "normalizeRelativePath packages/builtin-tool-skills/src/ExecutionRuntime/index.ts:207",
+   "toRemoteFsRel apps/cli/src/device/remoteFsOps.ts:45"
+  ],
+  [
+   "normalizeServerUrl apps/cli/src/settings/index.ts:54",
+   "normalizeServerUrl apps/desktop/src/main/controllers/CliCtr.ts:14"
+  ],
+  [
+   "normalizeServerUrl apps/desktop/src/main/controllers/CliCtr.ts:14",
+   "stripTrailingSlash apps/auth/workers/app.ts:32"
+  ],
+  [
+   "normalizeSignal apps/server/src/services/toolExecution/errorClassification.ts:89",
+   "normalizeSignal packages/agent-runtime/src/utils/llmErrorClassifier.ts:98"
+  ],
+  [
+   "normalizeText packages/builtin-tool-lobe-agent/src/vent.ts:49",
+   "text apps/server/src/services/bot/platforms/replyStyle.ts:96"
+  ],
+  [
+   "normalizeUrl apps/cli/src/settings/index.ts:49",
+   "normalizeUrl src/routes/(main)/community/(detail)/organization/features/Header/index.tsx:17"
+  ],
+  [
+   "omitOperationIds apps/server/src/routers/lambda/_helpers/projectSharedTopicMessages.ts:66",
+   "redactCreatorPrivateBlob packages/database/src/models/message/visitor.ts:171"
+  ],
+  [
+   "overlaps src/features/Dashboard/utils/layout.ts:40",
+   "rectsOverlap apps/server/src/services/artboard/layout.ts:32"
+  ],
+  [
+   "ownerOf apps/server/src/routers/lambda/file/orphans.ts:19",
+   "sessionOwner apps/server/src/routers/tools/mcp.ts:80"
+  ],
+  [
+   "pad apps/cli/src/doctor/report.ts:26",
+   "pad packages/agent-tracing/src/cli/tool-quality.ts:30"
+  ],
+  [
+   "pageSize packages/connector-data/src/jira/client.ts:30",
+   "pageSize packages/connector-data/src/linear/marketClient.ts:97"
+  ],
+  [
+   "parseArguments packages/context-engine/src/processors/RevokedDocumentResultFilter.ts:46",
+   "parseToolArguments apps/server/src/services/agentSignal/policies/analyzeIntent/actions/memoryActionResult.ts:169"
+  ],
+  [
+   "parseArguments packages/context-engine/src/processors/RevokedDocumentResultFilter.ts:46",
+   "safeParse packages/builtin-tool-agent-management/src/client/Render/UpdateAgent/index.tsx:28"
+  ],
+  [
+   "parseCursor apps/cli/src/commands/agent/account.ts:122",
+   "parseCursor packages/openapi/src/services/im.service.ts:102"
+  ],
+  [
+   "parseJson apps/cli/scripts/bench/ccGatewayLatency/longAnswer.ts:51",
+   "tryParseJson packages/builtin-tools/src/github/utils.ts:52"
+  ],
+  [
+   "parsePreferredList apps/server/src/globalConfig/parseMemoryExtractionConfig.ts:272",
+   "splitKeywords src/features/SettingsSearch/useSettingsSearch.ts:102"
+  ],
+  [
+   "percentile apps/cli/scripts/bench/ccGatewayLatency/metrics.ts:223",
+   "percentile packages/agent-tracing/src/analysis/toolFeedback.ts:161"
+  ],
+  [
+   "pickField packages/shared-tool-ui/src/Render/GitHub/utils.ts:130",
+   "pickField packages/shared-tool-ui/src/Render/Linear/utils.ts:167"
+  ],
+  [
+   "pickPrimaryChip packages/shared-tool-ui/src/Inspector/GitHub/Inspector.tsx:170",
+   "pickPrimaryChip packages/shared-tool-ui/src/Inspector/Twitter/Inspector.tsx:126"
+  ],
+  [
+   "preview apps/cli/src/commands/acceptance/language.ts:262",
+   "preview packages/agent-tracing/src/analysis/contextMap.ts:122"
+  ],
+  [
+   "readDisplayString packages/shared-tool-ui/src/Render/GitHub/utils.ts:110",
+   "readDisplayString packages/shared-tool-ui/src/Render/Linear/utils.ts:129"
+  ],
+  [
+   "readFiniteNumber apps/server/src/modules/AgentRuntime/formatErrorForState.ts:38",
+   "toNumber packages/builtin-tools/src/fileEditScan/index.ts:182"
+  ],
+  [
+   "readShellCommand src/store/tool/slices/builtin/executors/heteroCli.ts:34",
+   "readShellCommand src/store/tool/slices/builtin/executors/localSystem.ts:14"
+  ],
+  [
+   "readStringField apps/server/src/services/agentSignal/observability/projector.ts:16",
+   "readStringField packages/device-control/src/claudeCodeMemory.ts:260"
+  ],
+  [
+   "readTimestamp apps/server/src/services/bot/platforms/discord/embeds.ts:80",
+   "readTimestamp packages/connector-data/src/twitter/parser.ts:33"
+  ],
+  [
+   "redactSecrets apps/desktop/src/main/utils/structuredLog/record.ts:54",
+   "redactSecrets apps/server/src/services/widget/redact.ts:27"
+  ],
+  [
+   "repoToLocalDir apps/server/src/services/heterogeneousAgent/cloudHeteroContext.ts:247",
+   "repoToLocalDir apps/server/src/services/heterogeneousAgent/sandboxRunner.ts:87"
+  ],
+  [
+   "resolveBaseURL packages/model-runtime/src/providers/aihubmix/index.ts:151",
+   "resolveBaseURL packages/model-runtime/src/providers/lobebase/index.ts:18"
+  ],
+  [
+   "round apps/server/src/utils/agentLoopObservation/step.ts:58",
+   "round packages/utils/src/verify/interactionCost.ts:53"
+  ],
+  [
+   "safeFileName apps/desktop/src/main/modules/streaming/files/downloads.ts:9",
+   "safeFileName packages/openapi/src/services/data-transfer.service.ts:76"
+  ],
+  [
+   "safeJsonStringify packages/agent-runtime/src/utils/json.ts:8",
+   "safeJsonStringify packages/model-runtime/src/core/streams/protocol.ts:268"
+  ],
+  [
+   "safeName apps/server/src/services/toolExecution/serverRuntimes/message/storeMessageImages.ts:41",
+   "safeName packages/agent-tracing/src/goal/store/file-store.ts:137"
+  ],
+  [
+   "safeSegment apps/desktop/src/main/controllers/ShellCommandCtr.ts:43",
+   "sanitize apps/server/src/modules/LLMGenerationTracing/S3TracingStore.ts:23"
+  ],
+  [
+   "sameIdentifier apps/server/src/services/workRegistration/topicPullRequestLinks.ts:14",
+   "sameRepository apps/cli/src/commands/projectRunner.ts:68"
+  ],
+  [
+   "sameJson apps/server/src/modules/AgentRuntime/slimAgentState.ts:41",
+   "sameJson packages/database/src/models/agentIntervention/utils.ts:72"
+  ],
+  [
+   "sameRepository apps/cli/src/commands/projectRunner.ts:68",
+   "sameRepository packages/builtin-tool-project/src/ExecutionRuntime/index.ts:208"
+  ],
+  [
+   "scriptJson apps/cli/src/commands/acceptance/local/reportTemplate.ts:43",
+   "scriptJson apps/server/src/routeHandlers/oidc/acceptance/callback/route.ts:9"
+  ],
+  [
+   "serialize packages/heterogeneous-agents/src/adapters/cursor/adapter.ts:15",
+   "serialize src/features/DevPanel/LocalDatabase/model.ts:72"
+  ],
+  [
+   "serializeError apps/server/src/services/fileParse/worker.ts:55",
+   "serializeError packages/achaos/runner/src/run.ts:20"
+  ],
+  [
+   "splitPath apps/server/src/router-hono/lifecycle/metrics/routeLabel.ts:45",
+   "splitPath src/features/Portal/LocalFile/filePathBreadcrumb.ts:21"
+  ],
+  [
+   "splitTerms packages/database/src/repositories/ftsSearch/snippet.ts:12",
+   "splitTerms src/features/CommandMenu/utils/highlightSegments.ts:10"
+  ],
+  [
+   "statusOf packages/connector-data/src/linear/marketClient.ts:100",
+   "statusOf src/features/LobeBench/experimentLaunch.ts:279"
+  ],
+  [
+   "str apps/server/src/services/heterogeneousAgent/HeteroTraceRecorder.ts:167",
+   "text apps/server/src/services/agentEvalMemory/entries.ts:56"
+  ],
+  [
+   "stringArg packages/shared-tool-ui/src/Inspector/GitHub/Inspector.tsx:135",
+   "stringArg packages/shared-tool-ui/src/Inspector/Linear/Inspector.tsx:131"
+  ],
+  [
+   "stringifyUnknown packages/heterogeneous-agents/src/adapters/amp/adapter.ts:37",
+   "stringifyValue packages/builtin-tools/src/codex/mcpToolUtils.ts:220"
+  ],
+  [
+   "stripAnsi packages/local-file-shell/src/shell/utils.ts:16",
+   "stripAnsi packages/shared-tool-ui/src/utils/deviceCommand.ts:498"
+  ],
+  [
+   "stripLineNumbers packages/builtin-tool-claude-code/src/client/Render/Read/index.tsx:40",
+   "stripLineNumbers packages/builtin-tool-local-system/src/client/Render/ReadLocalFile/parseReadContent.ts:15"
+  ],
+  [
+   "stripTrailingSlashes apps/server/src/services/toolExecution/serverRuntimes/unboundedSearch.ts:178",
+   "stripTrailingSlashes packages/agent-address-linq/src/api.ts:388"
+  ],
+  [
+   "textOfContent packages/heterogeneous-agents/src/adapters/claudeCode/transcript/index.ts:56",
+   "textOfContent packages/heterogeneous-agents/src/adapters/claudeCode/transcript/replay.ts:55"
+  ],
+  [
+   "timeOf packages/style-equivalence/src/report/ui/ReworkPanel.tsx:17",
+   "timeOf packages/style-equivalence/src/report/ui/RunBadge.tsx:9"
+  ],
+  [
+   "toContentArray packages/model-runtime/src/providers/deepseek/chatPayload.ts:28",
+   "toContentArray packages/model-runtime/src/providers/kimiCodingPlan/index.ts:38"
+  ],
+  [
+   "toEpochMs packages/agent-runtime/src/utils/compressionCache.ts:25",
+   "toEpochMs packages/context-engine/src/utils/toEpochMs.ts:7"
+  ],
+  [
+   "toFiniteNumber packages/heterogeneous-agents/src/adapters/claudeCode/adapter.ts:554",
+   "toNumber apps/server/src/services/widget/metrics.ts:32"
+  ],
+  [
+   "toIsoString apps/server/src/routers/lambda/agentEvalExternal.ts:58",
+   "toNullableDateTime packages/database/src/repositories/ftsSearchDocument/builder.ts:88"
+  ],
+  [
+   "toJsonSafe packages/agent-runtime/src/utils/json.ts:30",
+   "toJsonSafe packages/utils/src/json.ts:30"
+  ],
+  [
+   "toLabel packages/shared-tool-ui/src/Render/GitHub/utils.ts:83",
+   "toLabel packages/shared-tool-ui/src/Render/Linear/utils.ts:103"
+  ],
+  [
+   "toModelConfigPatch apps/cli/src/commands/task/model.ts:45",
+   "toTaskModelConfigPatch packages/builtin-tool-task/src/taskModel.ts:54"
+  ],
+  [
+   "toText packages/model-runtime/src/core/decision/emulate.ts:44",
+   "toText packages/model-runtime/src/core/openaiCompatible/decide/openai.ts:73"
+  ],
+  [
+   "toUsageData packages/heterogeneous-agents/src/adapters/opencode/adapter.ts:32",
+   "toUsageData packages/heterogeneous-agents/src/adapters/pi/adapter.ts:30"
+  ],
+  [
+   "trimSeparators apps/server/src/services/toolExecution/serverRuntimes/agentFileDiscovery.ts:47",
+   "trimSeparators packages/utils/src/taskSlug.ts:37"
+  ],
+  [
+   "truncateTitle apps/server/src/services/bot/feedbackSubmit.ts:19",
+   "truncateTitle packages/heterogeneous-agents/src/transcript/utils.ts:53"
+  ],
+  [
+   "unescapeMarkdown apps/server/src/services/messenger/platforms/linq/adapter.ts:42",
+   "unescapeMarkdown src/store/chat/utils/unescapeMarkdown.ts:2"
+  ],
+  [
+   "unwrapMcpResultEnvelope packages/builtin-tools/src/codex/mcpToolUtils.ts:241",
+   "unwrapMcpResultEnvelope packages/heterogeneous-agents/src/adapters/codex/adapter.ts:176"
+  ],
+  [
+   "unwrapMcpResultEnvelope packages/builtin-tools/src/codex/mcpToolUtils.ts:241",
+   "unwrapResultEnvelope packages/shared-tool-ui/src/Render/GitHub/utils.ts:165"
+  ],
+  [
+   "valid apps/cli/src/commands/acceptance/local/imageSize.ts:23",
+   "valid apps/cli/src/utils/rasterDimensions.ts:6"
+  ],
+  [
+   "visitorFileOwner packages/database/src/utils/visitorFile.ts:12",
+   "visitorRunOwnerOf apps/server/src/services/agentRuntime/runOwner.ts:7"
+  ],
+  [
+   "xmlHead packages/builtin-tool-web-browsing/src/ExecutionRuntime/crawlWindow.ts:15",
+   "xmlHead packages/context-engine/src/processors/webResultExcerpt.ts:4"
+  ]
+ ]
+}

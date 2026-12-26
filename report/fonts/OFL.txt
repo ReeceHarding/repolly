@@ -1,8 +1,10 @@
-The fonts in this folder are subsets of these families, all under the SIL Open Font License 1.1 (http://scripts.sil.org/OFL):
+The fonts in this folder are subsets of these families, all under the SIL Open Font License 1.1 (https://openfontlicense.org):
 
-Copyright 2020 The Dela Gothic Project Authors (https://github.com/syakuzen/DelaGothic)
-Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro)
+Copyright 2022 The Mona Sans Project Authors (https://github.com/github/mona-sans), with Reserved Font Name "Mona"
 Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+"Repolly Sans" and "Repolly Sans Wide" are cut out of Mona Sans. They have another name because the licence asks for one
+when somebody changes the font.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

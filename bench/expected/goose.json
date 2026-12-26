@@ -42,10 +42,6 @@
    "isRecord ui/desktop/src/acp/mcp-apps.ts:22"
   ],
   [
-   "nameToKey ui/desktop/src/components/settings/extensions/utils.ts:13",
-   "normalizeExtensionName ui/desktop/src/components/settings/extensions/subcomponents/ExtensionList.tsx:140"
-  ],
-  [
    "powershellQuote ui/desktop/src/utils/githubUpdater.ts:68",
    "quote ui/desktop/scripts/sign-windows-installer.js:25"
   ],
@@ -68,12 +64,12 @@
    "errorMessage ui/desktop/src/utils/conversionUtils.ts:15"
   ],
   [
-   "extractCommand ui/desktop/src/components/ExtensionInstallModal.tsx:137",
-   "extractCommand ui/desktop/src/components/settings/extensions/utils.ts:334"
-  ],
-  [
    "formatBytes ui/desktop/src/components/onboarding/LocalModelPicker.tsx:91",
    "formatBytes ui/desktop/src/components/settings/localInference/HuggingFaceModelSearch.tsx:75"
+  ],
+  [
+   "isFatalError ui/desktop/src/gooseServe.ts:120",
+   "isFatalError ui/desktop/src/remoteBackends.ts:288"
   ],
   [
    "isRecord ui/desktop/src/acp/adapter/shared.ts:170",

@@ -74,6 +74,20 @@ const METHODS = {
 const KIND = (sign) =>
   /^[<>]/.test(sign) ? 'one off' : /=/.test(sign) ? 'equal or not' : /[&|?]/.test(sign) ? 'and, or' : 'sums'
 
+// Changes that change nothing: x ?? null and x || null, "abc".slice(1) and "abc".substring(1), i <= list.length at the
+// end of a loop, and replaceAll with a pattern that already means all of them.
+const nothing = (x, src) => {
+  if (ts.isBinaryExpression(x)) {
+    const sign = x.operatorToken.getText(src)
+    if (sign === '??') return /^(null|undefined|false|0|''|"")$/.test(x.right.getText(src))
+    return /^<=?$/.test(sign) && ts.isForStatement(x.parent) && /\.length$/.test(x.right.getText(src))
+  }
+  const [first, second] = ts.isCallExpression(x.parent) && x.parent.expression === x ? x.parent.arguments : []
+  if (/^replace(All)?$/.test(x.name.text)) return !first || !ts.isStringLiteralLike(first)
+  if (/^(slice|substring)$/.test(x.name.text))
+    return Boolean(first) && ts.isNumericLiteral(first) && (!second || ts.isNumericLiteral(second))
+  return false
+}
 // Every small change that could be made inside a node: { kind, start, end, text }.
 function changes(root, src) {
   const out = []
@@ -84,7 +98,7 @@ function changes(root, src) {
       const sign = x.operatorToken.getText(src)
       // 'a' - 'b' is always wrong, and nobody would learn anything from that.
       const texts = sign === '+' && [x.left, x.right].some((y) => /^['"`]/.test(y.getText(src)))
-      if (SIGNS[sign] && !texts) add(KIND(sign), x.operatorToken, SIGNS[sign])
+      if (SIGNS[sign] && !texts && !nothing(x, src)) add(KIND(sign), x.operatorToken, SIGNS[sign])
     } else if (ts.isPrefixUnaryExpression(x) && x.operator === ts.SyntaxKind.ExclamationToken)
       add('not', x, x.operand.getText(src))
     else if (ts.isNumericLiteral(x)) add('number', x, String(Number(x.text) + 1))
@@ -94,7 +108,7 @@ function changes(root, src) {
       const name = x.name.text
       if (x.questionDotToken)
         out.push({ kind: '?.', start: x.questionDotToken.pos, end: x.questionDotToken.end, text: '.' })
-      if (Object.hasOwn(METHODS, name)) add('method', x.name, METHODS[name])
+      if (Object.hasOwn(METHODS, name) && !nothing(x, src)) add('method', x.name, METHODS[name])
       if (
         /^(trim|toLowerCase|toUpperCase)$/.test(name) &&
         ts.isCallExpression(x.parent) &&

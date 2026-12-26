@@ -4,6 +4,11 @@ import { createHash } from 'node:crypto'
 import { given } from './live.mjs'
 
 const MAX = 200
+// In a graph every node leads to every other one, and written out as a tree that never ends.
+const PARTS = 30_000
+let parts = 0
+let total = 0
+export const written = () => total
 const md5 = (b) => createHash('md5').update(b).digest('base64').slice(0, 10)
 let blind = 0
 export const blindSpots = () => {
@@ -19,7 +24,7 @@ export const sawStandIn = () => {
   foreign = false
   return saw
 }
-const cannotSee = (name) => {
+export const cannotSee = (name) => {
   blind++
   return { $o: String(name ?? '') }
 }
@@ -31,6 +36,9 @@ const builtin = (f) =>
   /\{\s*\[native code\]\s*\}$/.test(Function.prototype.toString.call(f))
 
 export function ser(x, above = []) {
+  if (!above.length) parts = 0
+  total++
+  if (++parts > PARTS) return cannotSee('too much')
   if (x === undefined) return { $u: 1 }
   if (x === null || typeof x === 'boolean') return x
   if (typeof x === 'string') return x.length > 700 ? `${x.slice(0, 120)}…${x.length}#${md5(x)}` : x
@@ -66,7 +74,12 @@ export function ser(x, above = []) {
   const o = Object.create(null)
   if (x instanceof Error) o.$e = [String(x.name), String(x.message)]
   const keys = Object.keys(x)
-  for (const k of keys.slice(0, MAX)) o[k] = go(x[k])
+  for (const k of keys.slice(0, MAX))
+    try {
+      o[k] = go(x[k])
+    } catch {
+      o[k] = cannotSee('getter')
+    }
   if (keys.length > MAX) o.$more = keys.length
   const proto = Object.getPrototypeOf(x)
   if (!keys.length && !o.$e && proto !== null && proto !== Object.prototype)

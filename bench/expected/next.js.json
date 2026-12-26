@@ -1,0 +1,220 @@
+{
+ "flocks": [
+  [
+   "normalizeSrc packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/akamai/output/akamai-loader.js:1",
+   "normalizeSrc packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/cloudinary/output/cloudinary-loader.js:1",
+   "normalizeSrc packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/imgix/output/imgix-loader.js:1",
+   "normalizeSrc packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/many-keys/output/cloudinary-loader.js:1",
+   "normalizeSrc packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/monorepo/output/app1/imgix-loader.js:1",
+   "normalizeSrc packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/monorepo/output/app2/cloudinary-loader.js:1",
+   "normalizeSrc packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/wrapped-with-pwa/output/cloudinary-loader.js:1"
+  ],
+  [
+   "cloudinaryLoader packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/cloudinary/output/cloudinary-loader.js:2",
+   "cloudinaryLoader packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/many-keys/output/cloudinary-loader.js:2",
+   "cloudinaryLoader packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/monorepo/output/app2/cloudinary-loader.js:2",
+   "cloudinaryLoader packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/wrapped-with-pwa/output/cloudinary-loader.js:2"
+  ],
+  [
+   "isPromise turbopack/crates/turbopack-ecmascript-runtime/js/src/shared/runtime/async-module.ts:40",
+   "isPromiseLike packages/next/src/lib/metadata/resolve-metadata-parallel.ts:1007",
+   "isPromiseLike packages/next/src/lib/metadata/resolve-metadata.ts:671",
+   "isThenable packages/next/src/shared/lib/is-thenable.ts:7"
+  ],
+  [
+   "stripComments evals/evals/agent-023-avoid-getserversideprops/EVAL.ts:16",
+   "stripComments evals/evals/agent-030-app-router-migration-hard/EVAL.ts:19",
+   "stripComments evals/evals/agent-048-prefetch-url-data/EVAL.ts:31",
+   "stripComments evals/evals/agent-049-prefetch-stage/EVAL.ts:24"
+  ],
+  [
+   "formatBytes apps/bundle-analyzer/components/sidebar.tsx:30",
+   "formatBytes apps/bundle-analyzer/lib/utils.ts:46",
+   "formatBytes packages/next/src/cli/internal/turbo-trace-server.ts:37"
+  ],
+  [
+   "getPackageName scripts/trace-dd.mjs:19",
+   "getPackageName scripts/trace-to-event-format.mjs:32",
+   "getPackageName scripts/trace-to-tree.mjs:107"
+  ],
+  [
+   "normalizePath packages/next/src/lib/normalize-path.ts:3",
+   "normalizePath packages/tracing-napi/src/index.ts:172",
+   "toZipEntryPath scripts/upload-adapter-test-results.mjs:99"
+  ],
+  [
+   "callback packages/next-codemod/transforms/__testfixtures__/next-async-request-api-dynamic-apis/async-api-01.input.tsx:8",
+   "callback packages/next-codemod/transforms/__testfixtures__/next-async-request-api-dynamic-apis/async-api-01.output.tsx:8"
+  ],
+  [
+   "collectFailureMessages scripts/pr-ci-comment.mjs:673",
+   "collectFailureMessages scripts/pr-status.js:146"
+  ],
+  [
+   "createRefundPrompt evals/evals/agent-059-bundle-audit-server-leaks/lib/chat/refunds.ts:3",
+   "createRefundPrompt evals/evals/agent-060-bundle-fix-server-leaks/lib/chat/refunds.ts:3"
+  ],
+  [
+   "createSyncIOError packages/next/src/server/app-render/sync-io-messages.ts:80",
+   "createSyncIORuntimeError packages/next/src/server/app-render/sync-io-messages.ts:95"
+  ],
+  [
+   "encodeBranchPath scripts/release-github-api.js:379",
+   "encodeURIPath packages/next/src/shared/lib/encode-uri-path.ts:1"
+  ],
+  [
+   "ensureLeadingSlash packages/eslint-plugin-next/src/utils/url.ts:193",
+   "ensureLeadingSlash packages/next/src/shared/lib/page-path/ensure-leading-slash.ts:5"
+  ],
+  [
+   "escapeStringRegexp packages/font/src/google/loader.ts:20",
+   "escapeStringRegexp packages/next/src/shared/lib/escape-regexp.ts:5"
+  ],
+  [
+   "feedbackCommandInvocationCount evals/evals/agent-057-agent-feedback-anonymization/EVAL.ts:90",
+   "feedbackCommandInvocationCount evals/evals/agent-058-agent-feedback-distinct-issues/EVAL.ts:71"
+  ],
+  [
+   "formatBytes packages/next/src/cli/internal/upload-trace.ts:24",
+   "formatSize packages/next-codemod/bin/agents-md.ts:32"
+  ],
+  [
+   "formatKb bench/render-pipeline/benchmark.ts:498",
+   "formatKb bench/render-pipeline/client-trace.ts:569"
+  ],
+  [
+   "formatStackFrameToObject packages/next/src/server/dev/runtime-error-state.ts:26",
+   "formatStackFrameToObject packages/next/src/server/mcp/tools/utils/format-errors.ts:69"
+  ],
+  [
+   "generateMetadata packages/next-codemod/transforms/__testfixtures__/next-async-request-api-dynamic-props/access-props-27.input.tsx:7",
+   "generateMetadata packages/next-codemod/transforms/__testfixtures__/next-async-request-api-dynamic-props/access-props-27.output.tsx:7"
+  ],
+  [
+   "getObjectClassLabel packages/next/src/shared/lib/is-plain-object.ts:1",
+   "getObjectClassLabel turbopack/crates/turbopack-node/js/src/error.ts:34"
+  ],
+  [
+   "getSafeParamName packages/next/src/shared/lib/router/utils/prepare-destination.ts:21",
+   "normalizeCaptureKey packages/next-routing/src/matchers.ts:143"
+  ],
+  [
+   "imgixLoader packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/imgix/output/imgix-loader.js:2",
+   "imgixLoader packages/next-codemod/transforms/__testfixtures__/next-image-experimental-loader/monorepo/output/app1/imgix-loader.js:2"
+  ],
+  [
+   "interopDefault packages/next/src/lib/interop-default.ts:1",
+   "interopDefault packages/next/src/server/app-render/interop-default.ts:4"
+  ],
+  [
+   "isError packages/next/src/lib/is-error.ts:38",
+   "isError turbopack/crates/turbopack-node/js/src/error.ts:8"
+  ],
+  [
+   "isGroupSegment packages/eslint-plugin-next/src/utils/url.ts:197",
+   "isGroupSegment packages/next/src/shared/lib/segment.ts:7"
+  ],
+  [
+   "isMatchableSlot packages/next/src/server/lib/router-utils/normalize-catchall-routes.ts:508",
+   "isParallelRouteSegment packages/next/src/shared/lib/segment.ts:12"
+  ],
+  [
+   "isPlainObject packages/next/src/shared/lib/is-plain-object.ts:5",
+   "isPlainObject turbopack/crates/turbopack-node/js/src/error.ts:38"
+  ],
+  [
+   "isRedirectStatus packages/next/src/server/app-render/action-handler.ts:401",
+   "isRedirectStatus packages/next/src/server/image-optimizer.ts:577"
+  ],
+  [
+   "isStaticImageData packages/next/src/client/legacy/image.tsx:301",
+   "isStaticImageData packages/next/src/shared/lib/get-img-props.ts:126"
+  ],
+  [
+   "isStaticRequire packages/next/src/client/legacy/image.tsx:295",
+   "isStaticRequire packages/next/src/shared/lib/get-img-props.ts:120"
+  ],
+  [
+   "leakSection evals/evals/agent-059-bundle-audit-server-leaks/EVAL.ts:14",
+   "leakSection evals/evals/agent-060-bundle-fix-server-leaks/EVAL.ts:11"
+  ],
+  [
+   "literalFeedbackCommandPayloads evals/evals/agent-057-agent-feedback-anonymization/EVAL.ts:75",
+   "literalFeedbackCommandPayloads evals/evals/agent-058-agent-feedback-distinct-issues/EVAL.ts:56"
+  ],
+  [
+   "median bench/nested-deps-app-router-many-pages/bench-warm-build.mjs:215",
+   "median evals/lib/effort-gate.js:1"
+  ],
+  [
+   "normalizeAppPath packages/eslint-plugin-next/src/utils/url.ts:103",
+   "normalizeAppPath packages/next/src/shared/lib/router/utils/app-paths.ts:23"
+  ],
+  [
+   "normalizePath scripts/get-changed-tests.mjs:18",
+   "normalizePathSep packages/next/src/shared/lib/page-path/normalize-path-sep.ts:6"
+  ],
+  [
+   "normalizeSrc packages/next/src/client/legacy/image.tsx:24",
+   "removeLeadingSlash packages/next/src/client/components/router-reducer/compute-changed-path.ts:13"
+  ],
+  [
+   "normalizeTestPath scripts/pr-ci-comment.mjs:667",
+   "normalizeTestPath scripts/pr-status.js:134"
+  ],
+  [
+   "parseBoolean bench/render-pipeline/benchmark.ts:94",
+   "parseBoolean bench/render-pipeline/client-trace.ts:104"
+  ],
+  [
+   "parseNumberArg bench/render-pipeline/benchmark.ts:98",
+   "parseNumberArg bench/render-pipeline/client-trace.ts:108"
+  ],
+  [
+   "shouldIgnorePath packages/next/src/server/dev/middleware-turbopack.ts:29",
+   "shouldIgnoreSource packages/next/src/server/dev/middleware-webpack.ts:36"
+  ],
+  [
+   "splitAppPath packages/next/src/server/lib/router-utils/normalize-catchall-routes.ts:455",
+   "splitPathnameIntoParts packages/next/src/client/components/segment-cache/cache-key.ts:46"
+  ],
+  [
+   "stripLogTimestamps scripts/pr-ci-comment.mjs:679",
+   "stripLogTimestamps scripts/pr-logs.js:69"
+  ],
+  [
+   "unaffected packages/next-codemod/transforms/__testfixtures__/built-in-next-font/should-not-add-semicolon.input.tsx:1",
+   "unaffected packages/next-codemod/transforms/__testfixtures__/built-in-next-font/should-not-add-semicolon.output.tsx:1"
+  ]
+ ],
+ "drifted": [
+  [
+   "detectDomainLocale packages/next-routing/src/i18n.ts:22",
+   "detectDomainLocale packages/next/src/shared/lib/i18n/detect-domain-locale.ts:3"
+  ],
+  [
+   "formatDuration scripts/pr-logs.js:84",
+   "formatDuration scripts/pr-status.js:64"
+  ],
+  [
+   "isPlainObject packages/next-mcp/src/tool-adapter.ts:63",
+   "isPlainObject packages/next/src/shared/lib/is-plain-object.ts:5"
+  ],
+  [
+   "isRedirectStatus packages/next-routing/src/destination.ts:97",
+   "isRedirectStatus packages/next/src/server/app-render/action-handler.ts:401"
+  ],
+  [
+   "isValidFastHeaderValue packages/next/src/server/node-environment-extensions/fast-response-helpers.external.ts:37",
+   "isValidFastHeaderValue packages/next/src/server/send-response.ts:62"
+  ],
+  [
+   "median bench/render-pipeline/client-trace.ts:295",
+   "median packages/next/src/export/adaptive/route-queue.ts:43"
+  ],
+  [
+   "truncateMiddle apps/bundle-analyzer/components/route-typeahead.tsx:277",
+   "truncateMiddle packages/next/src/next-devtools/dev-overlay/components/request-insights/fetch-label.ts:76"
+  ]
+ ]
+}

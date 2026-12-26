@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A question or an idea
+    url: https://github.com/datonefeed/repolly/discussions
+    about: Ask, suggest something, or show what repolly found in your repo.

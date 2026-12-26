@@ -1,0 +1,357 @@
+{
+ "flocks": [
+  [
+   "isObject apps/web/utils/ai/assistant/chat-tool-guards.ts:136",
+   "isRecord apps/web/components/assistant-chat/tools.tsx:2671",
+   "isRecord apps/web/utils/actions/assistant-chat-confirmation.ts:2027",
+   "isRecord apps/web/utils/ai/assistant/chat-response-guard.ts:45",
+   "isRecord apps/web/utils/prisma-helpers.ts:83"
+  ],
+  [
+   "normalize apps/web/utils/gmail/message-bodies.ts:379",
+   "normalizeMemoryText apps/web/utils/ai/reply/extract-reply-memories.ts:259",
+   "normalizeMemoryText apps/web/utils/ai/reply/reply-memory.ts:736",
+   "normalizeMicrosoftRetryQuery apps/web/utils/outlook/assistant-search.ts:582",
+   "normalizeSeenLabel apps/web/utils/rule/mapRulesToExtensionTabs.ts:101"
+  ],
+  [
+   "normalizeEmail apps/web/utils/auth-signup-policy.ts:52",
+   "normalizeFolderText apps/web/utils/outlook/search-scope.ts:96",
+   "normalizeGroupItemValue apps/web/utils/group/group-item.ts:96",
+   "normalizeLabelValue apps/web/app/(app)/[emailAccountId]/bulk-unsubscribe/common.tsx:698",
+   "normalizeSender apps/web/store/sender-queue.ts:377"
+  ],
+  [
+   "normalizePromptContent apps/web/utils/ai/assistant/compact.ts:307",
+   "normalizeTurnText apps/web/utils/voice/transcript.ts:69",
+   "normalizeWhitespace apps/web/utils/email/render-safe-links.ts:418",
+   "snippetPreview apps/web/utils/snippets/match-snippets.ts:50"
+  ],
+  [
+   "asRecord apps/web/utils/ai/executed-action-outcome.ts:147",
+   "asRecord apps/web/utils/error.ts:629",
+   "asRecord apps/web/utils/log-error-with-dedupe.ts:181"
+  ],
+  [
+   "base64Url apps/web/utils/apns.ts:277",
+   "base64Url apps/web/utils/fcm.ts:351",
+   "base64UrlEncode apps/web/utils/auth/apple-client-secret.ts:82"
+  ],
+  [
+   "decodeURIComponentSafe apps/web/utils/docs-sources/docs-index.ts:157",
+   "safeDecode apps/desktop/src/context-menu.ts:252",
+   "safeDecode apps/web/utils/meeting-recorder/normalize-meeting-url.ts:74"
+  ],
+  [
+   "emptyToNull apps/web/utils/actions/booking.ts:352",
+   "nonempty apps/web/app/api/loops/webhook/email-source.ts:316",
+   "normalizePrompt apps/web/utils/ai/assistant/tools/settings/shared.ts:1017"
+  ],
+  [
+   "escapeCssUrl apps/web/utils/email/rewrite-html.ts:271",
+   "escapeEnvQuotedValue packages/cli/src/utils.ts:311",
+   "escapeSearchValue apps/web/utils/outlook/search-escape.ts:1"
+  ],
+  [
+   "escapeRegExp apps/web/utils/referral/signature.ts:63",
+   "escapeRegExp packages/cli/src/utils.ts:32",
+   "escapeRegex apps/web/utils/filebot/is-filebot-email.ts:188"
+  ],
+  [
+   "fileKey apps/web/app/(app)/[emailAccountId]/compose/upload-draft-attachment.ts:338",
+   "getThreadKey apps/web/app/(app)/[emailAccountId]/mail/use-thread-translation.ts:160",
+   "saveKey apps/web/hooks/useDraftSaveInFlight.ts:36"
+  ],
+  [
+   "formatDate apps/web/ee/billing/stripe/disputes.ts:268",
+   "formatUtcDate apps/web/utils/date.ts:122",
+   "getUtcDay apps/web/utils/redis/usage.ts:623"
+  ],
+  [
+   "getStringValue apps/web/utils/analytics/server-conversion-events.ts:195",
+   "optionalEnvValue apps/web/env-legacy-llms.ts:18",
+   "trimToNonEmptyString apps/web/utils/string.ts:53"
+  ],
+  [
+   "isJsonObject apps/web/utils/decision-model/decision-model.ts:328",
+   "isRecord apps/desktop/src/windows.ts:98",
+   "isRecord apps/web/utils/threads/merge-paginated-sources.ts:350"
+  ],
+  [
+   "isPlainObject apps/web/utils/logger.ts:270",
+   "isPlainObject apps/web/utils/sentry-scrub.ts:72",
+   "isRecord apps/web/utils/llms/sensitive-content.ts:200"
+  ],
+  [
+   "isSlackError apps/web/utils/automation-jobs/slack.ts:135",
+   "isSlackError apps/web/utils/messaging/providers/slack/send.ts:290",
+   "isSlackError apps/web/utils/messaging/rule-notifications.ts:2678"
+  ],
+  [
+   "normalizeBaseUrl apps/web/utils/upstash/index.ts:224",
+   "normalizeBaseUrl apps/worker/src/runtime.mjs:172",
+   "normalizeOrigin apps/web/utils/agent-markdown/content.ts:158"
+  ],
+  [
+   "normalizeStripeId apps/web/app/api/stripe/webhook/controller.ts:436",
+   "normalizeStripeId apps/web/ee/billing/stripe/disputes.ts:272",
+   "normalizeStripeId apps/web/ee/billing/stripe/refunds.ts:181"
+  ],
+  [
+   "parseStoredAttempt apps/web/utils/analytics/auth-funnel.ts:179",
+   "safeJsonParse apps/web/app/api/loops/webhook/route.ts:143",
+   "safeJsonParse apps/web/app/api/recall/webhook/route.ts:130"
+  ],
+  [
+   "addDays apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts:379",
+   "addDays apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts:365"
+  ],
+  [
+   "applyDateWindow apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts:268",
+   "applyDateWindow apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts:249"
+  ],
+  [
+   "asString apps/web/components/assistant-chat/tools.tsx:2610",
+   "normalizeIdentifier apps/web/utils/messaging/action-event-identifiers.ts:44"
+  ],
+  [
+   "assignSearchIn apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts:309",
+   "assignSearchIn apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts:290"
+  ],
+  [
+   "atHour apps/web/app/(app)/[emailAccountId]/mail/snooze-command-palette.ts:150",
+   "atLocalHour apps/web/app/(app)/[emailAccountId]/compose/delivery-times.ts:103"
+  ],
+  [
+   "coversRevision apps/web/hooks/useThread.ts:322",
+   "isRevisionAtLeast packages/mail-core/src/identities.ts:86"
+  ],
+  [
+   "daysBetween apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts:385",
+   "daysBetween apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts:371"
+  ],
+  [
+   "daysUntilNextMonday apps/web/app/(app)/[emailAccountId]/compose/delivery-times.ts:110",
+   "daysUntilNextMonday apps/web/app/(app)/[emailAccountId]/mail/snooze-command-palette.ts:162"
+  ],
+  [
+   "extractAadstsCode apps/web/utils/calendar/oauth-callback-helpers.ts:215",
+   "extractAadstsCode apps/web/utils/oauth/microsoft-oauth.ts:1"
+  ],
+  [
+   "firstSearchParam apps/web/utils/mobile-auth/app-callback-url.ts:56",
+   "getSingleSearchParamValue apps/web/app/(app)/[emailAccountId]/onboarding/page.tsx:74"
+  ],
+  [
+   "formatInputDate apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts:373",
+   "formatInputDate apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts:359"
+  ],
+  [
+   "formatPoints apps/web/scripts/eval-ablate.ts:645",
+   "signed apps/web/scripts/eval-compare-runs.ts:209"
+  ],
+  [
+   "getAccountTimezone apps/web/utils/timezone.ts:45",
+   "getSafeTimezone apps/web/utils/date.ts:271"
+  ],
+  [
+   "getExpectedExpiresAtWhere apps/web/utils/auth/save-tokens.ts:133",
+   "getExpectedExpiresAtWhere apps/web/utils/calendar/save-calendar-tokens.ts:52"
+  ],
+  [
+   "getOutputField apps/web/components/assistant-chat/message-part.tsx:149",
+   "getOutputField apps/web/components/assistant-chat/tools.tsx:120"
+  ],
+  [
+   "getSafeMicrosoftOAuthErrorDescription apps/web/utils/oauth/microsoft-oauth.ts:98",
+   "getSafeOAuthErrorDescription apps/web/utils/calendar/oauth-callback-helpers.ts:250"
+  ],
+  [
+   "groupByCase apps/web/scripts/eval-compare-runs.ts:130",
+   "groupSendReady apps/web/scripts/eval-ablate.ts:388"
+  ],
+  [
+   "hasProcessingLeaseExpired apps/web/utils/actions/assistant-chat-confirmation.ts:1881",
+   "isProcessingLeaseExpired apps/web/components/assistant-chat/bulk-inbox-action-card.tsx:326"
+  ],
+  [
+   "hasSameKeys apps/web/app/(app)/[emailAccountId]/mail/MailShell.tsx:2958",
+   "setsAreEqual apps/web/app/(app)/[emailAccountId]/settings/digest-selection.ts:34"
+  ],
+  [
+   "hasVariables apps/web/utils/template.ts:5",
+   "isPartiallyDynamicField apps/web/utils/risk.ts:224"
+  ],
+  [
+   "hash apps/web/utils/fb.ts:106",
+   "hashToken apps/web/utils/booking/public.ts:1076"
+  ],
+  [
+   "inboxSection packages/mail-sqlite/src/store-read-utils.ts:100",
+   "inboxSection packages/mail-sqlite/src/store.ts:3545"
+  ],
+  [
+   "invalidateDiscardedSlot apps/web/utils/mail-engine/compose-policy.ts:150",
+   "ownsClearedReply apps/web/utils/mail-engine/compose-policy.ts:197"
+  ],
+  [
+   "isHttpsUrl apps/web/scripts/build-playwright-pr-comment.ts:61",
+   "isHttpsUrl apps/web/scripts/playwright-report-dashboard.ts:669"
+  ],
+  [
+   "isPremiumAdminGrant apps/web/utils/premium/index.ts:39",
+   "isPremiumLemonSqueezy apps/web/utils/premium/index.ts:32"
+  ],
+  [
+   "isProxyableRemoteUrl packages/image-proxy/src/proxy-url.ts:67",
+   "isUrl apps/web/utils/booking/emails.ts:272"
+  ],
+  [
+   "isStatusOk apps/web/utils/actions/mail.ts:35",
+   "isSuccessfulStatusCode apps/web/utils/outbound-webhook/call-webhook.ts:162"
+  ],
+  [
+   "normalizeSnippetQuery apps/web/utils/snippets/match-snippets.ts:46",
+   "normalizeSnippetShortcut apps/web/utils/snippets/snippet-shortcut.ts:3"
+  ],
+  [
+   "parseInputDate apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts:342",
+   "parseInputDate apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts:333"
+  ],
+  [
+   "parseRedirectUri apps/web/utils/mcp/oauth-registration.ts:59",
+   "parseUrl apps/web/utils/docs-sources/url.ts:48"
+  ],
+  [
+   "pluralize apps/web/utils/string.ts:95",
+   "pluralize packages/transactional-email/emails/summary.tsx:403"
+  ],
+  [
+   "publishDependencies packages/mail-react/scripts/prepare-package.mjs:68",
+   "publishDependencies packages/mail-sqlite/scripts/prepare-package.mjs:70"
+  ],
+  [
+   "quoteSearchValue apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts:335",
+   "quoteSearchValue apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts:326"
+  ],
+  [
+   "readHtmlTagName apps/web/utils/gmail/mail.ts:488",
+   "readTagName apps/web/app/(app)/[emailAccountId]/assistant/ResultDisplay.tsx:358"
+  ],
+  [
+   "resolveUrl apps/web/utils/docs-sources/docs-index.ts:138",
+   "resolveUrl apps/web/utils/docs-sources/page-text.ts:51"
+  ],
+  [
+   "shouldOwnerHandleTabMessage apps/web/utils/mail-engine/tab-session-policy.ts:4",
+   "timingSafeEqual packages/image-proxy/src/proxy-url.ts:105"
+  ],
+  [
+   "splitSearchTerms apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts:331",
+   "splitSearchTerms apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts:322"
+  ],
+  [
+   "toMessageString apps/web/components/assistant-chat/message-part.tsx:1294",
+   "toMessageString apps/web/utils/ai/assistant/chat-response-guard.ts:93"
+  ],
+  [
+   "toRecord apps/web/utils/gmail/retry.ts:357",
+   "toRecord apps/web/utils/retry/get-retry-after-header.ts:44"
+  ],
+  [
+   "unquoteSearchValue apps/web/utils/tokenize-search-query.ts:42",
+   "unwrapQuotes apps/web/utils/outlook/message.ts:1471"
+  ]
+ ],
+ "drifted": [
+  [
+   "isRecord apps/desktop/src/windows.ts:98",
+   "isRecord apps/web/components/assistant-chat/tools.tsx:2671",
+   "isRecord apps/web/utils/llms/sensitive-content.ts:200"
+  ],
+  [
+   "buildDateQuery apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts:255",
+   "buildDateQuery apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts:236"
+  ],
+  [
+   "buildSizeQuery apps/web/app/(app)/[emailAccountId]/mail/mail-search-query.ts:247",
+   "buildSizeQuery apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts:229"
+  ],
+  [
+   "calculateRetryDelay apps/web/utils/gmail/retry.ts:220",
+   "calculateRetryDelay apps/web/utils/outlook/retry.ts:150"
+  ],
+  [
+   "decodeXmlEntities apps/web/utils/docs-sources/docs-index.ts:148",
+   "decodeXmlEntities apps/web/utils/indexnow.ts:105"
+  ],
+  [
+   "decodedBase64Size apps/web/utils/types/mail.ts:131",
+   "decodedBase64Size packages/email-editor/src/core/email-html.ts:459"
+  ],
+  [
+   "escapeHtml apps/web/scripts/playwright-report-dashboard.ts:677",
+   "escapeHtml packages/email-editor/src/web/squire/SquireEmailEditor.tsx:1116"
+  ],
+  [
+   "findHtmlTagEnd packages/mail-ui/src/sanitize-html.ts:221",
+   "findTagEnd apps/web/utils/attachments/inline.ts:133"
+  ],
+  [
+   "formatDelta apps/web/scripts/eval-pool-ablations.ts:250",
+   "formatPoints apps/web/scripts/eval-ablate.ts:645"
+  ],
+  [
+   "formatPercent apps/web/scripts/eval-ablate.ts:641",
+   "pct apps/web/scripts/eval-compare-runs.ts:205"
+  ],
+  [
+   "getExternalMessageUrl apps/web/components/assistant-chat/tools.tsx:2558",
+   "getInlineEmailExternalUrl apps/web/components/assistant-chat/inline-email-card.tsx:1015"
+  ],
+  [
+   "getLatestMessagePerThread apps/web/utils/ai/choose-rule/bulk-process-emails.ts:99",
+   "getLatestMessagePerThread apps/web/utils/bulk-inbox-action/process-job.ts:624"
+  ],
+  [
+   "getToolFailureMessage apps/web/components/assistant-chat/message-part.tsx:1207",
+   "getToolFailureMessage apps/web/utils/ai/assistant/chat-response-guard.ts:56"
+  ],
+  [
+   "isContactSourceDenied apps/web/utils/gmail/contact.ts:207",
+   "isContactSourceDenied apps/web/utils/outlook/contact.ts:84"
+  ],
+  [
+   "isNotFoundError apps/web/utils/gmail/draft.ts:107",
+   "isNotFoundError apps/web/utils/outlook/errors.ts:32"
+  ],
+  [
+   "isTransientNetworkError apps/desktop/src/network-errors.ts:35",
+   "isTransientNetworkError apps/web/utils/llms/retry.ts:57"
+  ],
+  [
+   "joinLogValues apps/web/utils/ai/choose-rule/ai-choose-rule.ts:439",
+   "joinLogValues apps/web/utils/ai/choose-rule/match-rules.ts:606"
+  ],
+  [
+   "normalizeHostname apps/web/utils/email/render-safe-links.ts:352",
+   "normalizeHostname packages/network/src/host-policy.ts:46"
+  ],
+  [
+   "parseOutlookDate apps/web/app/(app)/[emailAccountId]/mail/outlook-search-query.ts:344",
+   "parseOutlookDate apps/web/utils/outlook/thread-search-query.ts:231"
+  ],
+  [
+   "slugify apps/web/utils/string.ts:107",
+   "slugify scripts/dev-setup.ts:977"
+  ],
+  [
+   "splitOutlookQueryTerms apps/web/utils/outlook/message.ts:436",
+   "tokenizeSearchQuery apps/web/utils/tokenize-search-query.ts:1"
+  ],
+  [
+   "truncate apps/web/utils/ai/executed-action-outcome.ts:169",
+   "truncate apps/web/utils/string.ts:24"
+  ]
+ ]
+}

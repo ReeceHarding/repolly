@@ -12,6 +12,7 @@ process.env.REPOLLY_CACHE = cache
 process.on('exit', () => rmSync(cache, { recursive: true, force: true }))
 
 const { build } = await import('../lib/index.mjs')
+const { question } = await import('../lib/survey.mjs')
 const started = performance.now()
 const ix = await build(REPO)
 const seconds = (performance.now() - started) / 1000
@@ -67,11 +68,14 @@ test('reads files with require and module.exports', () => {
   assert.equal(verdict('initialsOf', 'capitals'), 'certain')
   assert.equal(verdict('shortName', 'cutName'), 'certain')
   assert.ok(ran.has('paddedName'), 'a constant and a helper from the file next to it')
+  assert.equal(verdict('lastWord', 'lastLetter'), 'no', 'both files hand out the same stand-in')
+  assert.ok(ran.has('firstWord'), 'it fails while it makes what it hands out')
 })
 test('leaves code alone that a program wrote', () => {
   assert.ok(!ix.fns.some((f) => f.file.endsWith('api/client.ts')))
 })
 test('loads files that blow up on import', () => {
+  assert.ok(ran.has('portOf'), 'a script that waits for something that never comes')
   assert.ok(ran.has('plural'))
 })
 test('does not mind how the JavaScript engine words an error', () => {
@@ -206,6 +210,16 @@ test('does not fall again for what it once got wrong in Playwright, Storybook, N
     assert.equal(verdict(a, b), 'no', why)
   assert.equal(verdict('hexOf', 'hexToo'), 'certain')
 })
+test('does not fall again for what it once got wrong in Inbox Zero, goose, Langfuse and Formbricks', () => {
+  assert.equal(
+    verdict('withoutFooter', 'withoutEdges'),
+    'no',
+    'a pattern that is only there while the code runs',
+  )
+  assert.equal(verdict('keyOf', 'keyFrom'), 'no', 'a sigma at the end of a word')
+  assert.equal(verdict('toolsIn', 'tableIn'), 'no', 'a name in JSON')
+  assert.equal(verdict('numberIn', 'shortNumberIn'), 'no', 'a number with 33 digits')
+})
 test('looks into errors, patterns and search parameters', () => {
   assert.equal(verdict('toErr', 'wrapErr'), 'no')
   assert.equal(verdict('startsRe', 'endsRe'), 'no')
@@ -226,6 +240,7 @@ test('says maybe when the evidence is not complete', () => {
   assert.equal(verdict('writeAs', 'writeFor'), 'maybe', 'half of it needs a package that is not installed')
   assert.equal(verdict('markRetry', 'markRefused'), 'maybe', 'they write into different books')
   assert.equal(verdict('localeName', 'nameOnceSettled'), 'maybe', 'another function changes the table')
+  assert.equal(verdict('onceEver', 'onlyOnce'), 'maybe', 'they keep it on globalThis')
   assert.equal(
     verdict('readToken', 'readHead'),
     'maybe',
@@ -277,6 +292,49 @@ test('does not fall again for what 20,000 more questions found in n8n and LobeCh
   assert.equal(verdict('isWebUrl', 'isWebLink'), 'no', 'only for a space that does not break the line')
   assert.equal(verdict('isLinearServer', 'isLinearSegment'), 'certain')
 })
+test('takes along what was made while the file was loading', () => {
+  assert.equal(
+    verdict('writtenHere', 'writtenInEnglish'),
+    'no',
+    'a number format for the language of the user',
+  )
+  assert.equal(verdict('sortedHere', 'sortedInEnglish'), 'no', 'words sorted in the language of the user')
+})
+test('rolls the same dice for everybody', () => {
+  assert.equal(verdict('newToken', 'newSecret'), 'certain')
+  assert.equal(verdict('newToken', 'newKey'), 'no')
+})
+test('does not have to see 600 million dashes', () => {
+  assert.equal(verdict('dashes', 'ruler'), 'certain', 'repeat() and a loop')
+  assert.equal(verdict('fillTo', 'fillAtMost'), 'no', 'only from half a million on')
+  assert.equal(verdict('fillTo', 'fillSlowly'), 'maybe', 'the slow one never got that far')
+})
+test('looks at answers that run code when somebody looks at them', () => {
+  assert.equal(verdict('viewOf', 'paneOf'), 'no', 'the title is there, even if the body is not')
+  assert.ok(!ran.has('endless'))
+})
+test('notices when one small thing is changed', () => {
+  for (const [a, b, why] of [
+    ['isStroke', 'isStrokeLoose', "only for '5' in the place of a number"],
+    ['isStroke', 'isStrokeAnyLength', 'only for three points'],
+    ['isFour', 'isFourNearly', 'only when the third one is wrong'],
+    ['roundSix', 'roundSeven', 'only for a number with many digits'],
+    ['isPhone', 'isPhoneToo', 'only for a height of 500 and a width that is just right'],
+    ['fitsBytes', 'fitsBytesNearly', 'only for 255 and the like'],
+    ['isPartOfCircle', 'isPartOrAll', 'only for a full circle'],
+    ['fixDirection', 'keepDirection', 'only for "graph td"'],
+    ['trimmedOf', 'textOf', 'only when there is nothing but a space'],
+    ['policyFor', 'policyOf', 'only when there is one for "*"'],
+    ['isForBot', 'isForLowerBot', 'only for "/start@Foo" and Foo'],
+    ['isInBundle', 'isInUnixBundle', 'only with the slashes of Windows'],
+    ['requestOf', 'requestIn', 'only for a blank text inside of what a helper hands back'],
+    ['toThousandth', 'toThreeDigits', 'only for -0.0625 and the like'],
+    ['isSecret', 'isSecretInBytes', 'only for two halves of a letter'],
+  ])
+    assert.equal(verdict(a, b), 'no', why)
+  assert.equal(verdict('isStroke', 'isStrokeAlso'), 'certain')
+  assert.equal(verdict('onlyLine', 'onlyFullLine'), 'certain', 'no line of spaces is left after trim()')
+})
 test('knows a copy from the thing itself, but does not call them drifted', () => {
   assert.equal(verdict('listOf', 'freshListOf'), 'no')
   assert.equal(verdict('sameInside', 'newInside'), 'no')
@@ -316,6 +374,15 @@ test('skips functions that reach outside, and nothing they did is left behind', 
       `a file was written in ${d}`,
     )
   assert.ok(seconds < 90, `took ${seconds.toFixed(0)} seconds, so the endless loop was not cut short`)
+})
+test('asks everybody as if nobody had been asked before', async () => {
+  const again = ix.fns.map((f) => ({ ...f, forms: f.forms.map(({ n, sig }) => ({ n, sig })) })).reverse()
+  await question(again, ix.dir)
+  const changed = again.filter((f) =>
+    by.get(f.i).forms.some(({ fp }, i) => fp && f.forms[i].fp && f.forms[i].fp !== fp),
+  )
+  // Only the ones that look into a table which another function changes.
+  assert.deepEqual(changed.map((f) => f.name).sort(), ['localeName', 'nameOnceSettled'])
 })
 test('gives the same result every time', async () => {
   const again = await build(REPO)

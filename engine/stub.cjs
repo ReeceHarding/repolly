@@ -8,7 +8,11 @@ const hit = () => {
     throw new StubTouched('stub')
   }
 }
+// Somebody may freeze it, and from then on a proxy has to tell the truth about what is frozen. So there is as little to
+// tell as possible, and its prototype really is the one it says.
 const target = function () {}
+delete target.name
+delete target.length
 // esbuild copies a CommonJS package onto a new object with this prototype, so the prototype has to answer to every name too.
 const proto = new Proxy(Object.create(null), {
   get(t, k) {
@@ -41,7 +45,7 @@ const stub = new Proxy(target, {
         return false
       }
     hit()
-    return stub
+    return typeof k !== 'symbol' ? stub : /ispose/.test(k.description) ? () => {} : undefined // see hole() in jail.mjs
   },
   apply() {
     hit()
@@ -65,8 +69,6 @@ const stub = new Proxy(target, {
   getOwnPropertyDescriptor(t, k) {
     return Reflect.getOwnPropertyDescriptor(t, k)
   },
-  getPrototypeOf() {
-    return proto
-  },
 })
+Object.setPrototypeOf(target, proto)
 module.exports = stub

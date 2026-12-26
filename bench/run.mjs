@@ -5,6 +5,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { build } from '../lib/index.mjs'
+import { drifted } from '../lib/print.mjs'
 import { chosen, fetchRepo, HERE, label } from './repos.mjs'
 
 const args = process.argv.slice(2)
@@ -18,11 +19,12 @@ const sum = { ran: 0, copies: 0, flocks: 0, drifted: 0, asked: 0, seconds: 0 }
 for (const r of chosen(args)) {
   const ix = await build(fetchRepo(r))
   const by = new Map(ix.fns.map((f) => [f.i, f]))
+  const apart = drifted(ix.apart)
   const names = (list) => list.map((i) => label(by.get(i))).sort()
   const order = (a, b) => b.length - a.length || (a[0] < b[0] ? -1 : 1)
   const now = {
     flocks: ix.flocks.map((g) => names(g.fns)).sort(order),
-    drifted: ix.apart.map((q) => q.versions.map((v) => label(by.get(v[0]))).sort()).sort(order),
+    drifted: apart.map((q) => q.versions.map((v) => label(by.get(v[0]))).sort()).sort(order),
   }
   const { files, named, askable, ran, asked } = ix.count
   const m = {
@@ -34,7 +36,7 @@ for (const r of chosen(args)) {
     copies: ix.flocks.reduce((n, g) => n + g.copies, 0),
     flocks: ix.flocks.length,
     reworded: ix.flocks.filter((g) => g.ways > 1).length,
-    drifted: ix.apart.length,
+    drifted: apart.length,
     seconds: Math.round(ix.ms / 1000),
   }
   for (const k in sum) sum[k] += m[k]

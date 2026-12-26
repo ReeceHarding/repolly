@@ -1,0 +1,760 @@
+{
+ "flocks": [
+  [
+   "isSet internal-packages/otlp-importer/src/generated/opentelemetry/proto/collector/logs/v1/logs_service.ts:320",
+   "isSet internal-packages/otlp-importer/src/generated/opentelemetry/proto/collector/metrics/v1/metrics_service.ts:330",
+   "isSet internal-packages/otlp-importer/src/generated/opentelemetry/proto/collector/trace/v1/trace_service.ts:321",
+   "isSet internal-packages/otlp-importer/src/generated/opentelemetry/proto/common/v1/common.ts:599",
+   "isSet internal-packages/otlp-importer/src/generated/opentelemetry/proto/logs/v1/logs.ts:904",
+   "isSet internal-packages/otlp-importer/src/generated/opentelemetry/proto/metrics/v1/metrics.ts:2944",
+   "isSet internal-packages/otlp-importer/src/generated/opentelemetry/proto/resource/v1/resource.ts:112",
+   "isSet internal-packages/otlp-importer/src/generated/opentelemetry/proto/trace/v1/trace.ts:1463",
+   "isSet internal-packages/run-store/src/activeRunStore/create.ts:77"
+  ],
+  [
+   "shouldRevalidate apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.agents.$agentParam/route.tsx:139",
+   "shouldRevalidate apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.deployments_.$deploymentParam/route.tsx:325",
+   "shouldRevalidate apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.tasks.buffered.$taskParam/route.tsx:117",
+   "shouldRevalidate apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.tasks.scheduled.$taskParam/route.tsx:128",
+   "shouldRevalidate apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.tasks.standard.$taskParam/route.tsx:36",
+   "shouldRevalidate apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.webhooks.$webhookParam/route.tsx:130",
+   "shouldRevalidate apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.webhooks.endpoints.$endpointParam/route.tsx:300",
+   "shouldRevalidate apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam/route.tsx:28",
+   "shouldRevalidate apps/webapp/app/routes/_app/route.tsx:30"
+  ],
+  [
+   "errorMessage apps/webapp/app/services/auditLogs/auditLogHost.server.ts:123",
+   "errorMessage apps/webapp/app/services/metricsAggregator.server.ts:282",
+   "errorMessage apps/webapp/app/services/signupConversions.server.ts:67",
+   "errorMessage apps/webapp/app/v3/deploymentChecks.server.ts:1576",
+   "errorToString packages/cli-v3/src/utilities/gitMeta.ts:182",
+   "messageOf apps/supervisor/src/clients/reconnectingInformer.ts:230",
+   "messageOf apps/supervisor/src/services/guestSnapshotCleaner.ts:283",
+   "messageOf apps/supervisor/src/workloadManager/runCrd.ts:1483"
+  ],
+  [
+   "plural apps/webapp/app/components/deployments/IgnoredPatternsEditor.tsx:138",
+   "plural apps/webapp/app/mcp/tools/batchTrigger.server.ts:33",
+   "plural apps/webapp/app/mcp/tools/format/batches.ts:16",
+   "plural apps/webapp/app/mcp/tools/format/bulkActions.ts:82",
+   "plural apps/webapp/app/mcp/tools/format/insights.ts:32",
+   "plural apps/webapp/app/mcp/tools/format/sessions.ts:207",
+   "plural apps/webapp/app/mcp/tools/runStreams.server.ts:29",
+   "plural apps/webapp/app/mcp/tools/runsEdit.server.ts:179"
+  ],
+  [
+   "formatChDateTime apps/webapp/seed-queue-metrics.mts:100",
+   "formatClickhouseDateTime apps/webapp/app/presenters/v3/QueueListPresenter.server.ts:92",
+   "formatClickhouseDateTime apps/webapp/app/presenters/v3/QueueMetricsPresenter.server.ts:28",
+   "formatClickhouseDateTime apps/webapp/app/presenters/v3/RunQueueMetricsPresenter.server.ts:298",
+   "formatClickhouseDateTime apps/webapp/app/routes/api.v1.queues.$queueParam.metrics.ts:35",
+   "formatClickhouseDateTime apps/webapp/app/routes/resources.queues.concurrency-keys.ts:64",
+   "formatDateForCH apps/webapp/app/presenters/v3/ModelRegistryPresenter.server.ts:9"
+  ],
+  [
+   "digest internal-packages/run-engine/src/engine/waitpointCoordinator/manualWaitpointCatalog.ts:74",
+   "hash apps/webapp/app/services/trustedDeploys/action.server.ts:401",
+   "hashApiKey apps/webapp/app/utils/apiKeys.ts:15",
+   "hashToken apps/webapp/app/utils/tokens.server.ts:17",
+   "hashUrl apps/webapp/app/services/clickhouse/clickhouseFactory.server.ts:533",
+   "sha256 apps/webapp/app/v3/webhookSigningSecret.server.ts:112"
+  ],
+  [
+   "isPlainFlagObject apps/webapp/app/v3/featureFlags.ts:690",
+   "isPlainObject apps/webapp/app/v3/services/skewProtectionThresholds.server.ts:30",
+   "isPlainObject packages/linear/src/index.ts:1243",
+   "isRecord apps/webapp/app/services/adminAudit/adminAuditContext.server.ts:301",
+   "isRecord internal-packages/dashboard-agent/src/tool-schemas.ts:494",
+   "isRecord packages/cli-v3/src/mcp/toolArguments.ts:19"
+  ],
+  [
+   "constantTimeEqual internal-packages/webhook-engine/src/engine/index.ts:183",
+   "constantTimeEqual internal-packages/webhook-engine/src/engine/verification/util.ts:5",
+   "digestEquals apps/webapp/app/services/billingServiceAuth.server.ts:34",
+   "safeEqual apps/webapp/app/services/csrf.server.ts:6",
+   "safeEqual apps/webapp/app/services/personalAccessToken.server.ts:772"
+  ],
+  [
+   "formatModelId apps/webapp/app/presenters/v3/ModelRegistryPresenter.server.ts:65",
+   "lockedWorkerKey apps/webapp/app/v3/runOpsMigration/controlPlaneResolver.server.ts:109",
+   "planItemKey apps/webapp/app/components/dashboard-agent/useMonitoringPlanState.ts:39",
+   "spanNodeId apps/webapp/app/components/sessions/v1/trace/buildSessionTree.ts:20",
+   "storedValueKey apps/webapp/app/v3/environmentVariables/environmentVariablesRepository.server.ts:204"
+  ],
+  [
+   "parseResponse apps/webapp/app/v3/services/templatePrebuild.server.ts:1284",
+   "safeJson apps/webapp/app/v3/buffer/bufferTrigger.server.ts:356",
+   "safeJsonParse packages/core/src/v3/apiClient/core.ts:457",
+   "safeJsonParse packages/core/src/v3/utils/ioSerialization.ts:577",
+   "tryJsonParse packages/core/src/v3/errors.ts:1458"
+  ],
+  [
+   "arraysEqual apps/webapp/app/components/navigation/CustomizeSidebarDialog.tsx:105",
+   "arraysEqual internal-packages/run-store/src/activeRunStore/snapshotState.ts:48",
+   "arraysEqual internal-packages/run-store/src/taskRunExecutionSnapshotStore.ts:318",
+   "sameList apps/webapp/app/v3/services/adminProjectAllowedRegions.server.ts:250"
+  ],
+  [
+   "base64FromBytes internal-packages/otlp-importer/src/generated/opentelemetry/proto/common/v1/common.ts:566",
+   "base64FromBytes internal-packages/otlp-importer/src/generated/opentelemetry/proto/logs/v1/logs.ts:871",
+   "base64FromBytes internal-packages/otlp-importer/src/generated/opentelemetry/proto/metrics/v1/metrics.ts:2911",
+   "base64FromBytes internal-packages/otlp-importer/src/generated/opentelemetry/proto/trace/v1/trace.ts:1430"
+  ],
+  [
+   "bytesFromBase64 internal-packages/otlp-importer/src/generated/opentelemetry/proto/common/v1/common.ts:553",
+   "bytesFromBase64 internal-packages/otlp-importer/src/generated/opentelemetry/proto/logs/v1/logs.ts:858",
+   "bytesFromBase64 internal-packages/otlp-importer/src/generated/opentelemetry/proto/metrics/v1/metrics.ts:2898",
+   "bytesFromBase64 internal-packages/otlp-importer/src/generated/opentelemetry/proto/trace/v1/trace.ts:1417"
+  ],
+  [
+   "convertDateToClickhouseDateTime apps/webapp/app/v3/eventRepository/clickhouseEventRepository.server.ts:3592",
+   "formatClickhouseDateTime apps/webapp/seed-ai-spans.mts:58",
+   "formatDateTime apps/webapp/app/services/admin/missingLlmModels.server.ts:142",
+   "formatMilliseconds internal-packages/clickhouse/src/taskEventsSearch.ts:190"
+  ],
+  [
+   "isHighSurrogate apps/webapp/app/mcp/tools/format/logFields.ts:16",
+   "isHighSurrogate apps/webapp/app/mcp/tools/format/runs.ts:58",
+   "isHighSurrogate packages/cli-v3/src/mcp/formatters.ts:49",
+   "isHighSurrogate packages/cli-v3/src/mcp/untrusted.ts:50"
+  ],
+  [
+   "alertError apps/webapp/app/mcp/tools/format/alerts.ts:54",
+   "errorText apps/webapp/app/mcp/gate/withMcpToolAuth.server.ts:183",
+   "plainError apps/webapp/app/mcp/tools/format/toolErrors.ts:8"
+  ],
+  [
+   "asRecord internal-packages/dashboard-agent/src/tool-monitoring-alerts.ts:259",
+   "rec apps/webapp/app/components/runs/v3/ai/aiHelpers.ts:3",
+   "toRecord apps/webapp/app/routes/_app.orgs.$organizationSlug.settings._index/route.tsx:749"
+  ],
+  [
+   "asString apps/webapp/app/utils/firstTouch.ts:54",
+   "asString apps/webapp/app/v3/mollifier/readFallback.server.ts:115",
+   "str apps/webapp/app/components/runs/v3/ai/aiHelpers.ts:7"
+  ],
+  [
+   "capFirst apps/webapp/scripts/runOpsLegacyGuard.ts:1055",
+   "sentence apps/webapp/app/v3/services/redeployDeployment.server.ts:152",
+   "titleCase apps/webapp/app/routes/resources.orgs.$organizationSlug.projects.$projectParam.env.$envParam.webhooks.samples.ts:41"
+  ],
+  [
+   "chunkArray apps/webapp/app/v3/eventRepository/clickhouseEventRepository.server.ts:113",
+   "chunkArray apps/webapp/app/v3/services/batchTriggerV3.server.ts:48",
+   "chunks apps/webapp/app/services/auditLogs/auditLogHost.server.ts:130"
+  ],
+  [
+   "clamp apps/webapp/app/components/navigation/SideMenu.tsx:239",
+   "clamp apps/webapp/app/components/primitives/draggableResizableMath.ts:9",
+   "clamp apps/webapp/app/utils/lerp.ts:13"
+  ],
+  [
+   "escapeClickHouseLike apps/webapp/app/utils/logSearch.ts:57",
+   "escapeLike apps/webapp/app/presenters/v3/DeploymentListPresenter.server.ts:38",
+   "escapeLikePattern apps/webapp/app/presenters/v3/gitHubRepositories.server.ts:62"
+  ],
+  [
+   "escapeTSQL apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.models.$modelId/route.tsx:98",
+   "escapeTSQL apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.models._index/route.tsx:841",
+   "trqlString apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.concurrency_.$queueParam/route.tsx:817"
+  ],
+  [
+   "hashOf internal-packages/run-store/src/activeRunStore/feedReader.ts:48",
+   "hashOf internal-packages/run-store/src/activeRunStore/overlap.ts:69",
+   "parseFields internal-packages/metrics-pipeline/src/consumer.ts:41"
+  ],
+  [
+   "iso apps/webapp/app/mcp/tools/format/waitpoints.ts:27",
+   "isoDate apps/webapp/app/mcp/tools/environments.server.ts:40",
+   "isoTime apps/webapp/app/mcp/tools/format/insights.ts:27"
+  ],
+  [
+   "lsnToUInt64 apps/webapp/app/services/runsReplicationService.server.ts:1895",
+   "lsnToUInt64 apps/webapp/app/services/sessionsReplicationService.server.ts:837",
+   "lsnToUInt64 apps/webapp/app/services/webhookDeliveriesReplicationService.server.ts:947"
+  ],
+  [
+   "parseClickHouseDateTime apps/webapp/app/presenters/v3/ApiErrorGroupPresenter.server.ts:33",
+   "parseClickHouseDateTime apps/webapp/app/presenters/v3/ErrorGroupPresenter.server.ts:48",
+   "parseClickHouseDateTime apps/webapp/app/presenters/v3/ErrorsListPresenter.server.ts:94"
+  ],
+  [
+   "parseJsonText internal-packages/dashboard-agent-contracts/src/alert-context.ts:37",
+   "parsePayload apps/webapp/app/mcp/tools/tasksWrite.server.ts:70",
+   "parseRecordData packages/core/src/v3/sessionStreams/manager.ts:56"
+  ],
+  [
+   "addDays apps/webapp/app/components/deployments/deployActivityDays.ts:24",
+   "shiftDate apps/webapp/app/v3/scheduleUpcoming.server.ts:138"
+  ],
+  [
+   "addSeconds apps/webapp/app/services/oidc/signingKeyService.server.ts:432",
+   "occurrenceExpiresAt internal-packages/alert-contracts/src/schemas.ts:167"
+  ],
+  [
+   "alias internal-packages/webhook-sources/catalog/build-aggregates.ts:6",
+   "sanitizeMetricName apps/webapp/app/routes/projects.v3.$projectRef.metrics/registerProjectMetrics.server.ts:159"
+  ],
+  [
+   "areaOf apps/webapp/app/v3/buffer/bufferStore.server.ts:98",
+   "routeName internal-packages/observability-map/src/adapters/remix.ts:15"
+  ],
+  [
+   "argKeys apps/webapp/app/mcp/sessionTelemetry.ts:19",
+   "argKeys packages/cli-v3/src/utilities/productAnalytics.ts:27"
+  ],
+  [
+   "asRecord apps/webapp/app/v3/runOpsMigration/mintShardAssignment.ts:34",
+   "asRecord apps/webapp/app/v3/runQueuePartitioning/pins.ts:26"
+  ],
+  [
+   "bignumberConfig apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.models.$modelId/route.tsx:102",
+   "bignumberConfig apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.models._index/route.tsx:845"
+  ],
+  [
+   "byteLength packages/trigger-sdk/src/v3/chat-session-ports.ts:134",
+   "utf8Length packages/core/src/v3/sessionStreams/chatSnapshot.ts:224"
+  ],
+  [
+   "calculateEndTimeFromStartTime apps/webapp/app/v3/eventRepository/clickhouseEventRepository.server.ts:3696",
+   "calculateEndTimeFromStartTime apps/webapp/app/v3/eventRepository/traceViewBuilder.ts:11"
+  ],
+  [
+   "capText apps/webapp/app/mcp/tools/format/logFields.ts:18",
+   "capText packages/cli-v3/src/mcp/untrusted.ts:52"
+  ],
+  [
+   "castToError packages/core/src/v3/apiClient/core.ts:370",
+   "castToError packages/core/src/v3/apiClient/errors.ts:253"
+  ],
+  [
+   "clampMaxDuration apps/webapp/app/v3/utils/maxDuration.ts:4",
+   "clampMaxDuration packages/core/src/v3/isomorphic/maxDuration.ts:4"
+  ],
+  [
+   "closestField apps/webapp/app/mcp/toolArguments.server.ts:63",
+   "closestField packages/cli-v3/src/mcp/toolArguments.ts:63"
+  ],
+  [
+   "codePointBefore apps/webapp/app/mcp/gate/fence.server.ts:20",
+   "codePointBefore packages/cli-v3/src/mcp/untrusted.ts:18"
+  ],
+  [
+   "columnKey apps/webapp/app/components/runs/v3/TaskRunsTable.tsx:601",
+   "keyFor apps/webapp/app/components/runs/v3/RunsDisplayOptions.tsx:36"
+  ],
+  [
+   "compactJson apps/webapp/app/mcp/tools/agentChat.server.ts:312",
+   "compactJson packages/cli-v3/src/mcp/tools/agentChat.ts:532"
+  ],
+  [
+   "compareDeploymentVersions apps/webapp/app/v3/utils/deploymentVersions.ts:8",
+   "compareDeploymentVersions packages/core/src/v3/isomorphic/deploymentVersions.ts:7"
+  ],
+  [
+   "countGenAiMessages apps/webapp/app/components/runs/v3/ai/extractAISpanData.ts:525",
+   "countMessages apps/webapp/app/components/runs/v3/ai/extractAISpanData.ts:463"
+  ],
+  [
+   "countLabel apps/webapp/app/v3/environmentVariables/compare.ts:435",
+   "plural apps/webapp/app/mcp/tools/environmentsWrite.server.ts:190"
+  ],
+  [
+   "countryName apps/webapp/app/components/auditLogs/AuditLogCredentialSummary.tsx:343",
+   "countryName apps/webapp/app/components/auditLogs/AuditLogDetail.tsx:284"
+  ],
+  [
+   "createdAtGtFromWhere internal-packages/run-store/src/activeRunStore/snapshots.ts:73",
+   "createdAtGtFromWhere internal-packages/run-store/src/taskRunExecutionSnapshotStore.ts:691"
+  ],
+  [
+   "currentAgentMessagePeriod apps/webapp/app/services/dashboardAgentQuota.server.ts:24",
+   "toUsageMonth apps/webapp/app/utils/billingUsagePeriod.ts:22"
+  ],
+  [
+   "decodeSafely apps/webapp/app/services/adminAudit/adminAudit.server.ts:154",
+   "safeDecode apps/webapp/app/utils/firstTouch.ts:89"
+  ],
+  [
+   "devOnlyError packages/cli-v3/src/mcp/tools/alerts.ts:13",
+   "devOnlyError packages/cli-v3/src/mcp/tools/webhooks.ts:82"
+  ],
+  [
+   "displayKeyTemplate apps/webapp/app/components/webhookEndpoints/v1/EndpointSubscribers.tsx:20",
+   "displaySessionKeyTemplate internal-packages/webhook-engine/src/engine/sessionKey.ts:57"
+  ],
+  [
+   "editDistance apps/webapp/app/mcp/toolArguments.server.ts:91",
+   "editDistance packages/cli-v3/src/mcp/toolArguments.ts:91"
+  ],
+  [
+   "encodeKeyPart packages/redis-worker/src/mollifier/buffer.ts:104",
+   "encodeQueryParam apps/webapp/app/components/alerts/queryAlertLink.ts:33"
+  ],
+  [
+   "envSlugToType apps/webapp/app/v3/vercel/vercelProjectIntegrationSchema.ts:190",
+   "environmentTypeForFilter apps/webapp/app/v3/environmentVariables/environmentFilter.ts:49"
+  ],
+  [
+   "environmentIdFromWhere internal-packages/run-store/src/activeRunStore/snapshots.ts:67",
+   "environmentIdFromWhere internal-packages/run-store/src/taskRunExecutionSnapshotStore.ts:685"
+  ],
+  [
+   "environmentSecretPrefix apps/webapp/app/services/environmentEncryption/secretStore.server.ts:10",
+   "secretKeyEnvironmentPrefix apps/webapp/app/v3/environmentVariables/environmentVariablesRepository.server.ts:104"
+  ],
+  [
+   "escapeRegExp apps/webapp/app/utils/emailPattern.ts:70",
+   "escapeRegex internal-packages/tsql/src/query/schema.ts:1004"
+  ],
+  [
+   "escapeSlackMrkdwn apps/webapp/app/v3/services/alerts/errorGroupSlackMessage.server.ts:31",
+   "escapeSlackText apps/webapp/app/v3/services/alerts/delivery/alertSlackMessage.ts:10"
+  ],
+  [
+   "escapeText apps/webapp/app/mcp/tools/format/runsEditPreview.ts:16",
+   "quoteForPreview apps/webapp/app/mcp/tools/format/webhooks.ts:44"
+  ],
+  [
+   "expiryToIso apps/webapp/app/components/alerts/createAlertRequest.ts:22",
+   "expiryToIso apps/webapp/app/components/dashboard-agent/DashboardAgentPanel.tsx:145"
+  ],
+  [
+   "extractLogs apps/webapp/app/v3/services/finalizeDeploymentV2.server.ts:567",
+   "extractLogs packages/cli-v3/src/deploy/buildImage.ts:824"
+  ],
+  [
+   "fence apps/webapp/app/mcp/tools/dashboards.server.ts:16",
+   "fence apps/webapp/app/mcp/tools/dashboardsWrite.server.ts:17"
+  ],
+  [
+   "finiteOrNull apps/webapp/app/presenters/v3/QueueMetricsPresenter.server.ts:32",
+   "finiteOrNull apps/webapp/app/routes/api.v1.queues.$queueParam.metrics.ts:39"
+  ],
+  [
+   "fnv1a32 apps/webapp/app/v3/services/alerts/engine/alertSchedule.ts:5",
+   "fnv1a32 internal-packages/metrics-pipeline/src/hash.ts:2"
+  ],
+  [
+   "formatAgentType apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam._index/route.tsx:773",
+   "formatAgentType apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.playground/route.tsx:238"
+  ],
+  [
+   "formatCapabilityLine apps/webapp/app/mcp/tools/format/alerts.ts:25",
+   "formatCapabilityLine packages/cli-v3/src/mcp/tools/alerts.ts:57"
+  ],
+  [
+   "formatClickhouseUnsignedIntegerString apps/webapp/app/v3/eventRepository/clickhouseEventRepository.server.ts:3714",
+   "formatDuration apps/webapp/seed-ai-spans.mts:52"
+  ],
+  [
+   "formatCount apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.environment-variables_.attention/route.tsx:1150",
+   "formatCount apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.environment-variables_.compare/route.tsx:1110"
+  ],
+  [
+   "formatCurrency apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.agents.$agentParam/route.tsx:584",
+   "formatModelCost apps/webapp/app/utils/modelFormatters.ts:19"
+  ],
+  [
+   "formatDateTime apps/webapp/app/mcp/tools/format/runs.ts:267",
+   "formatDateTime packages/cli-v3/src/mcp/formatters.ts:224"
+  ],
+  [
+   "formatDuration apps/webapp/app/mcp/tools/format/runs.ts:280",
+   "formatDuration packages/cli-v3/src/mcp/formatters.ts:237"
+  ],
+  [
+   "formatStatus apps/webapp/app/mcp/tools/format/runStatus.ts:6",
+   "formatStatus packages/cli-v3/src/mcp/untrusted.ts:66"
+  ],
+  [
+   "formatValue packages/core/src/v3/telnetLogServer.ts:188",
+   "stringifySmartValue apps/webapp/app/components/runs/v3/smartColumnCell.tsx:14"
+  ],
+  [
+   "formatWaitMs apps/webapp/app/components/queues/QueueMetricCards.tsx:66",
+   "formatWaitMs apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.concurrency/route.tsx:1861"
+  ],
+  [
+   "formatWindow apps/webapp/app/components/alerts/AlertDetailSidebar.tsx:150",
+   "windowLabel internal-packages/emails/src/alertRaisedContent.ts:47"
+  ],
+  [
+   "getPacketExtension packages/core/src/v3/utils/ioSerialization.ts:564",
+   "packetExtensionForDataType apps/webapp/app/runEngine/concerns/waitpointCompletionPacket.server.ts:10"
+  ],
+  [
+   "hashContent apps/webapp/app/v3/services/createBackgroundWorker.server.ts:1858",
+   "shortHash apps/webapp/app/mcp/telemetrySessionStore.ts:35"
+  ],
+  [
+   "hexToRgb apps/webapp/app/components/primitives/AgentDotMatrix.tsx:143",
+   "hexToRgb apps/webapp/app/routes/storybook.ai-agent/route.tsx:806"
+  ],
+  [
+   "humanizeValue apps/webapp/app/components/navigation/favoritePages.tsx:367",
+   "presetLabel apps/webapp/app/components/auditLogs/auditLogChanges.ts:54"
+  ],
+  [
+   "internalForm packages/core/src/v3/isomorphic/runOpsResidency.ts:48",
+   "stripAnchorPrefix packages/core/src/v3/isomorphic/friendlyId.ts:356"
+  ],
+  [
+   "isAuthError packages/trigger-sdk/src/v3/chat-session-ports.ts:322",
+   "isTriggerRealtimeAuthError packages/core/src/v3/apiClient/errors.ts:142"
+  ],
+  [
+   "isCredentialHeader apps/webapp/app/services/realtime/sessionOutCredentials.server.ts:14",
+   "isPublicAccessTokenHeader packages/core/src/v3/sessionStreams/wireProtocol.ts:33"
+  ],
+  [
+   "isEmptyObj packages/core/src/v3/apiClient/core.ts:688",
+   "isEmptyObject apps/webapp/app/v3/eventRepository/common.server.ts:227"
+  ],
+  [
+   "isLogEvent apps/webapp/app/v3/eventRepository/clickhouseEventRepository.server.ts:3692",
+   "isLogEvent apps/webapp/app/v3/eventRepository/traceChunkAssembler.ts:28"
+  ],
+  [
+   "isNumericColumnType apps/webapp/app/components/query/QueryEditor.tsx:1259",
+   "isNumericType apps/webapp/app/components/code/ChartConfigPanel.tsx:38"
+  ],
+  [
+   "isOrganizationAccessToken apps/webapp/app/services/organizationAccessToken.server.ts:101",
+   "isOrganizationAccessToken packages/cli-v3/src/utilities/accessTokens.ts:8"
+  ],
+  [
+   "isOverloaded apps/supervisor/src/workloadManager/runCrd.ts:1259",
+   "isRetryLater apps/webapp/app/mcp/tools/triggerRefusal.server.ts:7"
+  ],
+  [
+   "isPersonalAccessToken apps/webapp/app/services/personalAccessToken.server.ts:677",
+   "isPersonalAccessToken packages/cli-v3/src/utilities/accessTokens.ts:4"
+  ],
+  [
+   "isSelector apps/webapp/app/mcp/gate/fence.server.ts:15",
+   "isSelector packages/cli-v3/src/mcp/untrusted.ts:13"
+  ],
+  [
+   "isoDate apps/webapp/app/routes/storybook.detail-pages/ScheduleStories.tsx:78",
+   "toDate apps/webapp/app/services/attioClient.server.ts:279"
+  ],
+  [
+   "kindToLevel apps/webapp/app/v3/eventRepository/clickhouseEventRepository.server.ts:3663",
+   "kindToLevel apps/webapp/app/v3/eventRepository/traceChunkAssembler.ts:10"
+  ],
+  [
+   "laterOf apps/webapp/app/presenters/v3/AlertsListPresenter.server.ts:40",
+   "latestDate apps/webapp/app/presenters/v3/AlertDetailPresenter.server.ts:301"
+  ],
+  [
+   "locationLabel apps/webapp/app/components/auditLogs/AuditLogCredentialSummary.tsx:332",
+   "locationLabel apps/webapp/app/components/auditLogs/AuditLogDetail.tsx:275"
+  ],
+  [
+   "lowerCaseHeaders internal-packages/webhook-engine/src/engine/signing/index.ts:62",
+   "normalizeHeaders internal-packages/webhook-engine/src/engine/verification/index.ts:20"
+  ],
+  [
+   "lowerFirst apps/webapp/app/components/dashboard-agent/ReportView.tsx:191",
+   "lowerFirst apps/webapp/scripts/runOpsLegacyGuard.ts:225"
+  ],
+  [
+   "mean apps/webapp/app/presenters/v3/reports/health/health-core.ts:90",
+   "mean apps/webapp/app/presenters/v3/reports/health/health-data.ts:35"
+  ],
+  [
+   "meta apps/webapp/app/routes/login._index/route.tsx:74",
+   "meta apps/webapp/app/routes/login.magic/route.tsx:45"
+  ],
+  [
+   "mix apps/webapp/app/components/primitives/AgentDotMatrix.tsx:152",
+   "mix apps/webapp/app/routes/storybook.ai-agent/route.tsx:815"
+  ],
+  [
+   "normalize apps/webapp/scripts/migrationSafetyGuard.core.ts:216",
+   "normalizeCommandLineFlags packages/core/src/v3/machines/index.ts:61"
+  ],
+  [
+   "normalizeConnectionString internal-packages/dashboard-agent-db/migrate-status.mjs:27",
+   "normalizeConnectionString internal-packages/dashboard-agent-db/migrate.mjs:36"
+  ],
+  [
+   "normalizeIconContrast apps/webapp/app/utils/themePreference.ts:35",
+   "normalizeUnderlineLinks apps/webapp/app/utils/themePreference.ts:39"
+  ],
+  [
+   "pageQuery apps/webapp/app/routes/admin.access.tsx:24",
+   "pageQuery apps/webapp/app/routes/admin.back-office.plugins.$page.tsx:17"
+  ],
+  [
+   "parseLevelsFromUrl apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.logs/route.tsx:90",
+   "parseLevelsFromUrl apps/webapp/app/routes/resources.orgs.$organizationSlug.projects.$projectParam.env.$envParam.logs.ts:21"
+  ],
+  [
+   "plural apps/webapp/app/mcp/tools/projectsWrite.server.ts:39",
+   "plural apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.oidc/providers.tsx:181"
+  ],
+  [
+   "previousSecretNote apps/webapp/app/mcp/tools/webhooksWrite.server.ts:55",
+   "previousSecretNote packages/cli-v3/src/mcp/tools/webhooks.ts:78"
+  ],
+  [
+   "projectionArgument internal-packages/run-store/src/archiveRunStore.ts:68",
+   "selectOrIncludeArgs internal-packages/run-store/src/runOpsStore.ts:2537"
+  ],
+  [
+   "queueAdjustedNs apps/webapp/app/components/runs/v3/trace/timelineScale.tsx:42",
+   "queueAdjustedNs apps/webapp/app/routes/storybook.design-engineer-test.$scenario/RunPage.tsx:791"
+  ],
+  [
+   "quoted apps/webapp/app/mcp/tools/format/logFields.ts:28",
+   "quoted packages/cli-v3/src/mcp/untrusted.ts:61"
+  ],
+  [
+   "retryAfterSeconds apps/webapp/app/services/oidc/externalOidcRateLimit.server.ts:27",
+   "retryAfterSeconds apps/webapp/app/v3/webhookIngress.server.ts:58"
+  ],
+  [
+   "runIdFromWhere internal-packages/run-store/src/activeRunStore/snapshots.ts:57",
+   "runIdFromWhere internal-packages/run-store/src/taskRunExecutionSnapshotStore.ts:675"
+  ],
+  [
+   "safeJsonParse packages/trigger-sdk/src/v3/retry.ts:530",
+   "tryParseJson apps/webapp/app/components/dashboard-agent/report-block-adapter.ts:109"
+  ],
+  [
+   "safeStringify packages/linear/src/index.ts:1373",
+   "safeStringify packages/slack/src/index.ts:886"
+  ],
+  [
+   "sameReferences apps/webapp/app/v3/services/finalizeDeployment.server.ts:406",
+   "sameTasks apps/webapp/app/utils/apiKeyAccess.ts:400"
+  ],
+  [
+   "sanitizeQueueName apps/webapp/app/models/taskQueue.server.ts:4",
+   "sanitizeQueueName packages/core/src/v3/isomorphic/queueName.ts:2"
+  ],
+  [
+   "sharedAffix apps/webapp/app/mcp/toolArguments.server.ts:81",
+   "sharedAffix packages/cli-v3/src/mcp/toolArguments.ts:81"
+  ],
+  [
+   "shiftMonth apps/webapp/app/components/schedules/ScheduleUpcomingCalendar.tsx:1250",
+   "shiftMonth apps/webapp/app/v3/scheduleUpcoming.server.ts:142"
+  ],
+  [
+   "shuffleArray apps/webapp/app/routes/confirm-basic-details.tsx:69",
+   "shuffleArray apps/webapp/app/routes/resources.orgs.$organizationSlug.select-plan.tsx:425"
+  ],
+  [
+   "snapshotIdFromWhere internal-packages/run-store/src/activeRunStore/snapshots.ts:62",
+   "snapshotIdFromWhere internal-packages/run-store/src/taskRunExecutionSnapshotStore.ts:680"
+  ],
+  [
+   "stringCondition internal-packages/run-store/src/activeRunStore/blockEdges.ts:127",
+   "stringCondition internal-packages/run-store/src/activeRunStore/readsByEntry.ts:74"
+  ],
+  [
+   "toEntry internal-packages/run-store/src/activeRunStore/entryRepair.ts:59",
+   "toEntry internal-packages/run-store/src/pendingIndex.ts:137"
+  ],
+  [
+   "toISOString apps/webapp/app/components/query/QueryEditor.tsx:81",
+   "toISOString apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.query/route.tsx:28"
+  ],
+  [
+   "toNumber apps/webapp/app/components/code/QueryResultsChart.tsx:749",
+   "toNumber apps/webapp/app/components/primitives/charts/BigNumberCard.tsx:52"
+  ],
+  [
+   "toStorableEvent internal-packages/webhook-engine/src/engine/index.ts:2545",
+   "unsetAsUndefined apps/webapp/app/services/aiGateway/models.ts:15"
+  ],
+  [
+   "truncateLabel apps/webapp/app/components/dashboard-agent/InvestigationCard.tsx:206",
+   "truncateSlackText apps/webapp/app/v3/services/alerts/errorGroupSlackMessage.server.ts:26"
+  ],
+  [
+   "uniqueNotifiers apps/webapp/app/v3/services/alerts/createAlertFromDraft.server.ts:208",
+   "uniqueNotifiers apps/webapp/app/v3/services/alerts/replaceLegacySubscription.server.ts:70"
+  ],
+  [
+   "unitEscapes apps/webapp/app/mcp/gate/fence.server.ts:9",
+   "unitEscapes packages/cli-v3/src/mcp/untrusted.ts:7"
+  ],
+  [
+   "unsupportedDetail internal-packages/run-store/src/activeRunStore/create.ts:83",
+   "unsupportedFailedDetail internal-packages/run-store/src/activeRunStore/create.ts:96"
+  ],
+  [
+   "userMessage internal-packages/dashboard-agent/src/dashboard-agent.eval.ts:310",
+   "userMessage internal-packages/dashboard-agent/src/test-support.ts:285"
+  ],
+  [
+   "valuesLabel apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.environment-variables/BatchDelete.tsx:46",
+   "valuesLabel apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.environment-variables_.compare/CopyValues.tsx:33"
+  ]
+ ],
+ "drifted": [
+  [
+   "plain apps/webapp/app/mcp/tools/environments.server.ts:37",
+   "plain apps/webapp/app/mcp/tools/format/errors.ts:35",
+   "plainOr apps/webapp/app/mcp/tools/format/deployments.ts:22",
+   "plainOr apps/webapp/app/mcp/tools/format/insights.ts:17"
+  ],
+  [
+   "withoutClientOnlyParams apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.runs.$runParam/shouldRevalidateRunPage.ts:7",
+   "withoutClientOnlyParams apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.sessions.$sessionParam/shouldRevalidateSessionPage.ts:19",
+   "withoutTab apps/webapp/app/utils/detailTabRevalidation.ts:6"
+  ],
+  [
+   "addDays apps/webapp/app/components/deployments/deployActivityDays.ts:24",
+   "shiftDate apps/webapp/app/components/schedules/ScheduleUpcomingCalendar.tsx:1244"
+  ],
+  [
+   "asArray apps/webapp/app/routes/api.v1.bulk-actions.ts:149",
+   "asArray apps/webapp/app/routes/api.v1.sessions.ts:57"
+  ],
+  [
+   "calculateResetAt packages/core/src/retry.ts:1",
+   "calculateResetAt packages/core/src/v3/utils/retries.ts:46"
+  ],
+  [
+   "columnAllowedValues apps/webapp/app/mcp/tools/format/query.ts:77",
+   "getAllowedUserValues internal-packages/tsql/src/query/schema.ts:700"
+  ],
+  [
+   "decode apps/webapp/app/services/externalDeploymentCache.server.ts:53",
+   "decode apps/webapp/app/services/taskIdentifierCache.server.ts:34"
+  ],
+  [
+   "echo apps/webapp/app/mcp/tools/format/toolErrors.ts:14",
+   "plainToken apps/webapp/app/mcp/tools/format/alerts.ts:80"
+  ],
+  [
+   "environmentTextClassName apps/webapp/app/components/environments/EnvironmentLabel.tsx:199",
+   "shortName apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.environment-variables_.attention/route.tsx:504"
+  ],
+  [
+   "errorMessage apps/webapp/app/services/turnstile.server.ts:109",
+   "errorName apps/webapp/app/v3/services/deploymentCheckImage.server.ts:615"
+  ],
+  [
+   "escapeTSQLIdentifier internal-packages/tsql/src/query/escape.ts:61",
+   "escapeTSQLIdentifier internal-packages/tsql/src/query/property_types.ts:22"
+  ],
+  [
+   "fenced apps/webapp/app/mcp/tools/format/insights.ts:21",
+   "fenced apps/webapp/app/mcp/tools/format/webhooks.ts:70"
+  ],
+  [
+   "formatCost apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.prompts.$promptSlug/route.tsx:1669",
+   "formatCost apps/webapp/app/v3/utils/enrichCreatableEvents.server.ts:407"
+  ],
+  [
+   "formatValue apps/webapp/app/mcp/tools/format/runsEditPreview.ts:22",
+   "stringifySmartValue apps/webapp/app/components/runs/v3/smartColumnCell.tsx:14"
+  ],
+  [
+   "getDecimalPlaces apps/webapp/app/components/primitives/AnimatedNumber.tsx:11",
+   "getDecimalPlaces apps/webapp/app/components/primitives/charts/BigNumberCard.tsx:112"
+  ],
+  [
+   "isNoiseHeader apps/webapp/app/routes/resources.orgs.$organizationSlug.projects.$projectParam.env.$envParam.webhooks.endpoints.$endpointParam.replay-source.ts:48",
+   "isNoiseHeader internal-packages/webhook-sources/src/ingest.ts:39"
+  ],
+  [
+   "isNumericType apps/webapp/app/components/code/ChartConfigPanel.tsx:38",
+   "isNumericType apps/webapp/app/components/code/TSQLResultsTable.tsx:421"
+  ],
+  [
+   "isSafeSegment apps/webapp/app/services/resolveTriggerUri.server.ts:92",
+   "isSafeSegment apps/webapp/app/utils/deeplinkPages.ts:62"
+  ],
+  [
+   "isSchemaZodEsque packages/core/src/v3/types/schemas.ts:25",
+   "isZod3Schema packages/schema-to-json/src/index.ts:117"
+  ],
+  [
+   "mean apps/webapp/app/presenters/v3/reports/health/health-core.ts:90",
+   "mean internal-packages/observability-map/src/score.ts:134"
+  ],
+  [
+   "meta apps/webapp/app/routes/login._index/route.tsx:74",
+   "meta apps/webapp/app/routes/login.mfa/route.tsx:37"
+  ],
+  [
+   "nothingChanged apps/webapp/app/mcp/tools/format/alertPreviews.ts:119",
+   "nothingChanged apps/webapp/app/mcp/tools/queuesWrite.server.ts:50"
+  ],
+  [
+   "parseTime apps/webapp/app/mcp/tools/errors.server.ts:46",
+   "parseTime apps/webapp/app/mcp/tools/logs.server.ts:26"
+  ],
+  [
+   "parseTimestamp apps/webapp/app/components/alerts/alertsListFilters.ts:39",
+   "parseTimestamp apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.alerts_.$alertId/route.tsx:117"
+  ],
+  [
+   "plainOr apps/webapp/app/mcp/tools/format/bulkActions.ts:173",
+   "plainOr apps/webapp/app/mcp/tools/format/logFields.ts:34"
+  ],
+  [
+   "plural apps/webapp/app/components/auditLogs/AuditLogCredentialSummary.tsx:327",
+   "plural apps/webapp/app/components/deployments/DeployActivityGrid.tsx:517"
+  ],
+  [
+   "queueMetricsKey apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.concurrency/route.tsx:1857",
+   "storedQueueName apps/webapp/app/components/queues/queue-name.ts:5"
+  ],
+  [
+   "quoted apps/webapp/app/mcp/tools/format/alertPreviews.ts:12",
+   "quoted apps/webapp/app/mcp/tools/format/errors.ts:248"
+  ],
+  [
+   "redactCredentialHeaders apps/webapp/app/services/realtime/sessionOutCredentials.server.ts:16",
+   "withoutCredentialHeaders packages/core/src/v3/apiClient/runStream.ts:204"
+  ],
+  [
+   "same apps/webapp/app/mcp/tools/dashboardsEdit.server.ts:46",
+   "same internal-packages/observability-map/src/report/prComment.ts:246"
+  ],
+  [
+   "shouldRevalidateRunPage apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.runs.$runParam/shouldRevalidateRunPage.ts:18",
+   "shouldRevalidateSessionPage apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.sessions.$sessionParam/shouldRevalidateSessionPage.ts:30"
+  ],
+  [
+   "sourceApiKeyClaim internal-packages/rbac/src/sourceApiKey.ts:11",
+   "sourcePersonalAccessTokenClaim internal-packages/rbac/src/personalAccessTokenExpiry.ts:56"
+  ],
+  [
+   "titleCase apps/webapp/app/routes/resources.orgs.$organizationSlug.projects.$projectParam.env.$envParam.webhooks.samples.ts:41",
+   "titleCase apps/webapp/app/utils.ts:74"
+  ],
+  [
+   "toNumber apps/webapp/app/components/code/QueryResultsChart.tsx:749",
+   "toNumber apps/webapp/app/components/primitives/charts/metricPoints.ts:16"
+  ],
+  [
+   "tooltipLabel apps/webapp/app/components/billing/usage/UsageByDayChart.tsx:18",
+   "tooltipLabelFormatter apps/webapp/app/routes/_app.orgs.$organizationSlug.settings.usage/route.tsx:367"
+  ],
+  [
+   "tooltipLabelFormatter apps/webapp/app/routes/_app.orgs.$organizationSlug.settings.usage/route.tsx:367",
+   "tooltipLabelFormatter apps/webapp/app/routes/storybook.charts/route.tsx:24"
+  ],
+  [
+   "traceJson apps/webapp/app/mcp/tools/format/runs.ts:433",
+   "traceJson packages/cli-v3/src/mcp/formatters.ts:391"
+  ],
+  [
+   "truncateLabel apps/webapp/app/components/dashboard-agent/InvestigationCard.tsx:206",
+   "truncateLabel apps/webapp/app/components/navigation/favoritePages.tsx:341"
+  ],
+  [
+   "truncateString apps/webapp/app/components/code/TSQLResultsTable.tsx:386",
+   "truncateString internal-packages/run-engine/src/engine/systems/runAttemptSystem.ts:3503"
+  ]
+ ]
+}

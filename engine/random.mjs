@@ -1,7 +1,7 @@
 // The final exam: random questions built from the words, numbers and property names in a group's own code.
 // Same group, same questions, every time.
 import { fits, numbersIn, textFor } from './shapes.mjs'
-import { ANY_OBJECT, isHost, NOW, ODD_NUMSTR } from './values.mjs'
+import { ANY_OBJECT, isHost, isOurTime, MIDDLES, NOW, ODD_NUMSTR } from './values.mjs'
 
 const BITS =
   'a|b|x|A|Z|é|đ|1|0|7|42|2026| |  |-|_|.|..|/|//|\\|:|::|,|;|=|&|&&|?|#|@|"|\'|`|```|(|)|[|]|{|}|<|>|$|+|*|%|!|~|^|hello|World|foo-bar|Foo_Bar|🎉|ß|李|index.ts|src/|https://|example.com|user@example.com|12:30|1.2.3'
@@ -113,7 +113,7 @@ export function nudger(words, small, start, strange) {
       out.push([v, set])
       v.forEach((x, i) => places(x, (y) => (v[i] = y), out))
     } else if (v && typeof v === 'object') {
-      if (typeof v.$date === 'number') out.push([v.$date, (y) => (v.$date = y)])
+      if (typeof v.$date === 'number') out.push([v.$date, (y) => isOurTime(y) && (v.$date = y)])
       else if (!Object.keys(v)[0]?.startsWith('$') || v.$err)
         for (const k of Object.keys(v)) places(v[k], (y) => (v[k] = y), out)
     }
@@ -178,7 +178,8 @@ export function dreamer(
   // Things already used in this question. Same id twice, same name in both lists: that is where functions differ.
   let used = []
   const remember = (v) => {
-    used.push(v)
+    // Not the long ones: JSON in JSON in JSON is twice as long every time, and in the end there is no memory left.
+    if (typeof v !== 'string' || v.length < 4000) used.push(v)
     return v
   }
   const again = (type) => {
@@ -190,7 +191,10 @@ export function dreamer(
   const from = (what, list) => () => (odd[what]?.length && chance(40) ? pick(odd[what]) : pick(list))
   const letter = from('chars', chars)
   const longer = from('words', words)
-  const word = () => (chars.length && (chance(20) || !words.length) ? letter() : longer())
+  const word = () => {
+    const w = chars.length && (chance(20) || !words.length) ? letter() : longer()
+    return mentions.case && chance(15) ? (chance(50) ? w.toLowerCase() : w.toUpperCase()) : w
+  }
   const known = from('numbers', numbers)
   const prop = from('props', props)
   const bit = () => (words.length + chars.length && chance(55) ? word() : pick(BITS))
@@ -246,11 +250,13 @@ export function dreamer(
     const parts = []
     for (let n = 2 + roll(4); n; n--)
       parts.push(
-        parts.length && chance(35)
-          ? pick(parts)
-          : holed.length && chance(40)
-            ? fill()
-            : bit() + (chance(20) ? pick([' ', '']) + bit() : ''),
+        chance(12)
+          ? pick(['', ' ', '  ', '\t'])
+          : parts.length && chance(35)
+            ? pick(parts)
+            : holed.length && chance(40)
+              ? fill()
+              : bit() + (chance(20) ? pick([' ', '']) + bit() : ''),
       )
     return parts.join(sep)
   }
@@ -269,7 +275,7 @@ export function dreamer(
     const keys = []
     for (
       ;
-      v && typeof v === 'object' && keys.length < 4 && (!keys.length || chance(65));
+      v && typeof v === 'object' && keys.length < 4 && (!keys.length || chance(50));
       v = v[keys.at(-1)]
     ) {
       const all = Object.keys(v)
@@ -304,7 +310,7 @@ export function dreamer(
     if (letters && chance(85))
       return remember(Array.from({ length: roll(7) }, () => letters[roll(letters.length)]).join(''))
     if (mentions.Date && chance(name && WHEN.test(name) ? 65 : 20)) return remember(day())
-    if (mentions.JSON && chance(20)) return remember(json())
+    if (mentions.JSON && wraps < 2 && chance(20)) return remember(json())
     if ((mentions.URL || hosts.length) && chance(20)) return remember(address())
     if (figures && chance(20)) return remember(figure())
     if ((mentions.decodeURIComponent || mentions.decodeURI) && chance(30)) return remember(safe(40))
@@ -321,6 +327,10 @@ export function dreamer(
     const usually = usual(name, 'number')
     if (usually !== undefined) return remember(usually)
     if (mentions.NaN && chance(12)) return pick([{ $nan: 1 }, { $inf: 1 }, { $inf: -1 }, 1e200])
+    if (mentions.round && chance(8))
+      return remember(
+        pick([1, -1]) * pick(MIDDLES) * pick([1, 1, ...numbers.filter((n) => n >= 10 && n <= 1e6)]),
+      )
     // Two boxes that just touch: the third number is the sum of the first two, or the difference.
     const two = used.filter((v) => typeof v === 'number')
     if (two.length > 1 && chance(9)) {
@@ -346,7 +356,8 @@ export function dreamer(
     if (k < 4 && numbers.length)
       return remember(known() * pick([1, 1, 1, 1, 1000, 60, -1]) + pick([0, 0, 0, 1, -1, 0.5]))
     if (k < 7) return remember(roll(12))
-    if (k < 8) return remember(halves ? roll(160) / 8 - 5 : roll(2000) / 100 - 5)
+    if (k < 8)
+      return remember(halves ? roll(160) / 8 - 5 : chance(20) ? roll(1e9) / 1e8 : roll(2000) / 100 - 5)
     return remember(pick([1, 1, 1, -1]) * Math.floor(10 ** (roll(130) / 10)))
   }
   // A number as a text.
@@ -387,7 +398,7 @@ export function dreamer(
         pick([1, -1]) * known() * pick([1, 1000, 60_000, 60_000, 3_600_000, 86_400_000]) +
         pick([0, 0, 1, -1, 1000, -1000])
       : NOW - pick([1, 1, 1, -1]) * Math.floor(10 ** (roll(125) / 10))
-    const ms = Math.abs(m) < 8e15 ? Math.round(m) : NOW
+    const ms = isOurTime(m) ? Math.round(m) : NOW
     moments.push(ms)
     return ms
   }
@@ -396,8 +407,12 @@ export function dreamer(
     const iso = new Date(moment()).toISOString()
     return pick([iso, iso, iso, iso.slice(0, 10), iso.slice(0, 19).replace('T', ' '), 'not a date'])
   }
+  let wraps = 0
   const json = () => {
-    const s = JSON.stringify(chance(75) ? record(1) : anything(1)) ?? ''
+    wraps++
+    const v = fulls.length && chance(50) ? almost(pick(fulls)) : chance(75) ? record(1) : anything(1)
+    wraps--
+    const s = JSON.stringify(v) ?? ''
     return chance(12)
       ? s.slice(0, -1)
       : chance(12)
@@ -406,7 +421,9 @@ export function dreamer(
   }
   const keys = () => {
     if (props.length && props.length < 6)
-      return props.filter(() => chance(65)).concat(chance(15) ? pick(KEYS) : [])
+      return props
+        .filter(() => chance(65))
+        .concat(chance(15) ? pick(KEYS) : [], chance(25) && words.length ? longer() : [])
     return Array.from({ length: roll(5) }, () =>
       chance(75) ? (props.length ? prop() : pick(KEYS)) : words.length && chance(60) ? longer() : text(),
     )
@@ -526,7 +543,7 @@ export function dreamer(
       case 'error':
         return oops()
       case 'url':
-        return { $url: address() }
+        return { $url: [address(), 'https://example.com/a'].find((s) => URL.canParse(s)) }
       case 'regexp':
         return { $re: 1 }
       case 'bytes':
@@ -612,7 +629,16 @@ export function dreamer(
         need[j].t === 'string'
           ? asText(keys)
           : keys.map((k) => (chance(50) && /^\d+$/.test(k) ? Number(k) : k))
-      if (i !== j && keys.length && fits(need[j], v)) out[j] = v
+      if (i !== j && keys.length && fits(need[j], v)) {
+        out[j] = v
+        // And now and then there is hardly anything to be found.
+        const box = structuredClone(out[i])
+        const at = keys.slice(0, -1).reduce((x, k) => x[k], box)
+        if (typeof at[keys.at(-1)] === 'string' && chance(40)) {
+          at[keys.at(-1)] = pick([' ', '', '\n', ' x '])
+          out[i] = box
+        }
+      }
     }
     // Now and then the parameters that may be left out as well.
     if (variants.length && chance(60))

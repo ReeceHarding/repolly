@@ -1,0 +1,1186 @@
+{
+ "flocks": [
+  [
+   "isCredentialsObject packages/ai/src/providers/google.ts:17",
+   "isJsonObject apps/web/lib/env/ai.ts:64",
+   "isJsonObject packages/api-v3-schemas/src/testing/json.ts:11",
+   "isMap scripts/check-workflows.mjs:8",
+   "isObject packages/sdk-core/src/lib/common/api.ts:148",
+   "isObject packages/sdk-core/src/lib/workspace/state.ts:53",
+   "isObject scripts/i18n-merge.mjs:28",
+   "isPlainObject apps/web/app/api/v3/lib/api-wrapper-input.ts:43",
+   "isPlainObject apps/web/app/api/v3/lib/bounded-parse.ts:91",
+   "isPlainObject apps/web/app/api/v3/segments/lib/write-schemas.ts:43",
+   "isPlainObject apps/web/app/api/v3/surveys/embedded-fields-library.ts:12",
+   "isPlainObject apps/web/app/api/v3/surveys/guards.ts:3",
+   "isPlainObject apps/web/app/api/v3/surveys/reference-validation.ts:155",
+   "isPlainObject apps/web/app/api/v3/surveys/schemas.ts:91",
+   "isPlainObject apps/web/modules/ee/contacts/types/contact.ts:57",
+   "isPlainObject apps/web/modules/ee/unify-feedback/lib/utils.ts:122",
+   "isPlainObject apps/web/modules/ee/workflows/components/inspector/http-request-response-fields.tsx:27",
+   "isPlainObject apps/web/modules/survey/import/core/sniff.ts:46",
+   "isPlainObject apps/web/scripts/link-survey-locales.mjs:74",
+   "isPlainObject packages/workflows/src/webhook/payload.ts:15",
+   "isPlainObjectBody apps/web/app/api/v3/surveys/lib/operations.ts:1507",
+   "isPlainRecord apps/web/app/api/internal/lib/value-bounds.ts:81",
+   "isPlainRecord apps/web/modules/ee/analysis/lib/api-client.ts:53",
+   "isPlainRecord apps/web/modules/mcp/errors.ts:46",
+   "isPlainRecord packages/types/response-fields.ts:29",
+   "isPlainRecord packages/workflows/src/variables/paths.ts:161",
+   "isRecord apps/web/app/api/internal/quotas/schemas.ts:20",
+   "isRecord apps/web/app/api/v3/surveys/generated-ids.ts:26",
+   "isRecord apps/web/app/api/v3/workflows/lib/test-run-response.ts:8",
+   "isRecord apps/web/lib/authzed/relationship-map.ts:150",
+   "isRecord apps/web/modules/api/lib/json-timestamps.ts:38",
+   "isRecord apps/web/modules/auth/lib/mcp-cimd-options.ts:65",
+   "isRecord apps/web/modules/distributions/lib/share-card.ts:14",
+   "isRecord apps/web/modules/ee/analysis/api/lib/cube-query.ts:55",
+   "isRecord apps/web/modules/ee/analysis/lib/chart-query-validator.ts:134",
+   "isRecord apps/web/modules/ee/creatives/lib/creative.ts:66",
+   "isRecord apps/web/modules/ee/creatives/lib/popup-delivery.ts:86",
+   "isRecord apps/web/modules/ee/creatives/lib/popup.ts:221",
+   "isRecord apps/web/modules/ee/workflows/lib/runner/invite-links.ts:20",
+   "isRecord apps/web/modules/ee/workflows/lib/test-run-responses.ts:31",
+   "isRecord apps/web/modules/embedded-data/lib/library.ts:105",
+   "isRecord apps/web/modules/mcp/tools/redacted-result.ts:13",
+   "isRecord apps/web/modules/mcp/tools/survey-outline.ts:18",
+   "isRecord apps/web/modules/survey/editor/lib/published-lock.ts:37",
+   "isRecord apps/web/modules/survey/import/lib/field-problem-target.ts:15",
+   "isRecord apps/web/modules/survey/import/lib/payload-to-draft.ts:6",
+   "isRecord apps/web/modules/survey/import/qsf/read-qsf.ts:111",
+   "isRecord packages/database/migration/20261027230835_backfill_question_codes/utils.ts:42",
+   "isRecord packages/database/migration/20261104140000_backfill_matrix_condition_ids/utils.ts:46",
+   "isRecord packages/sdk-core/src/bridge/commands.ts:28",
+   "isRecord packages/sdk-core/src/lib/common/old-sdk-data.ts:12",
+   "isRecord packages/sdk-core/src/lib/common/saved-data.ts:39",
+   "isRecord packages/types/surveys/codes.ts:166",
+   "isRecord packages/types/surveys/copied-options-fill.ts:28",
+   "isRecord packages/types/surveys/copied-options.ts:47",
+   "isRecord packages/types/surveys/declared-field-guard.ts:162",
+   "isRecord packages/types/surveys/earlier-labels.ts:29",
+   "isRecord packages/types/surveys/element-positions.ts:17",
+   "isRecord packages/types/surveys/fill-missing-codes.ts:39",
+   "isRecord packages/types/surveys/form-fields.ts:36",
+   "isRecord packages/types/surveys/matrix-conditions.ts:216",
+   "isRecord packages/types/surveys/matrix-rows-shown-if.ts:53",
+   "isRecord packages/types/surveys/other-text-piping.ts:44",
+   "isRecord packages/workflows/src/analytics/definition-summary.ts:103",
+   "isRecord packages/workflows/src/handlers/audit-redaction.ts:39"
+  ],
+  [
+   "chipKey apps/web/modules/ui/components/tags-combobox/lib/chips.ts:14",
+   "normalize apps/web/modules/ee/feedback-directory/lib/purge-confirmation.ts:1",
+   "normalize apps/web/modules/survey/excel-export/labels.ts:43",
+   "normalizeEmailForComparison apps/web/lib/utils/email.ts:23",
+   "normalizeKey apps/web/modules/ee/contacts/lib/attribute-key-policy.ts:19",
+   "normalizeMemberAttributeValue apps/web/modules/ee/member-attributes/lib/values.ts:13",
+   "normalizePreset apps/web/lib/date-ranges.ts:96",
+   "normalizeSegment apps/web/modules/settings/lib/marketing-redirects.ts:94",
+   "normalizeWorkspaceNameConfirmation apps/web/modules/workspaces/settings/general/lib/delete-workspace-confirmation.ts:3"
+  ],
+  [
+   "byCodeUnit apps/web/app/api/v3/lib/keyset-cursor.ts:157",
+   "byCodeUnit apps/web/app/api/v3/lib/sort-cursor.ts:155",
+   "byCodeUnit apps/web/lib/authzed/backfill-diff-keys.ts:12",
+   "byCodeUnit apps/web/modules/ee/analysis/lib/dataset-embedded-keys.ts:306",
+   "compareCodeUnits apps/web/modules/ee/contacts/lib/directory-contact-bulk-plan.ts:47",
+   "compareCodeUnits apps/web/modules/ee/contacts/lib/directory-contact-writes.ts:82",
+   "compareCodeUnits packages/api-v3-schemas/src/testing/json.ts:33",
+   "compareIds apps/web/modules/ee/member-attributes/lib/service.ts:536"
+  ],
+  [
+   "byteLength apps/web/modules/survey/import/core/fit-draft.ts:18",
+   "bytes apps/web/lib/analysis-export/spss-syntax.ts:28",
+   "getUtf8ByteLength apps/web/modules/custom-css/components/lib/draft.ts:54",
+   "utf8ByteLength apps/web/app/api/v3/responses/lib/write-plan.ts:24",
+   "utf8Bytes packages/workflows/src/types/actions/create-invite.ts:67",
+   "utf8Bytes packages/workflows/src/types/actions/http-request.ts:80",
+   "utf8Bytes packages/workflows/src/variables/url-path.ts:118"
+  ],
+  [
+   "context apps/web/app/api/v3/contact-attribute-keys/lib/__fixtures__/key-operations-integration.ts:69",
+   "context apps/web/app/api/v3/contact-directories/lib/__fixtures__/workspace-links.ts:57",
+   "context apps/web/app/api/v3/contact-directories/lib/__fixtures__/write-operations.ts:72",
+   "context apps/web/app/api/v3/contacts/lib/__fixtures__/bulk-operations-integration.ts:56",
+   "context apps/web/app/api/v3/contacts/lib/__fixtures__/contact-operations-integration.ts:57",
+   "context apps/web/app/api/v3/segments/lib/__fixtures__/segment-operations-integration.ts:66"
+  ],
+  [
+   "hashSessionToken apps/web/modules/auth/lib/session-revocation.ts:76",
+   "hashSha256 apps/web/lib/crypto.ts:152",
+   "hashState apps/web/lib/oauth/integration-state.ts:54",
+   "hashStateId apps/web/modules/ee/sso/lib/recovery-intent.ts:89",
+   "hashString apps/web/lib/hash-string.ts:3",
+   "sha256 apps/web/app/api/internal/surveys/imports/lib/idempotency.ts:72"
+  ],
+  [
+   "isBlank apps/web/app/api/v3/surveys/embedded-fields.ts:58",
+   "isBlank apps/web/modules/ee/creatives/lib/popup-editor.ts:175",
+   "isBlank apps/web/modules/ee/creatives/lib/popup-texts.ts:31",
+   "isBlank apps/web/modules/ee/creatives/lib/publish-check.ts:61",
+   "isBlankText apps/web/modules/ee/creatives/lib/editor-form.ts:300",
+   "isWorkflowNameMissing apps/web/modules/ee/workflows/lib/workflow-draft.ts:16"
+  ],
+  [
+   "isContainer apps/web/app/api/v3/lib/array-budget.ts:69",
+   "isNodeLike packages/workflows/src/analytics/definition-summary.ts:44",
+   "isRecord apps/web/modules/auth/lib/oauth-record-bounds.ts:58",
+   "isRecord apps/web/modules/custom-css/processor/declarations.ts:53",
+   "isRecord apps/web/modules/survey/editor/lib/flow-outline.ts:149",
+   "isTraversable apps/web/modules/survey/multi-language-surveys/lib/utils.ts:275"
+  ],
+  [
+   "isStringRecord apps/web/app/api/v3/responses/lib/answers.ts:204",
+   "isStringRecord apps/web/lib/env/ai.ts:135",
+   "isStringRecord packages/ai/src/shared.ts:53",
+   "isStringRecord packages/sdk-core/src/conformance/session.ts:138",
+   "isTextMap apps/web/modules/distributions/lib/share-card.ts:17"
+  ],
+  [
+   "ok packages/cache/src/types/error.ts:5",
+   "ok packages/js-core/src/types/error.ts:13",
+   "ok packages/sdk-core/src/types/error.ts:13",
+   "ok packages/storage/src/types/error.ts:13",
+   "ok packages/types/error-handlers.ts:26"
+  ],
+  [
+   "asObject apps/web/app/api/v3/charts/lib/serializers.ts:7",
+   "surveyOptions apps/web/modules/survey/import/qsf/read-qsf.ts:269",
+   "toJsonRecord apps/web/modules/ee/workflows/lib/runner/json-record.ts:4",
+   "toRecord packages/sdk-core/src/web/commands.ts:70"
+  ],
+  [
+   "canonicalJson apps/web/modules/ee/analysis/charts/lib/chart-update.ts:2",
+   "canonicalJson apps/web/modules/survey/formbricks-file/resolve.ts:84",
+   "toCanonicalJson apps/web/modules/storage/attachment-export/same-filter.ts:4",
+   "toKey apps/web/modules/distributions/lib/link-editor-form.ts:101"
+  ],
+  [
+   "decode apps/web/modules/auth/lib/session-cookie.ts:19",
+   "decodeId apps/web/modules/survey/translations-excel/locator.ts:30",
+   "decodeStorageUrlFileName apps/web/modules/storage/utils.ts:490",
+   "decodeStoredFileName apps/web/modules/storage/lib/collect-response-attachments.ts:188"
+  ],
+  [
+   "formatAnswerValue apps/web/modules/ee/analysis/lib/answer-filter.ts:52",
+   "getAccountKey packages/database/migration/20260416110000_backfill_legacy_sso_accounts/migration.ts:45",
+   "getIssueFieldKey apps/web/modules/survey/editor/lib/validation-issue-types.ts:60",
+   "getUserProviderKey packages/database/migration/20260416110000_backfill_legacy_sso_accounts/migration.ts:48"
+  ],
+  [
+   "formatCount apps/web/modules/ee/creatives/lib/summary.ts:20",
+   "formatCount apps/web/modules/storage/attachment-export/notify-requester.ts:59",
+   "formatStatsCount apps/web/modules/distributions/lib/stats-format.ts:4",
+   "formatTierUnit apps/web/modules/ee/billing/components/response-pricing-tooltip.tsx:11"
+  ],
+  [
+   "getCreatedBy apps/web/app/api/v3/surveys/create.ts:100",
+   "getSessionUserId apps/web/app/api/internal/feedback-datasets/lib/access.ts:97",
+   "getSessionUserId apps/web/app/api/v3/surveys/lib/operations.ts:194",
+   "getSessionUserId apps/web/app/api/v3/unify-feedback/taxonomy/lib/access.ts:111"
+  ],
+  [
+   "i18n apps/web/lib/analysis-export/__fixtures__/sample-export.ts:13",
+   "i18n packages/surveys/src/components/general/__fixtures__/rendered-survey.tsx:16",
+   "i18n packages/types/surveys/test-fixtures/survey-flow-fixture.ts:21",
+   "i18nValue apps/web/playwright/utils/kitchen-sink.ts:19"
+  ],
+  [
+   "isAbsoluteHttpUrl apps/web/modules/ee/workflows/lib/http-request-panel.ts:235",
+   "isHttpUrl apps/web/lib/env/shared.ts:4",
+   "isHttpUrl packages/workflows/src/types/actions/http-request-check.ts:21",
+   "isValidHttpUrl packages/ai/src/shared.ts:23"
+  ],
+  [
+   "isStringArray apps/web/app/api/v3/responses/lib/answers.ts:201",
+   "isStringArray apps/web/modules/auth/lib/oauth-consent-writes.ts:38",
+   "isStringList packages/js-core/src/lib/visit/visit-store.ts:56",
+   "isStringList packages/sdk-core/src/web/visit-store.ts:61"
+  ],
+  [
+   "iso apps/web/app/api/v3/surveys/[surveyId]/invites/lib/serializers.ts:7",
+   "toIso packages/workflows/src/handlers/run-detail.ts:151",
+   "toIso packages/workflows/src/handlers/serializers.ts:28",
+   "toIsoStringOrNull apps/web/modules/ee/billing/lib/organization-billing.ts:111"
+  ],
+  [
+   "normalizedIds apps/web/lib/authzed/knowledge-graph.ts:32",
+   "sortedUnique apps/web/lib/authzed/brand-kit-relationships.ts:23",
+   "sortedUnique apps/web/lib/authzed/brand-kit.ts:47",
+   "sortedUnique apps/web/lib/authzed/dashboard-relationships.ts:38"
+  ],
+  [
+   "pairKey apps/web/lib/authzed/backfill-source-existence.ts:15",
+   "pairKey apps/web/lib/authzed/organization-membership.ts:36",
+   "pairKey apps/web/lib/authzed/team-workspace.ts:66",
+   "teamWorkspacePairKey apps/web/lib/authzed/dashboard-relationships.ts:165"
+  ],
+  [
+   "serializeOrganizationOption apps/web/app/api/internal/organizations/serializers.ts:17",
+   "serializeV3FeedbackDataset apps/web/app/api/v3/feedbackRecords/lib/serializers.ts:151",
+   "serializeWorkspaceOption apps/web/app/api/internal/workspaces/serializers.ts:51",
+   "toRef apps/web/app/api/internal/response-filter-options/serializers.ts:28"
+  ],
+  [
+   "toDate apps/web/modules/ee/creatives/lib/editor-form.ts:161",
+   "toDate apps/web/modules/ee/creatives/lib/save-status.ts:76",
+   "toDate apps/web/modules/ee/creatives/lib/survey-side.ts:51",
+   "toDate apps/web/modules/ee/creatives/lib/write-rules.ts:42"
+  ],
+  [
+   "toDateOnly apps/web/modules/survey/editor/lib/expression-sample.ts:25",
+   "toUtcDay apps/web/lib/stats-range.ts:33",
+   "toUtcDay apps/web/modules/ee/creatives/lib/stats-repository.ts:32",
+   "toUtcDay apps/web/playwright/utils/creative-counters.ts:19"
+  ],
+  [
+   "apiKeyAuth apps/web/app/api/v3/contact-attribute-keys/lib/__fixtures__/key-operations-integration.ts:54",
+   "apiKeyAuth apps/web/app/api/v3/contacts/lib/__fixtures__/contact-operations-integration.ts:42",
+   "apiKeyAuth apps/web/app/api/v3/segments/lib/__fixtures__/segment-operations-integration.ts:51"
+  ],
+  [
+   "at apps/web/modules/survey/formbricks-file/read.ts:212",
+   "at apps/web/modules/survey/formbricks-file/resolve.ts:234",
+   "at apps/web/modules/survey/import/core/survey-limits.ts:16"
+  ],
+  [
+   "atMidnight packages/surveys/src/lib/validation/validators/date-utils.ts:20",
+   "startOfDay apps/web/modules/ui/components/date-time-picker/lib/date-time.ts:137",
+   "startOfLocalDay apps/web/modules/ui/components/date-picker/lib/range.ts:21"
+  ],
+  [
+   "base64Url apps/web/integration/oauth-flow.ts:18",
+   "toBase64Url apps/web/lib/oauth/integration-state.ts:49",
+   "toBase64Url apps/web/modules/ee/sso/lib/recovery-intent.ts:81"
+  ],
+  [
+   "buildGroups apps/web/lib/posthog/ai-tracing.ts:17",
+   "buildGroups apps/web/lib/posthog/capture.ts:15",
+   "buildPostHogGroups apps/web/lib/posthog/get-feature-flag.ts:21"
+  ],
+  [
+   "capitalize apps/web/modules/ee/analysis/lib/schema-definition.ts:70",
+   "capitalize apps/web/modules/ee/unify-feedback/components/feedback-record-card.tsx:38",
+   "uppercaseFirst apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/summary/lib/example-responses-open-text.ts:206"
+  ],
+  [
+   "columnLetters apps/web/lib/analysis-export/xlsx-writer.ts:56",
+   "columnLetters apps/web/lib/googleSheet/service.ts:128",
+   "columnName apps/web/modules/survey/import/document/model.ts:80"
+  ],
+  [
+   "cut apps/web/modules/survey/import/document/prompt.ts:31",
+   "cut apps/web/modules/survey/import/qsf/prompt.ts:93",
+   "truncate apps/web/modules/ee/unify-feedback/sources/components/mapping-field.tsx:344"
+  ],
+  [
+   "cutToBytes apps/web/lib/analysis-export/spss-syntax.ts:31",
+   "truncateToBytes apps/web/lib/utils/content-disposition.ts:40",
+   "truncateToMaxUtf8Bytes packages/types/embedded-data-ingest.ts:164"
+  ],
+  [
+   "diffInDays apps/web/lib/utils/datetime.ts:24",
+   "diffInDays packages/js-core/src/lib/common/utils.ts:17",
+   "diffInDays packages/sdk-core/src/lib/common/utils.ts:16"
+  ],
+  [
+   "encodeId apps/web/modules/survey/translations-excel/locator.ts:28",
+   "getBrandColorForURL apps/web/modules/survey/link/lib/metadata-utils.ts:28",
+   "getNameForURL apps/web/modules/survey/link/lib/metadata-utils.ts:26"
+  ],
+  [
+   "errorText apps/web/modules/mcp/tools/test-utils.ts:89",
+   "textOf apps/web/playwright/utils/mcp.ts:176",
+   "toolText apps/web/integration/mcp-client.ts:87"
+  ],
+  [
+   "escape apps/web/modules/survey/import/document/__fixtures__/docx-builders.ts:13",
+   "escapeHtml apps/web/modules/brand-kits/lib/email-preview.ts:39",
+   "escapeHtml apps/web/modules/ee/creatives/lib/banner-text.ts:44"
+  ],
+  [
+   "escapeRegExp apps/web/lib/utils/recall.ts:46",
+   "escapeRegExp apps/web/modules/survey/excel-export/labels.ts:45",
+   "escapeRegExp apps/web/modules/survey/import/core/imported-name.ts:17"
+  ],
+  [
+   "fileName apps/web/modules/survey/formbricks-file/write.ts:155",
+   "getV3SurveyLanguageAlias apps/web/app/api/v3/surveys/language.ts:208",
+   "normalizeField apps/web/modules/custom-css/processor/normalize.ts:3"
+  ],
+  [
+   "formatCalendarDay apps/web/modules/ui/components/table-toolbar/lib/date-filter.ts:17",
+   "formatLocalDay apps/web/lib/utils/datetime.ts:194",
+   "localIsoDate apps/web/playwright/utils/survey-fixtures.ts:7"
+  ],
+  [
+   "getAutoBlockName apps/web/modules/survey/editor/lib/blocks.ts:93",
+   "getBlockName apps/web/app/lib/api/survey-transformation.ts:174",
+   "getBlockName packages/database/migration/20251118032116_migrate_questions_to_blocks/utils.ts:211"
+  ],
+  [
+   "hasSurveyInviteExpired apps/web/modules/survey-invites/lib/status.ts:27",
+   "isAtOrBefore apps/web/modules/ee/data-retention/lib/schedule.ts:32",
+   "isDateDue apps/web/modules/survey/scheduling/lib/date-utils.ts:28"
+  ],
+  [
+   "isAppearance packages/js-core/src/lib/common/appearance.ts:9",
+   "isAppearance packages/sdk-core/src/lib/common/appearance.ts:9",
+   "isAppearance packages/surveys/src/lib/appearance.ts:19"
+  ],
+  [
+   "isBlankMessage apps/web/modules/ee/creatives/lib/editor-form.ts:301",
+   "isBlankRuns apps/web/modules/ee/creatives/lib/popup-editor.ts:287",
+   "isBlankRuns apps/web/modules/ee/creatives/lib/popup-texts.ts:32"
+  ],
+  [
+   "isDateDue apps/web/modules/survey/scheduling/lib/date-utils.ts:28",
+   "isNowExpired packages/js-core/src/lib/common/utils.ts:214",
+   "isNowExpired packages/sdk-core/src/lib/common/utils.ts:188"
+  ],
+  [
+   "isI18nObject apps/web/app/api/v3/responses/lib/label-resolution.ts:33",
+   "isI18nObject apps/web/lib/i18n/utils.ts:51",
+   "isI18nObject packages/surveys/src/lib/i18n.ts:6"
+  ],
+  [
+   "labelOrKey packages/types/embedded-data-resolver.ts:1394",
+   "nonEmpty apps/web/app/api/v3/surveys/visibility/blockers.ts:20",
+   "orFallback apps/web/modules/ui/components/link-preview/card.ts:13"
+  ],
+  [
+   "match packages/js-core/src/types/error.ts:22",
+   "match packages/sdk-core/src/types/error.ts:22",
+   "match packages/types/error-handlers.ts:93"
+  ],
+  [
+   "mediaTypeOf apps/web/app/api/v3/lib/api-wrapper-input.ts:333",
+   "mediaTypeOf apps/web/app/lib/api/origin-check.ts:88",
+   "mediaTypeOf apps/web/modules/ee/workflows/lib/webhook/receive-webhook-call.ts:107"
+  ],
+  [
+   "none apps/web/app/api/v3/creatives/lib/reference-manifest.ts:31",
+   "none apps/web/app/api/v3/surveys/[surveyId]/distributions/lib/reference-manifest.ts:12",
+   "none apps/web/app/api/v3/surveys/[surveyId]/invites/lib/reference-manifest.ts:12"
+  ],
+  [
+   "reverseLogicFallback apps/web/app/lib/api/survey-transformation.ts:351",
+   "updateLogicFallback apps/web/app/lib/api/survey-transformation.ts:215",
+   "updateLogicFallback packages/database/migration/20251118032116_migrate_questions_to_blocks/utils.ts:271"
+  ],
+  [
+   "sameIds apps/web/modules/ee/contacts/segments/lib/filter-survey-ids.ts:103",
+   "sameIds apps/web/modules/mcp/grant-access.ts:129",
+   "sameTeamLimit apps/web/app/api/v3/dashboards/lib/page-access.ts:118"
+  ],
+  [
+   "setShowArchived apps/web/modules/ee/creatives/lib/list-filters.ts:91",
+   "setShowArchived apps/web/modules/ee/workflows/lib/table-filters.ts:50",
+   "setShowArchived apps/web/modules/survey/list/lib/table-filters.ts:119"
+  ],
+  [
+   "sortedUnique apps/web/lib/authzed/dashboard.ts:87",
+   "uniqueSorted apps/web/modules/ee/analysis/api/lib/cube-query.ts:52",
+   "uniqueSorted apps/web/modules/ee/analysis/lib/dataset-topics.ts:36"
+  ],
+  [
+   "surveyPath apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/summary/lib/api-client.ts:21",
+   "surveyPath apps/web/modules/distributions/lib/email-embed-api-client.ts:8",
+   "surveyPath apps/web/modules/survey/list/lib/api-client.ts:10"
+  ],
+  [
+   "trimTrailingSlash packages/database/migration/20260812110001_eng_2343_backfill_oauth_resource_links/migration.ts:49",
+   "trimTrailingSlashes apps/web/lib/utils/strings.ts:21",
+   "withoutTrailingSlashes packages/workflows/src/url.ts:5"
+  ],
+  [
+   "admitsAsBootstrapAdmin apps/web/modules/ee/sso/lib/sso-provisioning.ts:206",
+   "isJustSavedBypassValid apps/web/modules/survey/editor/lib/unsaved-changes.ts:100"
+  ],
+  [
+   "answer packages/types/surveys/test-fixtures/survey-flow-fixture.ts:988",
+   "elementOperand apps/web/playwright/utils/survey-logic-seed.ts:38"
+  ],
+  [
+   "apiKeyAuth apps/web/app/api/v3/contact-directories/lib/__fixtures__/workspace-links.ts:44",
+   "apiKeyAuth apps/web/app/api/v3/contact-directories/lib/__fixtures__/write-operations.ts:59"
+  ],
+  [
+   "applyCalculationOperator apps/web/lib/surveyLogic/utils.ts:761",
+   "applyCalculationOperator packages/surveys/src/lib/logic.ts:498"
+  ],
+  [
+   "arrayOf apps/web/modules/survey/formbricks-file/fit.ts:33",
+   "arrayOf apps/web/modules/survey/formbricks-file/update-diff.ts:21"
+  ],
+  [
+   "asString packages/storage/src/loggable-error.ts:18",
+   "codeOf packages/types/surveys/published-lock.ts:128"
+  ],
+  [
+   "assertBeforeDeadline apps/web/lib/authzed/brand-kit.ts:60",
+   "assertBeforeDeadline apps/web/lib/authzed/dashboard.ts:143"
+  ],
+  [
+   "assertNoCallerTenantMember charts/formbricks/cube/cube.js:141",
+   "assertNoCallerTenantMember docker/cube/cube.js:141"
+  ],
+  [
+   "assertNoReservedMember charts/formbricks/cube/cube.js:609",
+   "assertNoReservedMember docker/cube/cube.js:609"
+  ],
+  [
+   "bankPageTime packages/js-core/src/lib/visit/visit-store.ts:103",
+   "bankPageTime packages/sdk-core/src/web/visit-store.ts:100"
+  ],
+  [
+   "buildDirectoryContactWhereClause apps/web/modules/ee/contacts/lib/contacts.ts:181",
+   "whereAttributeKeysOfDirectory apps/web/lib/contacts/attribute-key-scope.ts:36"
+  ],
+  [
+   "byText apps/web/scripts/api-boundary/scan.ts:193",
+   "compareNormalizedFilterValues apps/web/modules/survey/list/lib/utils.ts:25"
+  ],
+  [
+   "canCarryForward apps/web/modules/survey/editor/lib/carry-forward.ts:26",
+   "canPipeOtherText packages/types/surveys/other-text-piping.ts:48"
+  ],
+  [
+   "cell apps/web/modules/survey/excel-export/read.ts:97",
+   "cellAt apps/web/modules/survey/translations-excel/read-sheets.ts:30"
+  ],
+  [
+   "checkForLoomUrl apps/web/lib/utils/video-upload.ts:42",
+   "checkForLoomUrl packages/survey-ui/src/lib/video.ts:42"
+  ],
+  [
+   "checkForVimeoUrl apps/web/lib/utils/video-upload.ts:27",
+   "checkForVimeoUrl packages/survey-ui/src/lib/video.ts:26"
+  ],
+  [
+   "checkForYoutubeUrl apps/web/lib/utils/video-upload.ts:5",
+   "checkForYoutubeUrl packages/survey-ui/src/lib/video.ts:3"
+  ],
+  [
+   "codePointAt packages/database/src/tls-url-guards.ts:75",
+   "keyAt apps/web/modules/survey/excel-export/label-matcher.ts:31"
+  ],
+  [
+   "coerceToNumber packages/types/embedded-data-resolver.ts:806",
+   "toNumber packages/types/surveys/expression-evaluation.ts:63"
+  ],
+  [
+   "collapseWhitespace apps/web/modules/survey/import/core/sanitize-text.ts:137",
+   "collapseWhitespace apps/web/modules/survey/import/document/plan-checks.ts:155"
+  ],
+  [
+   "collectFilterMembers charts/formbricks/cube/cube.js:38",
+   "collectFilterMembers docker/cube/cube.js:38"
+  ],
+  [
+   "collectOrderMembers charts/formbricks/cube/cube.js:51",
+   "collectOrderMembers docker/cube/cube.js:51"
+  ],
+  [
+   "collectQueryMembers charts/formbricks/cube/cube.js:79",
+   "collectQueryMembers docker/cube/cube.js:79"
+  ],
+  [
+   "collectStringMembers apps/web/modules/ee/analysis/api/lib/cube-query.ts:58",
+   "toStringList packages/sdk-core/src/core.ts:24"
+  ],
+  [
+   "collectTimeDimensionMembers charts/formbricks/cube/cube.js:69",
+   "collectTimeDimensionMembers docker/cube/cube.js:69"
+  ],
+  [
+   "convertFloatTo2Decimal apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/summary/lib/utils.ts:10",
+   "convertFloatToNDecimal apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/summary/lib/utils.ts:6"
+  ],
+  [
+   "count apps/web/modules/survey/import/lib/code-not-kept-message.ts:4",
+   "count apps/web/modules/survey/import/lib/import-report.ts:12"
+  ],
+  [
+   "countElements apps/web/modules/survey/import/document/pipeline.ts:111",
+   "countElements apps/web/modules/survey/import/qsf/pipeline.ts:63"
+  ],
+  [
+   "countRecallTokens packages/workflows/src/types/actions/create-invite-check.ts:7",
+   "countRecallTokens packages/workflows/src/types/actions/fixed-email.ts:23"
+  ],
+  [
+   "countedNumber packages/database/migration/20261027230835_backfill_question_codes/utils.ts:61",
+   "countedNumber packages/types/surveys/fill-missing-codes.ts:59"
+  ],
+  [
+   "dashboardRelationshipKey apps/web/lib/authzed/dashboard-relationships.ts:169",
+   "surveyRelationshipKey apps/web/lib/authzed/survey-relationships.ts:62"
+  ],
+  [
+   "declaredEmbeddedFieldName apps/web/modules/survey/editor/lib/embedded-fields.ts:188",
+   "declaredEntryName packages/types/surveys/declared-field-guard.ts:55"
+  ],
+  [
+   "decodeUrlIfPossible packages/types/common.ts:308",
+   "safeDecode apps/web/app/storage/[workspaceId]/[accessType]/[...filePath]/route.ts:18"
+  ],
+  [
+   "describeActual packages/js-core/src/debug-panel/format.ts:103",
+   "describeActual packages/web-shell/src/debug-panel/format.ts:135"
+  ],
+  [
+   "describeValue packages/js-core/src/debug-panel/format.ts:85",
+   "describeValue packages/web-shell/src/debug-panel/format.ts:117"
+  ],
+  [
+   "diffDashboardRelationships apps/web/lib/authzed/dashboard.ts:73",
+   "diffSurveyRelationships apps/web/lib/authzed/survey.ts:63"
+  ],
+  [
+   "elementsOf apps/web/modules/survey/excel-export/__fixtures__/apply-sheet.ts:46",
+   "flatElements apps/web/modules/survey/editor/lib/carry-forward.ts:30"
+  ],
+  [
+   "embeddedMember docker/cube-image/smoke-test.mjs:171",
+   "getEmbeddedMemberName apps/web/modules/ee/analysis/lib/embedded-member-name.ts:18"
+  ],
+  [
+   "encodeIdCursor apps/web/app/api/v3/lib/cursor-pagination.ts:8",
+   "encodeNameCursor apps/web/app/api/v3/brand-kits/lib/operations.ts:82"
+  ],
+  [
+   "escapeHtml apps/web/lib/utils/escape-html.ts:21",
+   "escapeHtml packages/surveys/src/lib/recall.ts:16"
+  ],
+  [
+   "escapeLikePattern apps/web/lib/utils/like-pattern.ts:6",
+   "escapeLikePattern apps/web/modules/ee/creatives/lib/repository.ts:157"
+  ],
+  [
+   "extractFileExtension apps/web/modules/storage/utils.ts:82",
+   "getFileExtension packages/surveys/src/lib/utils.ts:311"
+  ],
+  [
+   "extractLanguageCodes packages/types/surveys/elements-validation.ts:6",
+   "extractLanguageCodes packages/types/surveys/validation.ts:166"
+  ],
+  [
+   "extractLoomId apps/web/lib/utils/video-upload.ts:68",
+   "extractLoomId packages/survey-ui/src/lib/video.ts:65"
+  ],
+  [
+   "extractVimeoId apps/web/lib/utils/video-upload.ts:57",
+   "extractVimeoId packages/survey-ui/src/lib/video.ts:58"
+  ],
+  [
+   "fail apps/web/modules/ee/workflows/lib/runner/steps/create-invite.ts:115",
+   "failedForGood apps/web/modules/ee/workflows/lib/runner/steps/send-email.ts:72"
+  ],
+  [
+   "firstDifference packages/api-v3-schemas/scripts/generate.ts:15",
+   "firstDifferenceLine apps/web/scripts/openapi/check-spec.mjs:9"
+  ],
+  [
+   "floorToTenth apps/web/modules/brand-kits/lib/contrast.ts:79",
+   "floorToTenth apps/web/modules/ee/creatives/lib/contrast.ts:13"
+  ],
+  [
+   "forEachElement packages/database/migration/20261027230835_backfill_question_codes/utils.ts:66",
+   "forEachElement packages/types/surveys/fill-missing-codes.ts:70"
+  ],
+  [
+   "formatDateWithOrdinal apps/web/lib/utils/datetime.ts:97",
+   "formatDateWithOrdinal packages/surveys/src/lib/date-time.ts:21"
+  ],
+  [
+   "formatDefaultValueDraft apps/web/modules/embedded-data/settings/lib/library-field.ts:140",
+   "toOptionalString apps/web/modules/ee/contacts/lib/attributes.ts:92"
+  ],
+  [
+   "formatDimension apps/web/modules/ee/analysis/lib/ai-schema-context.ts:32",
+   "formatMeasure apps/web/modules/ee/analysis/lib/ai-schema-context.ts:27"
+  ],
+  [
+   "formatFontWeight packages/surveys/src/lib/styles.ts:232",
+   "toAccountSubject apps/web/modules/ee/sso/lib/better-auth-providers.ts:122"
+  ],
+  [
+   "formatTime packages/js-core/src/debug-panel/index.ts:66",
+   "formatTime packages/web-shell/src/debug-panel/index.ts:69"
+  ],
+  [
+   "getBrowser packages/js-core/src/lib/visit/device.ts:43",
+   "getBrowser packages/sdk-core/src/web/page.ts:55"
+  ],
+  [
+   "getChoices packages/types/surveys/copied-options.ts:77",
+   "getChoices packages/types/surveys/other-text-piping.ts:50"
+  ],
+  [
+   "getDeviceType packages/js-core/src/lib/visit/device.ts:18",
+   "getDeviceType packages/sdk-core/src/web/page.ts:30"
+  ],
+  [
+   "getDomain apps/web/modules/brand-kits/lib/kit-images.ts:25",
+   "getWorkflowOriginHost packages/workflows/src/secret-headers/binding.ts:30"
+  ],
+  [
+   "getElementsFromSurveyBlocks apps/web/modules/survey/link/lib/utils.ts:57",
+   "getElementsFromSurveyBlocks packages/surveys/src/lib/utils.ts:412"
+  ],
+  [
+   "getEmbeddedContainmentSql charts/formbricks/cube/cube.js:420",
+   "getEmbeddedContainmentSql docker/cube/cube.js:420"
+  ],
+  [
+   "getGrpcStatus apps/web/lib/authzed/errors.ts:56",
+   "grpcStatusOf apps/web/lib/authorization/operational-error.ts:10"
+  ],
+  [
+   "getHostFromUrl apps/web/modules/auth/lib/oauth-client-metadata.ts:8",
+   "urlHost apps/web/app/api/v3/workflows/lib/test-request.ts:44"
+  ],
+  [
+   "getLeftElementType apps/web/lib/surveyLogic/utils.ts:482",
+   "getLeftElementType packages/surveys/src/lib/logic.ts:445"
+  ],
+  [
+   "getLocalizedValue packages/surveys/src/lib/i18n.ts:15",
+   "localizeSurveyString apps/web/app/api/v3/responses/lib/label-resolution.ts:102"
+  ],
+  [
+   "getOrderBy packages/workflows/src/services/workflows.service.ts:128",
+   "getSurveyOrderBy apps/web/modules/survey/list/lib/survey-page.ts:110"
+  ],
+  [
+   "getOwnTranslation apps/web/lib/i18n/utils.ts:60",
+   "textIn packages/types/surveys/earlier-labels.ts:61"
+  ],
+  [
+   "getRequiredStringClaim charts/formbricks/cube/cube.js:28",
+   "getRequiredStringClaim docker/cube/cube.js:28"
+  ],
+  [
+   "getStringClaim charts/formbricks/cube/cube.js:18",
+   "getStringClaim docker/cube/cube.js:18"
+  ],
+  [
+   "getWebhookUrlHost apps/web/modules/integrations/webhooks/lib/send-signed-webhook.ts:39",
+   "urlHost apps/web/modules/ee/workflows/lib/http-request/send-http-request.ts:52"
+  ],
+  [
+   "hasBytesAt apps/web/modules/storage/image-type.ts:19",
+   "startsWith apps/web/modules/survey/import/core/sniff.ts:43"
+  ],
+  [
+   "hasClaim charts/formbricks/cube/cube.js:93",
+   "hasClaim docker/cube/cube.js:93"
+  ],
+  [
+   "hasDataArray packages/database/migration/20251118032116_migrate_questions_to_blocks/utils.ts:426",
+   "isNotionConfig packages/database/migration/20251118032116_migrate_questions_to_blocks/utils.ts:501"
+  ],
+  [
+   "hasNoNullByte packages/types/embedded-data.ts:25",
+   "noNul apps/web/app/api/v3/organizations/[organizationId]/member-attributes/lib/schemas.ts:23"
+  ],
+  [
+   "hasNullByte apps/web/lib/utils/postgres-text.ts:14",
+   "hasNullByte packages/workflows/src/contracts/postgres-text.ts:11"
+  ],
+  [
+   "hasValue apps/web/lib/env/shared.ts:39",
+   "isFeedbackSourceNameValid apps/web/modules/ee/unify-feedback/sources/utils.ts:224"
+  ],
+  [
+   "indexAt packages/database/migration/20261104140000_backfill_matrix_condition_ids/utils.ts:52",
+   "indexAt packages/types/surveys/matrix-conditions.ts:54"
+  ],
+  [
+   "internalSurveyPath apps/web/modules/distributions/lib/invites-api-client.ts:27",
+   "surveyPath apps/web/modules/survey/editor/lib/api-client.ts:60"
+  ],
+  [
+   "isBlankText apps/web/app/api/v3/surveys/validation.ts:98",
+   "isBlankText apps/web/modules/survey/multi-language-surveys/lib/utils.ts:182"
+  ],
+  [
+   "isCalendarDate packages/types/surveys/date-comparison.ts:50",
+   "isValidISODate packages/surveys/src/lib/validation/validators/date-utils.ts:116"
+  ],
+  [
+   "isConditionGroup apps/web/lib/surveyLogic/utils.ts:46",
+   "isConditionGroup packages/surveys/src/lib/logic.ts:36"
+  ],
+  [
+   "isConditionGroup apps/web/modules/ee/workflows/lib/if-else-summary.ts:74",
+   "isGroup apps/web/modules/ee/workflows/lib/if-else-conditions.ts:55"
+  ],
+  [
+   "isContactReachable apps/web/lib/response/results-contact.ts:21",
+   "isNavigationInFlight apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/responses/lib/response-navigation.ts:5"
+  ],
+  [
+   "isDataRef packages/workflows/src/types/executable-checks.ts:83",
+   "isDataRef packages/workflows/src/types/save-rules.ts:24"
+  ],
+  [
+   "isDeclared packages/types/surveys/declared-field-guard.ts:42",
+   "isSet packages/surveys/src/lib/styles.ts:443"
+  ],
+  [
+   "isDotOrSpace apps/web/lib/utils/content-disposition.ts:21",
+   "isTrimmableEdge apps/web/modules/storage/lib/attachment-zip-paths.ts:51"
+  ],
+  [
+   "isElementTypeWithStrictKeys apps/web/app/api/v3/surveys/element-keys.ts:166",
+   "isSurveyElementType packages/types/surveys/constants.ts:27"
+  ],
+  [
+   "isEmbeddedDataValue apps/web/app/api/v3/responses/lib/schemas.ts:116",
+   "isScalarDefault packages/database/migration/20260928120000_eng_2404_backfill_remaining_embedded_data/utils.ts:30"
+  ],
+  [
+   "isEmptyDimensionValue apps/web/modules/ee/analysis/lib/schema-definition.ts:630",
+   "isEmptyGroupValue apps/web/modules/ee/analysis/charts/lib/chart-series.ts:24"
+  ],
+  [
+   "isEmptyResponse packages/surveys/src/components/general/block-dom.ts:56",
+   "isUnansweredValue packages/types/surveys/logic-evaluation.ts:53"
+  ],
+  [
+   "isGroup apps/web/modules/survey/editor/lib/flow-outline.ts:151",
+   "isGroupLike packages/types/surveys/matrix-conditions.ts:193"
+  ],
+  [
+   "isHttpRequestNode packages/workflows/src/secret-headers/binding.ts:67",
+   "isHttpRequestNode packages/workflows/src/secret-headers/headers.ts:20"
+  ],
+  [
+   "isI18nString packages/database/migration/20260625104904_canonicalize_language_codes/utils.ts:17",
+   "isInternalI18nString apps/web/app/api/v3/surveys/guards.ts:7"
+  ],
+  [
+   "isInCooldown packages/js-core/src/lib/common/utils.ts:96",
+   "isInCooldown packages/sdk-core/src/lib/common/utils.ts:108"
+  ],
+  [
+   "isInputType apps/web/modules/survey/import/document/assemble.ts:79",
+   "isInputType apps/web/modules/survey/import/qsf/plan-checks.ts:276"
+  ],
+  [
+   "isLineTerminator apps/web/modules/analysis/components/SingleResponseCard/util.ts:29",
+   "isLineTerminator packages/survey-ui/src/lib/youtube-id.ts:30"
+  ],
+  [
+   "isLoopbackHost apps/web/lib/env/ai.ts:9",
+   "isLoopbackHost packages/ai/src/shared.ts:32"
+  ],
+  [
+   "isOtherOptionPlaceholder apps/web/modules/survey/lib/survey-texts.ts:142",
+   "isOtherOptionPlaceholder apps/web/modules/survey/multi-language-surveys/lib/utils.ts:44"
+  ],
+  [
+   "isRTL apps/web/modules/survey/link/lib/utils.ts:8",
+   "isRTL packages/surveys/src/lib/utils.ts:367"
+  ],
+  [
+   "isSafeLinkUrl packages/survey-ui/src/lib/url.ts:16",
+   "isSafeLinkUrl packages/types/common.ts:341"
+  ],
+  [
+   "isSameDay apps/web/modules/ee/analysis/charts/lib/time-axis.ts:106",
+   "isSameDay apps/web/modules/ee/contacts/segments/lib/date-utils.ts:87"
+  ],
+  [
+   "isScalar apps/web/modules/hub/hub-query-guard.ts:22",
+   "isVariableValue packages/types/response-fields.ts:80"
+  ],
+  [
+   "isShowingArchived apps/web/modules/ee/creatives/lib/list-filters.ts:88",
+   "isShowingArchived apps/web/modules/survey/list/lib/table-filters.ts:116"
+  ],
+  [
+   "isSpssAvailable apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/components/export-options.ts:80",
+   "isZipAvailable apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/components/export-options.ts:174"
+  ],
+  [
+   "isStringUrl apps/web/lib/utils/url.ts:109",
+   "validateUrl packages/types/surveys/text-formats.ts:23"
+  ],
+  [
+   "isSurveyEvent packages/js-core/src/debug-panel/index.ts:196",
+   "isSurveyEvent packages/web-shell/src/debug-panel/index.ts:226"
+  ],
+  [
+   "isVisitEvent packages/js-core/src/debug-panel/index.ts:198",
+   "isVisitEvent packages/web-shell/src/debug-panel/index.ts:228"
+  ],
+  [
+   "isVisitState packages/js-core/src/lib/visit/visit-store.ts:59",
+   "isVisitState packages/sdk-core/src/web/visit-store.ts:64"
+  ],
+  [
+   "isWhitespace apps/web/app/api/v3/lib/array-budget.ts:224",
+   "isXmlSpace apps/web/modules/ee/auth/saml/lib/saml-response-bounds.ts:139"
+  ],
+  [
+   "jsonByteLength packages/types/surveys/copied-options-fill.ts:84",
+   "jsonBytes apps/web/modules/survey/import/core/fit-draft.ts:20"
+  ],
+  [
+   "latest apps/web/modules/ee/data-retention/lib/schedule.ts:30",
+   "latest apps/web/modules/mcp/authorized-clients.ts:64"
+  ],
+  [
+   "locate apps/web/modules/custom-css/processor/prescan.ts:86",
+   "toLineAndColumn apps/web/modules/ee/workflows/lib/json-editor.ts:192"
+  ],
+  [
+   "mapKeepingIdentity packages/database/migration/20261104140000_backfill_matrix_condition_ids/utils.ts:160",
+   "mapKeepingIdentity packages/types/surveys/matrix-conditions.ts:245"
+  ],
+  [
+   "markUnique packages/js-core/src/lib/visit/visit-store.ts:122",
+   "markUnique packages/sdk-core/src/web/visit-store.ts:119"
+  ],
+  [
+   "mirrorPlacementForDir apps/web/modules/ui/components/preview-survey/lib/utils.ts:35",
+   "mirrorPlacementForDir packages/surveys/src/lib/utils.ts:346"
+  ],
+  [
+   "moveEmbeddedEqualsFilter charts/formbricks/cube/cube.js:440",
+   "moveEmbeddedEqualsFilter docker/cube/cube.js:440"
+  ],
+  [
+   "normalize apps/web/lib/analysis-export/option-matcher.ts:31",
+   "normalizeOptionText packages/types/surveys/earlier-labels.ts:33"
+  ],
+  [
+   "normalizeField apps/web/modules/custom-css/components/lib/draft.ts:25",
+   "toStoredBody apps/web/modules/ee/workflows/lib/http-request-panel.ts:75"
+  ],
+  [
+   "parse apps/deployment-check/src/api-client.ts:20",
+   "parseJson apps/web/modules/auth/lib/auth-request-bounds.ts:91"
+  ],
+  [
+   "parseAnswerRule charts/formbricks/cube/cube.js:504",
+   "parseAnswerRule docker/cube/cube.js:504"
+  ],
+  [
+   "parseCalendarDay apps/web/modules/ui/components/table-toolbar/lib/date-filter.ts:11",
+   "parseLocalDay apps/web/lib/utils/datetime.ts:208"
+  ],
+  [
+   "parseListInput apps/web/modules/show-conditions/lib/value-input.ts:5",
+   "toLines apps/web/modules/survey/excel-export/cell-to-text.ts:68"
+  ],
+  [
+   "parseNumber apps/web/app/api/v3/contacts/lib/parse-v3-contacts-list-query.ts:267",
+   "parseNumberValue apps/web/modules/ee/unify-feedback/lib/utils.ts:159"
+  ],
+  [
+   "parseUrl apps/web/lib/sentry/chrome-ios-stack-overflow-noise.ts:12",
+   "parseUrl apps/web/modules/ee/workflows/lib/http-request-panel.ts:26"
+  ],
+  [
+   "readOnlyIssue apps/web/app/api/v3/surveys/prepare.ts:476",
+   "readOnlyIssue packages/workflows/src/handlers/patch-echo.ts:49"
+  ],
+  [
+   "refuseDraft apps/web/modules/survey/formbricks-file/import.ts:79",
+   "refuseFile apps/web/modules/survey/formbricks-file/read.ts:69"
+  ],
+  [
+   "relationshipsOf apps/web/modules/survey/import/lib/excel-export-file.ts:135",
+   "relsPartOf apps/web/modules/survey/import/document/read-word.ts:102"
+  ],
+  [
+   "ruleIdOf packages/config-oxlint/testing.mjs:25",
+   "ruleIdOf scripts/lint-staged-oxlint.mjs:40"
+  ],
+  [
+   "sameList packages/database/migration/20261104140000_backfill_matrix_condition_ids/utils.ts:65",
+   "sameList packages/types/surveys/matrix-conditions.ts:109"
+  ],
+  [
+   "sameScopes apps/web/modules/auth/lib/oauth-consent-change.ts:61",
+   "sameTeams apps/web/modules/ee/analysis/dashboards/lib/dashboard-draft.ts:204"
+  ],
+  [
+   "sameValues apps/web/modules/organization/settings/teams/lib/member-table.ts:130",
+   "sequenceEqual packages/database/src/tls-url-guards.ts:115"
+  ],
+  [
+   "serialize apps/web/app/api/v3/lib/keyset-cursor.ts:88",
+   "serialize apps/web/app/api/v3/lib/sort-cursor.ts:57"
+  ],
+  [
+   "serializeLanguageSurvey apps/web/app/api/internal/languages/serializers.ts:26",
+   "serializeSurveyOwner apps/web/lib/survey/visibility/access.ts:51"
+  ],
+  [
+   "serializeTag apps/web/app/api/internal/responses/serializers.ts:17",
+   "serializeTag apps/web/app/api/internal/tags/serializers.ts:12"
+  ],
+  [
+   "stripControlChars apps/web/modules/ee/workflows/lib/runner/steps/send-email.ts:34",
+   "stripSubjectUnsafe packages/workflows/src/variables/insert.ts:267"
+  ],
+  [
+   "supportsBarLayout apps/web/modules/ee/analysis/charts/lib/chart-display.ts:26",
+   "supportsBarOrientation apps/web/modules/ee/analysis/charts/lib/chart-display.ts:21"
+  ],
+  [
+   "surveyHasSegmentFilters packages/js-core/src/lib/common/utils.ts:60",
+   "surveyHasSegmentFilters packages/sdk-core/src/lib/common/utils.ts:59"
+  ],
+  [
+   "textKey apps/web/modules/survey/import/document/assemble.ts:83",
+   "toFormFieldPath packages/types/surveys/form-fields.ts:45"
+  ],
+  [
+   "toError apps/web/modules/ee/workflows/lib/runner/process-workflow-run-job.ts:90",
+   "toError apps/web/modules/response-pipeline/lib/process-response-pipeline-job.ts:135"
+  ],
+  [
+   "toFiniteNumber apps/web/modules/ee/analysis/charts/lib/big-number.ts:30",
+   "toFiniteNumber apps/web/modules/ee/analysis/charts/lib/chart-series.ts:132"
+  ],
+  [
+   "toSafeNumericSql charts/formbricks/cube/cube.js:308",
+   "toSafeNumericSql docker/cube/cube.js:308"
+  ],
+  [
+   "toSafeSqlStringLiteral charts/formbricks/cube/cube.js:370",
+   "toSafeSqlStringLiteral docker/cube/cube.js:370"
+  ],
+  [
+   "toSearchParams apps/web/modules/mcp/tools/responses.ts:97",
+   "toUrlSearchParams apps/web/modules/survey/list/page.tsx:37"
+  ],
+  [
+   "toStatusClass apps/web/app/api/v3/responses/lib/metrics.ts:144",
+   "toStatusClass apps/web/modules/response-pipeline/lib/webhook-delivery-metrics.ts:59"
+  ],
+  [
+   "transformNPS apps/web/modules/survey/link/lib/prefill/transformers.ts:45",
+   "transformRating apps/web/modules/survey/link/lib/prefill/transformers.ts:50"
+  ],
+  [
+   "trimDotsAndSpaces apps/web/lib/utils/content-disposition.ts:27",
+   "trimEdges apps/web/modules/storage/lib/attachment-zip-paths.ts:53"
+  ],
+  [
+   "trimLikeJavaScript charts/formbricks/cube/schema/FeedbackRecords.js:27",
+   "trimLikeJavaScript docker/cube/schema/FeedbackRecords.js:27"
+  ],
+  [
+   "trimUnderscores apps/web/modules/ee/analysis/lib/embedded-member-name.ts:10",
+   "trimUnderscores apps/web/modules/survey/import/core/import-codes.ts:30"
+  ],
+  [
+   "valid apps/web/modules/brand-kits/lib/contrast.ts:81",
+   "validColor packages/types/dark-palette.ts:102"
+  ],
+  [
+   "whereAttributeKeysOfWorkspace apps/web/lib/contacts/attribute-key-scope.ts:51",
+   "whereContactsOfWorkspace apps/web/modules/ee/contacts/lib/contact-directory.ts:139"
+  ],
+  [
+   "withDefined apps/web/modules/mcp/tools/survey-outline.ts:58",
+   "withoutUndefined apps/web/modules/mcp/tools/contact-attribute-keys.ts:167"
+  ],
+  [
+   "withParams apps/web/modules/distributions/lib/social-share.ts:16",
+   "withParams apps/web/modules/distributions/lib/website-embed.ts:6"
+  ],
+  [
+   "workspacePath apps/web/modules/brand-kits/lib/api-client.ts:160",
+   "workspacePath apps/web/modules/workspaces/settings/lib/api-client.ts:11"
+  ]
+ ],
+ "drifted": [
+  [
+   "escapeHtml apps/web/lib/utils/escape-html.ts:21",
+   "escapeHtml apps/web/modules/brand-kits/lib/email-preview.ts:39",
+   "escapeHtml apps/web/modules/ee/workflows/lib/email-body-editor-html.ts:14"
+  ],
+  [
+   "normalize apps/web/lib/analysis-export/option-matcher.ts:31",
+   "normalize apps/web/modules/ui/components/input-combo-box/lib/search.ts:12",
+   "normalizePreset apps/web/lib/date-ranges.ts:96"
+  ],
+  [
+   "toFiniteNumber apps/web/modules/ee/analysis/charts/lib/big-number.ts:30",
+   "toFiniteNumber apps/web/modules/ee/analysis/charts/lib/chart-emptiness.ts:14",
+   "toFiniteNumber apps/web/modules/ee/analysis/charts/lib/measure-format.ts:30"
+  ],
+  [
+   "capitalize apps/web/lib/utils/object.ts:4",
+   "uppercaseFirst apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/summary/lib/example-responses-open-text.ts:206"
+  ],
+  [
+   "clip apps/web/app/api/v3/lib/invalid-params.ts:43",
+   "clip apps/web/modules/survey/multi-language-surveys/lib/translations-display.ts:20"
+  ],
+  [
+   "countLines apps/web/modules/custom-css/components/lib/code-field.ts:32",
+   "countLines apps/web/modules/ee/creatives/lib/panel-summaries.ts:131"
+  ],
+  [
+   "cutInsertedValue packages/workflows/src/variables/insert.ts:128",
+   "cutRecalledValue apps/web/lib/utils/recall.ts:384"
+  ],
+  [
+   "cutName packages/database/migration/20261201120001_create_contact_directories/migration.ts:14",
+   "cutName packages/database/migration/20261201130001_create_brand_kits/migration.ts:14"
+  ],
+  [
+   "formatAttributeMessage apps/web/modules/ee/contacts/lib/attribute-messages.ts:32",
+   "formatValidationError apps/web/modules/ee/contacts/lib/validate-attribute-type.ts:212"
+  ],
+  [
+   "formatCents apps/web/modules/ee/billing/lib/format-money.ts:7",
+   "formatPerUnitPrice apps/web/modules/ee/billing/components/response-pricing-tooltip.tsx:15"
+  ],
+  [
+   "formatLocalDay apps/web/lib/utils/datetime.ts:194",
+   "toISODateString packages/surveys/src/lib/validation/validators/date-utils.ts:12"
+  ],
+  [
+   "formatResponseBody apps/web/modules/ee/workflows/lib/http-request-panel.ts:69",
+   "formatResponseBody apps/web/modules/ee/workflows/lib/run-detail-rows.ts:204"
+  ],
+  [
+   "getCustomCssSource apps/web/modules/custom-css/components/lib/draft.ts:46",
+   "toCustomCssSource apps/web/modules/custom-css/lib/source.ts:8"
+  ],
+  [
+   "getDraftTriggerIds apps/web/modules/survey/formbricks-file/update.ts:119",
+   "getTriggerActionClassIds apps/web/modules/survey/formbricks-file/resolve.ts:96"
+  ],
+  [
+   "getLanguageCode apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/summary/lib/surveySummary.ts:346",
+   "getLanguageCode apps/web/lib/i18n/utils.ts:91"
+  ],
+  [
+   "getLocalizedValue apps/web/lib/i18n/utils.ts:69",
+   "localizeSurveyString apps/web/app/api/v3/responses/lib/label-resolution.ts:102"
+  ],
+  [
+   "getOwnLabelInLanguage packages/types/surveys/localized-label.ts:18",
+   "labelIn packages/types/surveys/expression-evaluation.ts:105"
+  ],
+  [
+   "getV3SurveyLanguageAlias apps/web/app/api/v3/surveys/language.ts:208",
+   "normalizeField apps/web/modules/custom-css/components/lib/draft.ts:25"
+  ],
+  [
+   "getWorkflowUrlOrigin packages/workflows/src/secret-headers/binding.ts:20",
+   "toOrigin apps/web/app/lib/api/origin-check.ts:41"
+  ],
+  [
+   "hasDotSegment apps/web/modules/storage/utils.ts:162",
+   "hasTraversalSegment apps/web/modules/storage/service.ts:31"
+  ],
+  [
+   "idOf apps/web/modules/survey/formbricks-file/update-diff.ts:23",
+   "idOf packages/database/migration/20261104140000_backfill_matrix_condition_ids/utils.ts:49"
+  ],
+  [
+   "isContainer apps/web/app/api/v3/lib/array-budget.ts:69",
+   "isPlainRecord apps/web/app/api/internal/lib/value-bounds.ts:81"
+  ],
+  [
+   "isJsonContentType apps/web/app/lib/api/origin-check.ts:91",
+   "isJsonContentType apps/web/modules/ee/workflows/lib/http-request/request.ts:174"
+  ],
+  [
+   "isObject apps/web/lib/sentry/request-error-user.ts:26",
+   "isPlainRecord apps/web/app/api/internal/lib/value-bounds.ts:81"
+  ],
+  [
+   "isPlainObject apps/web/lib/utils/logger-helpers.ts:96",
+   "isPlainRecord apps/web/app/api/internal/lib/value-bounds.ts:81"
+  ],
+  [
+   "isRealHost packages/types/web-url.ts:31",
+   "isValidHostname packages/types/common.ts:102"
+  ],
+  [
+   "isRetryableStatus apps/web/modules/ee/workflows/lib/http-request/send-http-request.ts:49",
+   "isRetryableStatus apps/web/modules/response-pipeline/lib/process-webhook-delivery-job.ts:67"
+  ],
+  [
+   "isStringRecord apps/web/app/api/v3/responses/lib/answers.ts:204",
+   "isStringRecord packages/sdk-core/src/bridge/http.ts:75"
+  ],
+  [
+   "isWhitespace apps/web/modules/custom-css/processor/prescan.ts:51",
+   "isWhitespace apps/web/modules/ee/workflows/lib/json-editor.ts:42"
+  ],
+  [
+   "lengthOf apps/web/modules/ee/analysis/lib/chart-query-validator.ts:738",
+   "lengthOf apps/web/modules/mcp/tools/survey-outline.ts:23"
+  ],
+  [
+   "mergeResponses apps/web/scripts/document-import-eval.ts:147",
+   "mergeResponses apps/web/scripts/qsf-import-eval.ts:101"
+  ],
+  [
+   "nameOf apps/web/lib/ai/loggable-error.ts:39",
+   "nameOf apps/web/lib/authorization/operational-error.ts:5"
+  ],
+  [
+   "normalizeKey apps/web/lib/utils/logger-helpers.ts:4",
+   "normalizePreset apps/web/lib/date-ranges.ts:96"
+  ],
+  [
+   "num apps/web/modules/survey/import/qsf/read-qsf.ts:128",
+   "toNumber apps/web/lib/analysis-export/row-builder.ts:140"
+  ],
+  [
+   "pad packages/survey-ui/src/lib/date-parts.ts:25",
+   "pad packages/workflows/src/schedule/time-zone.ts:112"
+  ],
+  [
+   "parseNumber apps/web/app/api/v3/contacts/lib/parse-v3-contacts-list-query.ts:267",
+   "parseNumber apps/web/modules/survey/link/lib/prefill/parsers.ts:22"
+  ],
+  [
+   "resolveLanguageExactly packages/js-core/src/lib/survey/language.ts:54",
+   "resolveSurveyLanguage packages/i18n-utils/src/survey-language-match.ts:261"
+  ],
+  [
+   "shouldDisplayBasedOnPercentage packages/js-core/src/lib/common/utils.ts:209",
+   "shouldDisplayBasedOnPercentage packages/sdk-core/src/lib/common/utils.ts:185"
+  ],
+  [
+   "sortedUnique apps/web/lib/authzed/brand-kit-relationships.ts:23",
+   "sortedUnique apps/web/lib/authzed/dashboard.ts:87"
+  ],
+  [
+   "stripControlChars apps/web/modules/ee/workflows/lib/runner/steps/send-email.ts:34",
+   "stripLineBreaks packages/workflows/src/variables/insert.ts:264"
+  ],
+  [
+   "toCanonicalJson apps/web/app/api/v3/surveys/prepare.ts:238",
+   "toKey apps/web/modules/distributions/lib/link-editor-form.ts:101"
+  ],
+  [
+   "toDate apps/web/modules/ee/creatives/lib/editor-form.ts:161",
+   "toDate apps/web/modules/survey/link/lib/api-client.ts:73"
+  ],
+  [
+   "truncate apps/web/lib/utils/strings.ts:2",
+   "truncate apps/web/modules/ee/unify-feedback/sources/components/mapping-field.tsx:344"
+  ],
+  [
+   "urlHost apps/web/app/api/v3/workflows/lib/test-request.ts:44",
+   "urlHost apps/web/modules/ee/workflows/lib/http-request/send-http-request.ts:52"
+  ]
+ ]
+}

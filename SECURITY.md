@@ -8,7 +8,7 @@ If you find a way for that code to write a file outside the cache folder, start 
 
 Every piece of code from the repo runs in a child process of its own. Two locks hold it back, and the second one is there on every system.
 
-**Linux**, where unprivileged user namespaces are allowed: no network at all, the whole disk is read-only, no view of other processes, 1.8 GB of memory and 5 minutes of CPU.
+**Linux**, where unprivileged user namespaces are allowed: no network at all, the whole disk is read-only, no view of other processes, at most 2.4 GB of memory and 5 minutes of CPU.
 
 **Every system**: `node --permission`. No writing, no starting of programs, no native add-ons, no debugger, and reading only in the cache folder and in repolly itself. Code cannot be made from text (`eval`, `new Function`). From Node 25 on the network is closed as well. On older versions it is only closed from the inside, by taking `fetch`, sockets and `import()` of anything unexpected away, and repolly says so after every run.
 

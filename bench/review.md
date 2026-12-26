@@ -18,15 +18,18 @@ What was wrong was fixed before the next group.
 | Grafana | 52 | 2 |
 | Mermaid, Remotion, Vite, Hono, Prettier, Continue, Dub, Outline and three small ones | 182 | 1 |
 | Backstage, Sentry, Home Assistant, Signal | 77 | 3 |
-| **Together** | **676** | **17** |
+| Formbricks, Langfuse, Inbox Zero, Trigger.dev, Better Auth, the MCP SDK, goose, Documenso | 285 | 4 |
+| **Together** | **961** | **21** |
 
-That is 1 in 40 of the flocks that are written in more than one way. Expect about the same in yours. The number does not go down much from group to group, because every project does something the others do not.
+That is 1 in 46 of the flocks that are written in more than one way, and 1 in 71 in the last group. Expect about the same in yours. It will never be none, because every project does something the others do not.
+
+The questions went on changing after that, and about 60 new flocks turned up in projects that had been read already. We read those as well. One was wrong.
 
 ## What was wrong with them
 
 The two functions gave the same answer, except
 
-- for the order of two words in another language than English
+- for the order of two words in another language than English (twice)
 - for a long row of family emoji, where one cuts through the middle of a family and the other does not
 - for a meeting that starts in 10 to 15 minutes
 - for an object with a property that its type does not mention, which one keeps and the other drops (twice)
@@ -42,6 +45,10 @@ The two functions gave the same answer, except
 - for `..` written as `%2e%2e`, which only one of them saw through
 - when somebody changes what came back, because one of them hands out a frozen object
 - always, but a file with settings had failed to load, so both of them only ever crashed
+- for the signature of a mail program, which one of them takes out. A helper puts that pattern together, so it was nowhere to be read in the code
+- for Greek words with a space between them, because in Greek the last letter of a word looks different when it is a small sigma
+- for a text of JSON that has one certain name in it
+- for a number with more than 32 digits
 
 Every one of these is a question now, and a test in `test/engine.test.mjs`. The next project will have others.
 
@@ -51,4 +58,4 @@ Before that, the same was done with VS Code, LobeChat, n8n and Payload while the
 
 ## What we let pass
 
-Some things tell many of these functions apart, and nobody passes them on purpose or cares: functions and lists with extra properties, `NaN` where the type says `number` and the code never mentions it, half of a surrogate pair, 0 and -0, and the last digits of a number that had to be rounded. We do not count those.
+Some things tell many of these functions apart, and nobody passes them on purpose or cares: functions and lists with extra properties, `NaN` where the type says `number` and the code never mentions it, half of a surrogate pair, 0 and -0, dates before the year 1000 or after 9999, and the last digits of a number that had to be rounded. We do not count those.

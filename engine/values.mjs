@@ -75,6 +75,9 @@ export const SWEEP = (() => {
     59.999,
     119.5,
     119.99,
+    1.23456789,
+    0.123456789,
+    98765.4321,
   )
   let s = 7
   for (let i = 0; i < 400; i++) {
@@ -217,6 +220,12 @@ export const ANY_OBJECT = [
   { $map: [['a', 1]] },
   { $fn: 1 },
 ]
+// Capitals and small letters. In Turkish the small I has no dot and the capital i has one (every other question is
+// asked in Turkish, so there are always two of a kind next to each other). In Greek the small sigma looks different at
+// the end of a word. And the German sharp s becomes two letters.
+export const CASES = ['TITLE', 'INDEX', 'title', 'index', 'İI', 'iı', 'ΟΔΟΣ', 'ΟΔΟΣ ΑΒ', 'ΟΔΟΣ-ΑΒ', 'straße']
+// Dates from the year 1000 to the year 9999. Before and after there are too many ways to write one, and nobody cares.
+export const isOurTime = (ms) => !(ms < -30_610_224_000_000 || ms > 253_402_300_799_999)
 // normalize() changes these, and what NFC and NFKC make of them is not the same.
 export const COMPOSED = [
   'e\u0301',
@@ -300,6 +309,8 @@ export const LINKS = [
 // trim() takes away more than JSON.parse() puts up with.
 // Some also take JSON the way people write it.
 export const LOOSE_JSON = ['{"a":1,}', '{"a":1 /* x */}', '// x\n{"a":1}', "{'a':1}", '{a:1}', '[1,2,]']
+// Parts of one that lie right in the middle between two rounded numbers, and that a computer can write exactly.
+export const MIDDLES = [0.5, 0.25, 0.125, 0.0625, 0.375, 0.75, 1.5, 2.5]
 // Signs that depend on the country, and the ones without cents or with three digits of them.
 export const CURRENCIES = ['CAD', 'EUR', 'JPY', 'KWD', 'INR', 'usd', 'XXX']
 export const ODD_JSON = [

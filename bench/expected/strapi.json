@@ -1,0 +1,344 @@
+{
+ "flocks": [
+  [
+   "isClause packages/core/upload/server/src/controllers/utils/is-used-filter.ts:8",
+   "isObject packages/core/admin/admin/src/utils/objects.ts:65",
+   "isObject packages/core/content-manager/admin/src/utils/objects.ts:77",
+   "isPlainObject packages/core/content-manager/server/src/mcp/component-ids.ts:8",
+   "isPlainObject packages/core/content-manager/server/src/mcp/schemas/data-schema.ts:383",
+   "isPlainObject packages/core/email/server/src/controllers/email.ts:10",
+   "isPlainObject packages/core/openapi/src/post-processor/component-writer.ts:11",
+   "isPlainObject packages/core/openapi/src/utils/zod.ts:26",
+   "isPlainRecord packages/core/core/src/core-api/routes/validation/content-type.ts:23",
+   "isPresentObject packages/plugins/i18n/server/src/services/content-types.ts:155",
+   "isRecord packages/core/admin/admin/src/components/PluginFormFields.tsx:30",
+   "isRecord packages/core/admin/admin/src/components/SettingsListToolbarFilters.tsx:28",
+   "isRecord packages/core/admin/admin/src/hooks/useSettingsListExtensions.ts:149",
+   "isRecord packages/core/admin/admin/src/pages/Auth/components/Register.tsx:250",
+   "isRecord packages/core/admin/server/src/services/form-extensions.ts:93",
+   "isRecord packages/core/content-manager/admin/src/utils/layouts/normalizeContentManagerLayout.ts:46",
+   "isRecord packages/core/content-type-builder/admin/src/utils/conditions.ts:20",
+   "isRecord packages/core/content-type-builder/server/src/services/content-structure.ts:56",
+   "isRecord packages/core/core/src/loaders/apis.ts:36",
+   "isRecord packages/core/core/src/services/content-structure/index.ts:51",
+   "isRecord packages/core/core/src/services/content-structure/utils/isGroupExpressionValid.ts:1",
+   "isRecord packages/core/core/src/services/document-service/utils/clone-relations.ts:43",
+   "isRecord packages/core/core/src/services/mcp/internal/resolveToolSchemaScope.ts:10",
+   "isRecord packages/core/data-transfer/src/strapi/transfer-policy.ts:28",
+   "isRecord packages/core/upload/server/src/controllers/admin-upload.ts:57",
+   "isRecord packages/generators/generators/src/plops/utils/content-structure.ts:19",
+   "isStoredConfiguration packages/core/content-manager/server/src/services/configuration/rename-fields.ts:18"
+  ],
+  [
+   "prefixPluginTranslations packages/core/content-manager/admin/src/utils/translations.ts:3",
+   "prefixPluginTranslations packages/core/content-releases/admin/src/utils/prefixPluginTranslations.ts:3",
+   "prefixPluginTranslations packages/core/content-type-builder/admin/src/utils/prefixPluginTranslations.ts:3",
+   "prefixPluginTranslations packages/core/email/admin/src/utils/prefixPluginTranslations.ts:3",
+   "prefixPluginTranslations packages/core/review-workflows/admin/src/utils/translations.ts:3",
+   "prefixPluginTranslations packages/core/upload/admin/src/legacy/utils/prefixPluginTranslations.ts:5",
+   "prefixPluginTranslations packages/plugins/cloud/admin/src/utils/prefixPluginTranslations.ts:3",
+   "prefixPluginTranslations packages/plugins/color-picker/admin/src/utils/prefixPluginTranslations.ts:3",
+   "prefixPluginTranslations packages/plugins/documentation/admin/src/utils/prefixPluginTranslations.ts:1",
+   "prefixPluginTranslations packages/plugins/graphql/admin/src/utils/prefixPluginTranslations.ts:3",
+   "prefixPluginTranslations packages/plugins/i18n/admin/src/utils/prefixPluginTranslations.ts:3",
+   "prefixPluginTranslations packages/plugins/sentry/admin/src/utils/prefixPluginTranslations.ts:3"
+  ],
+  [
+   "capitalise packages/core/admin/admin/src/utils/strings.ts:1",
+   "capitalise packages/core/content-manager/admin/src/utils/strings.ts:1",
+   "capitalize packages/core/content-type-builder/admin/src/components/AIChat/components/Messages/Message.tsx:210",
+   "capitalize packages/plugins/i18n/admin/src/utils/strings.ts:1"
+  ],
+  [
+   "getDisplayName packages/core/admin/admin/src/utils/users.ts:10",
+   "getDisplayName packages/core/content-manager/admin/src/utils/users.ts:6",
+   "getDisplayName packages/core/content-manager/server/src/history/services/utils.ts:107",
+   "getDisplayName packages/core/review-workflows/admin/src/utils/users.ts:6"
+  ],
+  [
+   "isObject packages/core/core/src/services/content-source-maps.ts:55",
+   "isObjectValue packages/core/core/src/services/entity-validator/validators.ts:104",
+   "isRecord packages/core/content-manager/admin/src/layout.tsx:212",
+   "isRecord packages/core/upload/admin/src/utils/getUploadTooLargeError.ts:22"
+  ],
+  [
+   "startOfDay packages/core/content-releases/admin/src/utils/scheduleFilters.ts:26",
+   "startOfDay packages/core/upload/admin/src/pages/Assets/utils/buildAssetFilters.ts:73",
+   "toLocalDay packages/core/admin/admin/src/components/DateTimeFilterInput.tsx:16",
+   "toLocalDay packages/core/content-releases/admin/src/components/ScheduleFilterInput.tsx:13"
+  ],
+  [
+   "getFileExtension packages/core/content-manager/admin/src/pages/ListView/components/TableCells/Media.tsx:30",
+   "getFileExtension packages/core/upload/admin/src/legacy/utils/getFileExtension.ts:1",
+   "getFileExtension packages/core/upload/admin/src/utils/files.ts:43"
+  ],
+  [
+   "joinDateTimeFilterValue packages/core/admin/admin/src/utils/dateTimeFilters.ts:63",
+   "joinScheduleFilterValue packages/core/content-releases/admin/src/utils/scheduleFilters.ts:55",
+   "toKey packages/core/upload/admin/src/pages/Assets/components/DateRangeCalendar.tsx:47"
+  ],
+  [
+   "pad packages/core/admin/admin/src/utils/dateTimeFilters.ts:27",
+   "pad packages/core/content-releases/admin/src/utils/scheduleFilters.ts:24",
+   "zeroPad packages/core/upload/admin/src/legacy/utils/formatDuration.ts:3"
+  ],
+  [
+   "toPickerDate packages/core/admin/admin/src/components/DateTimeFilterInput.tsx:13",
+   "toPickerDate packages/core/content-releases/admin/src/components/ScheduleFilterInput.tsx:10",
+   "toUTCMidnight packages/core/admin/admin/src/components/FormInputs/Date.tsx:71"
+  ],
+  [
+   "alphabetically packages/core/review-workflows/server/src/audit-logs.ts:112",
+   "compareEnglish packages/utils/typescript/src/generators/common/compare.ts:6"
+  ],
+  [
+   "asThrownError packages/core/database/src/index.ts:45",
+   "toError packages/core/data-transfer/src/utils/buffered-entry-writer.ts:3"
+  ],
+  [
+   "bootstrap packages/cli/create-strapi-app/templates/example-js/src/admin/app.example.js:32",
+   "bootstrap packages/cli/create-strapi-app/templates/vanilla-js/src/admin/app.example.js:32"
+  ],
+  [
+   "bytesToHumanReadable packages/core/utils/src/file.ts:8",
+   "formatSizeLimit packages/core/upload/admin/src/utils/getUploadTooLargeError.ts:69"
+  ],
+  [
+   "chunk packages/core/content-manager/server/src/services/utils/read-entries.ts:23",
+   "chunk packages/core/content-manager/server/src/services/utils/related-permissions.ts:109"
+  ],
+  [
+   "chunk packages/core/upload/server/src/services/ai-metadata.ts:22",
+   "chunkArray packages/core/core/src/migrations/database/5.0.0-discard-drafts.ts:566"
+  ],
+  [
+   "deletePathValue packages/core/admin/admin/src/utils/objects.ts:36",
+   "deletePathValue packages/core/content-manager/admin/src/utils/objects.ts:36"
+  ],
+  [
+   "erroredReport packages/utils/upgrade/src/modules/codemod-runner/codemod-runner.ts:153",
+   "erroredReport packages/utils/upgrade/src/modules/upgrader/upgrader.ts:450"
+  ],
+  [
+   "escapeRegExp scripts/front/verify-translations/patterns.ts:147",
+   "escapeRegex packages/core/content-manager/admin/src/utils/validation.ts:50"
+  ],
+  [
+   "extractValuesFromYupError packages/core/content-type-builder/admin/src/utils/getYupInnerErrors.ts:8",
+   "extractValuesFromYupError packages/core/email/admin/src/utils/getYupInnerErrors.ts:18"
+  ],
+  [
+   "folderKey packages/core/upload/admin/src/pages/Assets/utils/selection.ts:16",
+   "toFolderDraggableId packages/core/upload/admin/src/pages/Assets/components/Dnd/dndIds.ts:3"
+  ],
+  [
+   "formatAdminUserName packages/core/admin/admin/src/pages/Settings/components/Tokens/FormApiTokenContainer.tsx:40",
+   "formatAdminUserName packages/core/admin/admin/src/pages/Settings/components/Tokens/Table.tsx:32"
+  ],
+  [
+   "fromKey packages/core/upload/admin/src/pages/Assets/components/DateRangeCalendar.tsx:53",
+   "parseCalendarDate packages/core/upload/admin/src/pages/Assets/utils/buildAssetFilters.ts:92"
+  ],
+  [
+   "getDynamicZoneBlockUid packages/core/content-manager/admin/src/pages/EditView/components/FormInputs/Component/utils/componentCopy.ts:57",
+   "ownerComponentUid packages/core/core/src/services/document-service/utils/clone-relations.ts:534"
+  ],
+  [
+   "getFileKey packages/core/upload/admin/src/services/api.ts:174",
+   "getKey packages/core/upload/admin/src/components/MediaLibraryInput/useFieldUploads.ts:34"
+  ],
+  [
+   "getPathValue packages/core/admin/admin/src/utils/objects.ts:31",
+   "getPathValue packages/core/content-manager/admin/src/utils/objects.ts:31"
+  ],
+  [
+   "getPrefixedId packages/core/admin/admin/src/utils/getPrefixedId.ts:4",
+   "getPrefixedId packages/core/upload/admin/src/legacy/utils/normalizeAPIError.ts:25"
+  ],
+  [
+   "getPrintableType packages/core/admin/admin/src/core/apis/router.tsx:384",
+   "getPrintableType packages/core/content-manager/admin/src/content-manager.ts:293"
+  ],
+  [
+   "getTrad packages/core/upload/admin/src/legacy/utils/getTrad.ts:3",
+   "getTranslationKey packages/core/upload/admin/src/utils/translations.ts:3"
+  ],
+  [
+   "getWeeklyCronScheduleAt packages/core/review-workflows/server/src/services/metrics/weekly-metrics.ts:11",
+   "getWeeklyCronScheduleAt packages/core/upload/server/src/utils/cron.ts:1"
+  ],
+  [
+   "hasNoFields packages/core/admin/admin/src/pages/Settings/pages/Roles/utils/createPermissionChecker.ts:116",
+   "hasNoFields packages/core/admin/server/src/domain/permission/ceiling.ts:175"
+  ],
+  [
+   "isCustomFieldAttribute packages/core/content-manager/server/src/mcp/schemas/data-schema.ts:14",
+   "isCustomFieldAttribute packages/core/core/src/core-api/routes/validation/mappers.ts:13"
+  ],
+  [
+   "isEmptyQueryValue packages/core/utils/src/validation/route-validators/query-params.ts:84",
+   "isParamEmpty packages/core/core/src/services/document-service/params.ts:51"
+  ],
+  [
+   "isEmptySort packages/core/content-manager/server/src/custom-order/services/utils.ts:67",
+   "isEmptyValue packages/core/content-manager/server/src/controllers/relations.ts:31"
+  ],
+  [
+   "isInteger packages/core/admin/admin/src/utils/objects.ts:69",
+   "isInteger packages/core/content-manager/admin/src/utils/objects.ts:81"
+  ],
+  [
+   "isInteger packages/core/core/src/services/entity-validator/index.ts:63",
+   "isValidInteger packages/core/core/src/services/entity-validator/validators.ts:84"
+  ],
+  [
+   "isPathTraversable packages/core/admin/admin/src/utils/objects.ts:8",
+   "isPathTraversable packages/core/content-manager/admin/src/utils/objects.ts:8"
+  ],
+  [
+   "isPlainObject packages/core/admin/server/src/utils/debug-dump/redact.ts:79",
+   "isPlainObject packages/core/content-manager/server/src/services/utils/related-permissions.ts:79"
+  ],
+  [
+   "isPrimitiveType packages/core/content-type-builder/admin/src/utils/getYupInnerErrors.ts:21",
+   "isPrimitiveType packages/core/email/admin/src/utils/getYupInnerErrors.ts:8"
+  ],
+  [
+   "isSuperAdmin packages/core/admin/server/src/controllers/admin-token.ts:34",
+   "isSuperAdmin packages/core/admin/server/src/services/api-token.ts:78"
+  ],
+  [
+   "jsonClean packages/core/admin/server/src/services/api-token.ts:440",
+   "jsonClean packages/core/admin/server/src/services/role.ts:55"
+  ],
+  [
+   "mergeDraftRelationCounts packages/core/content-manager/admin/src/pages/EditView/utils/draftRelationCounts.ts:31",
+   "mergeDraftRelationCounts packages/core/content-manager/server/src/services/utils/draft-relations.ts:26"
+  ],
+  [
+   "normalizeMessage scripts/front/verify-translations/validate.ts:7",
+   "singleLine packages/core/database/src/pool-diagnostics/format.ts:14"
+  ],
+  [
+   "normalizeToArray packages/plugins/i18n/server/src/services/fill-from-locale.ts:105",
+   "toAssets packages/core/upload/admin/src/components/MediaLibraryInput/MediaLibraryInput.tsx:42"
+  ],
+  [
+   "ok packages/core/content-manager/server/src/mcp/utils.ts:64",
+   "ok packages/core/upload/server/src/mcp/utils.ts:4"
+  ],
+  [
+   "relationOperationList packages/core/core/src/services/document-service/utils/clone-relations.ts:812",
+   "toList packages/core/core/src/services/document-service/utils/clone-relations.ts:190"
+  ],
+  [
+   "removeNilFields packages/core/admin/server/src/services/permission/permissions-manager/sanitize.ts:39",
+   "removeNilFields packages/core/utils/src/sanitize/sanitizers.ts:155"
+  ],
+  [
+   "setAttributeStatus packages/core/content-type-builder/admin/src/components/DataManager/reducer.ts:309",
+   "setStatus packages/core/content-type-builder/admin/src/components/DataManager/reducer.ts:281"
+  ],
+  [
+   "setOpacity packages/core/content-type-builder/admin/src/components/AIChat/components/FullScreenImage.tsx:55",
+   "setOpacity packages/core/upload/admin/src/pages/Assets/components/DropZone/UploadDropZone.tsx:17"
+  ],
+  [
+   "setPathValue packages/core/admin/admin/src/utils/objects.ts:33",
+   "setPathValue packages/core/content-manager/admin/src/utils/objects.ts:33"
+  ],
+  [
+   "startsWithANumber packages/core/content-type-builder/admin/src/utils/startsWithANumber.ts:1",
+   "startsWithANumber packages/core/utils/src/primitives/strings.ts:42"
+  ],
+  [
+   "stripTrailingSlash packages/cli/create-strapi-app/src/utils/template.ts:9",
+   "trimTrailingSlash packages/core/data-transfer/src/strapi/providers/utils.ts:266"
+  ],
+  [
+   "toNumberBound packages/core/core/src/core-api/routes/validation/attributes.ts:484",
+   "toNumberSafe packages/core/core/src/services/entity-validator/validators.ts:41"
+  ],
+  [
+   "trimTrailingSlashes packages/core/strapi/src/cli/commands/enterprise/install/registry-url.ts:9",
+   "withoutTrailingSlash packages/core/strapi/src/cli/commands/enterprise/install/registry-access.ts:107"
+  ],
+  [
+   "unquoteString packages/core/email/shared/email-address-parser.ts:162",
+   "unquoteString packages/providers/email-nodemailer/src/utils/email-address.ts:222"
+  ]
+ ],
+ "drifted": [
+  [
+   "registerAuditEvents packages/core/content-manager/server/src/audit-logs.ts:48",
+   "registerAuditEvents packages/core/content-releases/server/src/audit-logs.ts:187",
+   "registerAuditEvents packages/core/upload/server/src/audit-logs.ts:325",
+   "registerAuditEvents packages/plugins/i18n/server/src/audit-logs.ts:48"
+  ],
+  [
+   "isPlainObject packages/core/admin/server/src/utils/debug-dump/redact.ts:79",
+   "isPlainObject packages/core/core/src/services/cron.ts:31",
+   "isRecord packages/core/admin/admin/src/components/PluginFormFields.tsx:30"
+  ],
+  [
+   "chunk packages/core/content-manager/server/src/services/utils/read-entries.ts:23",
+   "chunkArray packages/core/core/src/migrations/database/5.0.0-discard-drafts.ts:566"
+  ],
+  [
+   "computeRetentionDays packages/core/admin/ee/server/src/audit-logs/services/lifecycles.ts:108",
+   "computeRetentionDays packages/core/content-manager/server/src/history/services/utils.ts:23"
+  ],
+  [
+   "extractComments packages/core/email/shared/email-address-parser.ts:100",
+   "extractComments packages/providers/email-nodemailer/src/utils/email-address.ts:160"
+  ],
+  [
+   "formatEmailAddress packages/core/email/shared/email-address-parser.ts:294",
+   "formatEmailAddress packages/providers/email-nodemailer/src/utils/email-address.ts:338"
+  ],
+  [
+   "getDisplayName packages/core/admin/admin/src/utils/users.ts:10",
+   "getDisplayName packages/core/admin/ee/server/src/audit-logs/utils.ts:11"
+  ],
+  [
+   "isEmptySort packages/core/content-manager/server/src/services/utils/related-permissions.ts:99",
+   "isEmptyValue packages/core/content-manager/server/src/controllers/relations.ts:31"
+  ],
+  [
+   "isEmptyValue packages/core/content-manager/server/src/controllers/relations.ts:31",
+   "isEmptyValue packages/core/content-manager/server/src/services/utils/related-permissions.ts:89"
+  ],
+  [
+   "isInteger packages/core/admin/admin/src/utils/objects.ts:69",
+   "isInteger packages/core/core/src/services/entity-validator/index.ts:63"
+  ],
+  [
+   "isMessageDescriptor packages/core/admin/admin/src/pages/Auth/components/Register.tsx:260",
+   "isMessageDescriptor packages/core/upload/admin/src/legacy/components/UploadAssetDialog/AddAssetStep/FromUrlForm.tsx:16"
+  ],
+  [
+   "isRecord packages/core/admin/admin/src/components/PluginFormFields.tsx:30",
+   "isRecord packages/core/content-manager/admin/src/layout.tsx:212"
+  ],
+  [
+   "isValidEmail packages/core/email/shared/email-address-parser.ts:319",
+   "isValidEmail packages/providers/email-nodemailer/src/utils/email-address.ts:381"
+  ],
+  [
+   "pad packages/core/admin/admin/src/utils/dateTimeFilters.ts:27",
+   "pad packages/core/strapi/src/cli/utils/data-transfer.ts:36"
+  ],
+  [
+   "parseEmailAddress packages/core/email/shared/email-address-parser.ts:217",
+   "parseEmailAddress packages/providers/email-nodemailer/src/utils/email-address.ts:265"
+  ],
+  [
+   "parseMultipleEmailAddresses packages/core/email/shared/email-address-parser.ts:343",
+   "parseMultipleEmailAddresses packages/providers/email-nodemailer/src/utils/email-address.ts:411"
+  ],
+  [
+   "toBigIntegerString packages/core/core/src/services/entity-validator/validators.ts:49",
+   "toBigIntegerString packages/core/database/src/fields/biginteger.ts:6"
+  ]
+ ]
+}

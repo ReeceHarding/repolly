@@ -1,0 +1,1014 @@
+{
+ "flocks": [
+  [
+   "isObject packages/cli-rs/parity/oracle/F.7-folds.ts:116",
+   "isRecord packages/ai/script/catalog.ts:69",
+   "isRecord packages/ai/script/recording-cost-report.ts:34",
+   "isRecord packages/ai/src/utils/record.ts:2",
+   "isRecord packages/cli/src/config/config.ts:145",
+   "isRecord packages/codemode/src/codemode/openapi/spec.ts:17",
+   "isRecord packages/data/app/src/routes/model-catalog.ts:496",
+   "isRecord packages/data/core/src/honeycomb-backfill.ts:806",
+   "isRecord packages/desktop/perf/pre-release.ts:1171",
+   "isRecord packages/http-recorder/src/replay/comparison.ts:6",
+   "isRecord packages/schema/src/session-legacy.ts:115",
+   "isRecord packages/theme/src/tui/expand.ts:114",
+   "isRecord packages/tui/src/util/record.ts:1",
+   "isRecord packages/util/src/record.ts:2",
+   "isRecord services/site/src/i18n/check.ts:138",
+   "isRecord services/update/src/index.ts:690",
+   "record packages/data/core/src/domain/catalog-identity.ts:106"
+  ],
+  [
+   "clamp packages/core/src/project/icon.ts:917",
+   "clamp packages/core/src/session/search.ts:815",
+   "clamp packages/tui/src/component/media/zoom.ts:109",
+   "clamp packages/ui/src/components/image-zoom.ts:122",
+   "clamp services/site/src/component/font/plate.tsx:116",
+   "clamp services/site/src/component/site/voice/dot-scope.ts:57",
+   "clamp services/site/src/component/site/voice/voice-mode.tsx:1149",
+   "clamp services/site/src/component/site/voice/wisp-orb.ts:44"
+  ],
+  [
+   "parseJson packages/tui/src/editor-zed.ts:271",
+   "parseJson services/site/src/component/site/settings.ts:1518",
+   "parseJson services/site/src/component/site/transfer.ts:29",
+   "parseJson services/site/src/lib/legal/cover-pattern.ts:73",
+   "parseMetadata services/update/src/index.ts:576",
+   "readJson services/site/src/component/site/arcade/coin-tuning.ts:136",
+   "readJson services/site/src/component/site/arcade/layers-tuning.ts:105",
+   "readJson services/site/src/component/site/design-mode.tsx:531"
+  ],
+  [
+   "asError packages/plugin-browser/src/proxy.ts:531",
+   "asError packages/plugin-browser/src/stream-mux.ts:1254",
+   "toError packages/core/src/identity/oidc.ts:255",
+   "toError packages/core/src/mcp/errors.ts:7",
+   "toError packages/core/src/plugin/provider/claude-agent/claude/sessions.ts:80",
+   "toError packages/util/src/cross-spawn-spawner.ts:79"
+  ],
+  [
+   "catalogSlug packages/data/app/src/routes/model-catalog.ts:187",
+   "modelSlug packages/data/app/src/routes/index.tsx:1889",
+   "modelSlug packages/data/core/src/domain/home.ts:1435",
+   "providerSlug packages/data/app/src/routes/[lab]/[model].tsx:1500",
+   "slug services/site/src/component/site/on-this-page.tsx:229",
+   "slugify packages/tui/src/component/dialog-worktree-name.tsx:33"
+  ],
+  [
+   "clamp packages/plugin-browser/src/stream-mux.ts:1250",
+   "clamp packages/theme/src/tui/color.ts:9",
+   "clamp packages/ui/src/motion/slider.ts:7",
+   "clamp packages/ui/src/theme/color.ts:9",
+   "clamp packages/ui/src/theme/v2/foreground.ts:9",
+   "clamp packages/ui/src/theme/v2/resolve.ts:38"
+  ],
+  [
+   "clamp packages/tui/src/component/go-upsell-art.ts:76",
+   "clamp packages/tui/src/component/tab-pulse.tsx:32",
+   "clamp services/site/src/component/font-film/motion.ts:3",
+   "clamp services/site/src/component/font/plate.tsx:116",
+   "clamp01 packages/ui/src/data-display/project-avatar/generated.ts:189",
+   "clamp01 packages/ui/src/data-display/project-avatar/procedural-kit.ts:236"
+  ],
+  [
+   "round packages/ui/src/components/spinner-radar.ts:143",
+   "round services/site/script/measure-logos.ts:20",
+   "round services/site/src/component/video-editor/edit.ts:72",
+   "round3 packages/desktop/perf/helpers/frame-log.ts:170",
+   "round3 packages/desktop/perf/helpers/update-timing.ts:407",
+   "roundRadarCoordinate packages/data/app/src/routes/compare-radar.tsx:378"
+  ],
+  [
+   "smooth services/site/src/component/site/arcade/arcade.tsx:120",
+   "smoothstep packages/ui/src/data-display/project-avatar/generated.ts:183",
+   "smoothstep packages/ui/src/data-display/project-avatar/procedural-kit.ts:232",
+   "smoothstep services/site/src/component/site/arcade3d/stage.ts:1205",
+   "smoothstep services/site/src/component/site/voice/dot-scope.ts:52",
+   "ws services/site/src/component/site/voice/wisp-orb.ts:39"
+  ],
+  [
+   "formatTokens packages/data/app/src/component/model-compare-detail.tsx:1188",
+   "formatTokens packages/data/app/src/lib/format.ts:3",
+   "formatTokens packages/data/app/src/routes/[lab]/[model].tsx:1426",
+   "formatTokens packages/data/app/src/routes/[lab]/index.tsx:924",
+   "formatTokens packages/data/app/src/routes/compare/index.tsx:585"
+  ],
+  [
+   "trim packages/data/app/src/lib/format.ts:44",
+   "trimNumber packages/data/app/src/component/model-compare-detail.tsx:1211",
+   "trimNumber packages/data/app/src/routes/[lab]/[model].tsx:1496",
+   "trimNumber packages/data/app/src/routes/[lab]/index.tsx:939",
+   "trimNumber packages/data/app/src/routes/compare/index.tsx:594"
+  ],
+  [
+   "digest packages/cli-rs/script/opentui-native.ts:153",
+   "sha256 packages/core/src/codemode/repl.ts:46",
+   "sha256 packages/core/src/session/asset.ts:1027",
+   "sha256 packages/core/src/util/private-executable.ts:67"
+  ],
+  [
+   "escape services/site/src/lib/sitemap.ts:132",
+   "escape services/site/src/routes/changelog.xml.ts:103",
+   "escape services/site/src/routes/legal/feed.xml.ts:42",
+   "escapeAttribute packages/util/src/qr.ts:321"
+  ],
+  [
+   "escape services/update/src/index.ts:702",
+   "escapeHtml packages/core/src/oauth/page.ts:154",
+   "escapeHtml packages/desktop/perf/pre-release.ts:2050",
+   "escapeXmlAttr packages/core/src/project/icon.ts:926"
+  ],
+  [
+   "formatInteger packages/data/app/src/component/model-compare-detail.tsx:1197",
+   "formatInteger packages/data/app/src/routes/[lab]/[model].tsx:1457",
+   "number services/site/src/component/font/analysis.tsx:34",
+   "tokens packages/ai/script/recording-cost-report.ts:217"
+  ],
+  [
+   "nativeMetadata packages/ai/src/protocols/anthropic-messages.ts:484",
+   "nativeMetadata packages/ai/src/protocols/bedrock-converse.ts:251",
+   "nativeMetadata packages/ai/src/protocols/gemini.ts:261",
+   "nativeMetadata packages/core/src/session/runner/to-llm-message.ts:202"
+  ],
+  [
+   "asRecord packages/core/src/session/project-fallback.ts:107",
+   "record packages/tui/src/mini/stream-v2.subagent.ts:156",
+   "recordValue packages/tui/src/routes/session/index.tsx:4182"
+  ],
+  [
+   "asString packages/ai/script/recording-cost-report.ts:39",
+   "stringValue packages/cli/src/acp/tool.ts:208",
+   "stringValue packages/tui/src/routes/session/index.tsx:4178"
+  ],
+  [
+   "countLines packages/core/src/tool-output.ts:203",
+   "countLines packages/desktop/scripts/guardrails/rust-scan.mjs:442",
+   "lines packages/core/src/codemode/diffs.ts:99"
+  ],
+  [
+   "decode packages/core/src/codemode/bun.ts:316",
+   "decode packages/util/src/bom.ts:44",
+   "kittyReplies packages/cli-rs/parity/pty/run.ts:448"
+  ],
+  [
+   "decodeText packages/core/src/codemode/snapshot-file.ts:159",
+   "decodeUtf8 packages/core/src/plugin/gui.ts:34",
+   "text packages/core/src/codemode/bun.ts:258"
+  ],
+  [
+   "errorMessage packages/core/src/repository-cache.ts:241",
+   "errorMessage packages/sdk/src/internal/environment/promise.ts:36",
+   "message packages/cli-rs/crates/plugin/src/pipe/host.ts:354"
+  ],
+  [
+   "escape packages/core/src/plugin/goal.ts:570",
+   "escapeHtml services/site/script/ai-hero-stills.ts:20",
+   "escapeSystemUpdateText packages/ai/src/protocols/shared.ts:264"
+  ],
+  [
+   "finite packages/desktop/perf/helpers/update-timing.ts:386",
+   "finiteOrNull packages/desktop/perf/pre-release.ts:1189",
+   "num packages/desktop/perf/helpers/frame-log.ts:144"
+  ],
+  [
+   "formAlreadySettled packages/cli/src/run/noninteractive.ts:693",
+   "formAlreadySettled packages/tui/src/mini/runtime.ts:159",
+   "isFormAlreadySettledError packages/client/src/promise/generated/types.ts:3782"
+  ],
+  [
+   "formatDollars packages/data/app/src/share/sections.ts:699",
+   "formatPrice packages/data/app/src/lib/format.ts:15",
+   "formatSessionCost packages/data/app/src/routes/[lab]/[model].tsx:1487"
+  ],
+  [
+   "formatHeroRank packages/data/app/src/routes/[lab]/[model].tsx:1392",
+   "pad services/site/src/component/font-film/film.tsx:257",
+   "pad services/site/src/component/font/plate.tsx:9"
+  ],
+  [
+   "formatMoney packages/data/app/src/component/model-compare-detail.tsx:1205",
+   "formatMoney packages/data/app/src/routes/[lab]/[model].tsx:1471",
+   "formatMoney packages/data/app/src/routes/compare/index.tsx:567"
+  ],
+  [
+   "formatPercent packages/data/app/src/lib/format.ts:11",
+   "formatPercent packages/data/app/src/routes/[lab]/[model].tsx:1467",
+   "formatRatio packages/data/app/src/share/sections.ts:695"
+  ],
+  [
+   "formatRate packages/data/app/src/lib/agent-formats.ts:652",
+   "formatRetentionRate packages/data/app/src/share/sections.ts:608",
+   "formatScore packages/data/app/src/share/sections.ts:703"
+  ],
+  [
+   "hasOwn packages/desktop/plugins/ssh/command.js:55",
+   "hasOwn packages/desktop/plugins/wsl/machine.js:9",
+   "hasOwn packages/desktop/plugins/wsl/model.js:8"
+  ],
+  [
+   "isAstNode packages/codemode/src/codemode/scan.ts:384",
+   "isNode script/oxlint/anti-slop/shared/lexical-type-parameters.ts:5",
+   "isNode script/oxlint/anti-slop/shared/type-alias-resolution.ts:34"
+  ],
+  [
+   "isDate packages/core/src/form.ts:371",
+   "validDate packages/cli-rs/script/gen/time.ts:156",
+   "validDate packages/tui/src/util/form.ts:142"
+  ],
+  [
+   "isEdit packages/ai/src/protocols/meta-images.ts:75",
+   "isEdit packages/ai/src/protocols/openai-images.ts:200",
+   "isEdit packages/ai/src/protocols/xai-images.ts:62"
+  ],
+  [
+   "isMissing packages/core/src/environment/local.ts:221",
+   "isMissing packages/tui/src/plugin/watch.ts:109",
+   "isMissingPath packages/tui/src/util/config-directories.ts:32"
+  ],
+  [
+   "isSpace packages/desktop/plugins/context/json.js:16",
+   "isWs packages/desktop/scripts/web-icons.mjs:51",
+   "isXmlWs packages/desktop/scripts/web-icons.mjs:271"
+  ],
+  [
+   "modelKey packages/data/core/src/domain/home.ts:1444",
+   "sourceKey packages/tui/src/mini/stream-v2.subagent.ts:166",
+   "streamPartKey packages/tui/src/mini/stream-v2.transport.ts:331"
+  ],
+  [
+   "moveToBack packages/desktop/plugins/context/analyze.js:37",
+   "moveToBack packages/desktop/plugins/details/lists.js:35",
+   "moveToBack packages/desktop/plugins/sources/panel.js:40"
+  ],
+  [
+   "normalizeBaseURL packages/ai/src/experimental/realtime.ts:157",
+   "trimBaseUrl packages/ai/src/route/endpoint.ts:68",
+   "trimTrailingSlashes packages/util/src/path.ts:41"
+  ],
+  [
+   "pad services/site/src/component/font-film/film.tsx:257",
+   "pad services/site/src/component/font/display.tsx:9",
+   "pad services/site/src/component/font/plate.tsx:9"
+  ],
+  [
+   "smooth services/site/src/component/font/universe.tsx:30",
+   "smoothstep packages/cli/src/services/update-preflight.tsx:311",
+   "smoothstep packages/tui/src/ui/animation.ts:38"
+  ],
+  [
+   "srgbToLinear packages/theme/src/tui/color.ts:22",
+   "srgbToLinear packages/tui/src/mini/theme.ts:79",
+   "srgbToLinear packages/ui/src/theme/color.ts:56"
+  ],
+  [
+   "str packages/core/src/session/context-usage-classify.ts:14",
+   "text packages/tui/src/mini/tool.ts:155",
+   "text packages/tui/src/util/permission.ts:194"
+  ],
+  [
+   "tool packages/cli-rs/parity/scenarios/E.6b/right-padding.app.ts:9",
+   "tool packages/cli-rs/parity/scenarios/E.7a/tools.app.ts:20",
+   "tool packages/cli-rs/parity/scenarios/E.7b/blocks.app.ts:20"
+  ],
+  [
+   "active packages/cli/src/commands/handlers/auth/form.ts:152",
+   "active packages/tui/src/component/dialog-integration.tsx:1056"
+  ],
+  [
+   "asArray packages/codemode/src/codemode/openapi/spec.ts:20",
+   "list packages/tui/src/mini/tool.ts:258"
+  ],
+  [
+   "asNumber packages/ai/script/recording-cost-report.ts:37",
+   "validNow packages/desktop/plugins/goal/machine.js:73"
+  ],
+  [
+   "ascii packages/ai/src/utils/media-type.ts:1",
+   "ascii packages/core/src/mime.ts:88"
+  ],
+  [
+   "basenameOf packages/ui/src/components/file-icons/choose-icon-name.ts:528",
+   "getFilename packages/util/src/path.ts:1"
+  ],
+  [
+   "bump services/site/src/component/site/voice/dot-scope.ts:56",
+   "bump services/site/src/component/site/voice/wisp-orb.ts:43"
+  ],
+  [
+   "busy packages/ui/src/forms/typeahead/machine.ts:238",
+   "selectTypeaheadPending packages/ui/src/forms/typeahead/machine.ts:143"
+  ],
+  [
+   "capitalize packages/desktop/plugins/btw/panel.js:15",
+   "capitalizeLabel packages/data/app/src/routes/[lab]/[model].tsx:1388"
+  ],
+  [
+   "changed packages/ui/src/hooks/list-machine.ts:353",
+   "unchanged packages/ui/src/hooks/list-machine.ts:357"
+  ],
+  [
+   "clampUsagePercent packages/data/app/src/routes/[lab]/[model].tsx:1362",
+   "clampUsagePercent packages/data/app/src/routes/[lab]/index.tsx:998"
+  ],
+  [
+   "click packages/cli-rs/parity/scenarios/E.10b/queue.sim.ts:10",
+   "click packages/cli-rs/parity/scenarios/E.14/goal.sim.ts:8"
+  ],
+  [
+   "clone packages/tui/src/context/storage.tsx:36",
+   "plainJson packages/core/src/generate.ts:653"
+  ],
+  [
+   "code packages/desktop/scripts/guardrails/external-open.mjs:26",
+   "code packages/desktop/scripts/guardrails/net-trust.mjs:36"
+  ],
+  [
+   "compact packages/cli-rs/crates/plugin/src/pipe/compat/render.ts:919",
+   "defined packages/ai/src/api.ts:415"
+  ],
+  [
+   "comparisonModelRequestKey packages/data/app/src/component/model-compare-detail.tsx:873",
+   "modelKey packages/data/app/src/routes/compare-cards.tsx:184"
+  ],
+  [
+   "decode packages/desktop/plugins/ssh/decode.js:4",
+   "decode packages/desktop/plugins/wsl/decode.js:4"
+  ],
+  [
+   "decode packages/tui/src/component/media/model.ts:229",
+   "decode packages/util/src/media.ts:227"
+  ],
+  [
+   "dirKey packages/desktop/plugins/details/lists.js:66",
+   "parsedKey packages/desktop/plugins/details/lists.js:62"
+  ],
+  [
+   "displayDateTime packages/data/app/src/lib/comparison-pages.ts:280",
+   "displayDateTime packages/data/app/src/routes/compare/index.tsx:598"
+  ],
+  [
+   "displayDateTime packages/data/app/src/routes/model-catalog.ts:476",
+   "released packages/core/src/models-dev.ts:529"
+  ],
+  [
+   "displayVersion packages/cli/src/commands/handlers/plugin/inventory.ts:83",
+   "displayVersion packages/tui/src/feature-plugins/system/plugins.tsx:318"
+  ],
+  [
+   "dollars packages/tui/src/component/model-options.tsx:108",
+   "formatSparklinePoint packages/data/app/src/routes/[lab]/[model].tsx:1422"
+  ],
+  [
+   "ease packages/ui/src/data-display/project-avatar/procedural-kit.ts:226",
+   "smooth services/site/src/lib/legal/pattern.ts:1202"
+  ],
+  [
+   "encode packages/cli-rs/parity/lib/fake-server.ts:154",
+   "frame packages/simulation/src/backend/openai.ts:100"
+  ],
+  [
+   "equalSecret packages/server/src/auth.ts:35",
+   "exact packages/util/src/patch.ts:373"
+  ],
+  [
+   "errorText packages/data/core/src/domain/retention.ts:98",
+   "errorText packages/data/core/src/domain/stat.ts:270"
+  ],
+  [
+   "escNum packages/desktop/perf/pre-release.ts:2054",
+   "speaker packages/ai/src/protocols/deepgram-transcription.ts:115"
+  ],
+  [
+   "essence packages/core/src/mime.ts:34",
+   "mediaEssence packages/codemode/src/codemode/openapi/spec.ts:280"
+  ],
+  [
+   "execution packages/cli-rs/parity/scenarios/E.19a/attention.pty.ts:25",
+   "execution packages/cli-rs/parity/scenarios/E.19a/failed-toast.app.ts:5"
+  ],
+  [
+   "factorAt packages/ai/src/cost.ts:161",
+   "factorAt packages/core/src/models-dev.ts:780"
+  ],
+  [
+   "field packages/tui/src/util/error.ts:89",
+   "stringOption packages/core/src/plugin/provider/cloudflare-workers-ai.ts:68"
+  ],
+  [
+   "field services/site/src/component/site/settings.ts:1625",
+   "own packages/codemode/src/codemode/openapi/spec.ts:26"
+  ],
+  [
+   "fileURLPath packages/tui/src/component/media/model.ts:221",
+   "fileURLPath packages/util/src/media.ts:219"
+  ],
+  [
+   "finished packages/core/src/automation/lifecycle.ts:177",
+   "pastExpiry packages/core/src/automation/lifecycle.ts:180"
+  ],
+  [
+   "finiteNumber packages/tui/src/util/tool-display.ts:8",
+   "numberValue packages/data/app/src/routes/model-catalog.ts:504"
+  ],
+  [
+   "fitOklch packages/theme/src/tui/color.ts:58",
+   "fitOklch packages/ui/src/theme/color.ts:122"
+  ],
+  [
+   "flagValue packages/desktop/perf/helpers/run-script-bench.ts:10",
+   "flagValue packages/desktop/perf/helpers/run-update-restart.ts:40"
+  ],
+  [
+   "formatCatalogDate packages/data/app/src/component/model-compare-detail.tsx:1166",
+   "formatCatalogDate packages/data/app/src/routes/compare/index.tsx:573"
+  ],
+  [
+   "formatCatalogLimit packages/data/app/src/routes/[lab]/[model].tsx:1435",
+   "formatCatalogLimit packages/data/app/src/routes/[lab]/index.tsx:892"
+  ],
+  [
+   "formatChange packages/data/app/src/lib/agent-formats.ts:647",
+   "formatChange packages/data/app/src/routes/[lab]/[model].tsx:1491"
+  ],
+  [
+   "formatGeoShare packages/data/app/src/routes/[lab]/[model].tsx:1197",
+   "formatGeoShare packages/data/app/src/share/sections.ts:647"
+  ],
+  [
+   "formatList packages/data/app/src/routes/[lab]/index.tsx:911",
+   "list packages/tui/src/util/usage-limits.ts:170"
+  ],
+  [
+   "formatMarketMobileDate packages/data/app/src/routes/index.tsx:1529",
+   "formatTopModelsMobileDate packages/data/app/src/share/sections.ts:628"
+  ],
+  [
+   "formatModelPrice packages/data/app/src/routes/[lab]/[model].tsx:1482",
+   "formatModelPrice packages/data/app/src/routes/compare/index.tsx:562"
+  ],
+  [
+   "formatModelUrl packages/data/app/src/component/model-compare-detail.tsx:1134",
+   "formatModelUrl packages/data/app/src/routes/compare/index.tsx:549"
+  ],
+  [
+   "formatSessionCost packages/data/app/src/lib/agent-formats.ts:656",
+   "formatSessionCost packages/data/app/src/share/sections.ts:711"
+  ],
+  [
+   "formatUsagePathNumber packages/data/app/src/routes/[lab]/[model].tsx:1358",
+   "pathNumber packages/data/app/src/routes/[lab]/index.tsx:994"
+  ],
+  [
+   "formatUsers packages/data/app/src/routes/[lab]/[model].tsx:1461",
+   "formatUsers packages/data/app/src/routes/[lab]/index.tsx:933"
+  ],
+  [
+   "geoRowsFromAggregates packages/data/core/src/honeycomb-backfill.ts:534",
+   "rowsFromAggregates packages/data/core/src/domain/geo.ts:299"
+  ],
+  [
+   "host packages/ai/src/providers/google-vertex.ts:85",
+   "vertexEndpoint packages/core/src/plugin/provider/google-vertex.ts:38"
+  ],
+  [
+   "hue packages/theme/src/tui/color.ts:13",
+   "hue packages/ui/src/theme/color.ts:13"
+  ],
+  [
+   "hueDistance packages/theme/src/tui/v1-migrate.ts:343",
+   "hueDistance packages/tui/src/component/terminal-pane.tsx:366"
+  ],
+  [
+   "inOut services/site/src/component/font-film/motion.ts:4",
+   "inOut services/site/src/component/font-share/timeline.ts:56"
+  ],
+  [
+   "intKey packages/core/models/session-history.detailed.tear.ts:64",
+   "toolKey packages/cli/src/acp/translate.ts:515"
+  ],
+  [
+   "isAsciiDigit packages/desktop/scripts/web-icons.mjs:322",
+   "isDigit packages/desktop/scripts/web-minify.mjs:36"
+  ],
+  [
+   "isFreeModel packages/data/app/src/component/model-compare-detail.tsx:1126",
+   "isFreeModel packages/data/app/src/routes/compare/index.tsx:541"
+  ],
+  [
+   "isIdentCode packages/desktop/scripts/guardrails/rust-scan.mjs:461",
+   "isIdentContinue packages/desktop/scripts/web-icons.mjs:59"
+  ],
+  [
+   "isJsonContentType packages/server/src/middleware/etag.ts:25",
+   "isJsonMediaType packages/codemode/src/codemode/openapi/spec.ts:282"
+  ],
+  [
+   "isMarketMobileLabelHidden packages/data/app/src/routes/index.tsx:1525",
+   "isTopModelsMobileAxisHidden packages/data/app/src/routes/index.tsx:931"
+  ],
+  [
+   "isPlainRecord packages/core/src/config/normalize.ts:880",
+   "plain packages/util/src/observability/logging.ts:48"
+  ],
+  [
+   "isPositiveInt packages/desktop/plugins/wsl/runtime.js:561",
+   "isPositiveInt packages/desktop/plugins/wsl/service.js:12"
+  ],
+  [
+   "isSafeSegment packages/core/src/skill/discovery.ts:16",
+   "safeRunID packages/core/src/codemode/snapshot-file.ts:134"
+  ],
+  [
+   "key packages/cli-rs/script/gen/plugin-types-ts.ts:243",
+   "renderKey packages/codemode/src/codemode/tool-schema.ts:10"
+  ],
+  [
+   "larkString packages/ai/src/protocols/openai-freeform.ts:136",
+   "quote packages/ai/script/setup-recording-env.ts:347"
+  ],
+  [
+   "linearToSrgb packages/theme/src/tui/color.ts:17",
+   "linearToSrgb packages/ui/src/theme/color.ts:50"
+  ],
+  [
+   "lines packages/cli-rs/parity/scenarios/E.15a/route.app.ts:7",
+   "lines packages/cli-rs/parity/scenarios/E.15a/viewer.app.ts:7"
+  ],
+  [
+   "list packages/cli-rs/script/gen/config.ts:6",
+   "list packages/cli-rs/script/gen/flags.ts:5"
+  ],
+  [
+   "listed packages/cli-rs/parity/scenarios/M.2/fixture.ts:10",
+   "listed packages/cli-rs/parity/scenarios/M.4/cold-catalog.pty.ts:19"
+  ],
+  [
+   "locationQuery packages/client/src/solid/data.ts:177",
+   "locationQuery packages/tui/src/component/dialog-integration.tsx:1467"
+  ],
+  [
+   "matches services/site/src/i18n/check.ts:142",
+   "matches services/site/src/i18n/content/index.ts:76"
+  ],
+  [
+   "matchesIfNoneMatch packages/cli/src/services/web-ui.ts:154",
+   "matchesIfNoneMatch packages/desktop/scripts/web-serve.ts:62"
+  ],
+  [
+   "maxOffset packages/tui/src/ui/select-controller.ts:43",
+   "subtractTokens packages/ai/src/protocols/shared.ts:181"
+  ],
+  [
+   "mergeInput packages/cli/src/mini.ts:190",
+   "mergeInput packages/cli/src/run/run.ts:148"
+  ],
+  [
+   "messages packages/cli-rs/parity/scenarios/E.12/rail-resize.app.ts:6",
+   "messages packages/cli-rs/parity/scenarios/E.12/tab-strip.app.ts:11"
+  ],
+  [
+   "modelSearchText packages/data/app/src/component/model-compare-detail.tsx:1122",
+   "modelSearchText packages/data/app/src/routes/compare/index.tsx:537"
+  ],
+  [
+   "modelUsageColumnBounds packages/data/app/src/routes/[lab]/[model].tsx:1314",
+   "usageColumnBounds packages/data/app/src/routes/[lab]/index.tsx:958"
+  ],
+  [
+   "modelUsageColumnInnerBounds packages/data/app/src/routes/[lab]/[model].tsx:1319",
+   "usageColumnInnerBounds packages/data/app/src/routes/[lab]/index.tsx:963"
+  ],
+  [
+   "modelUsageLinePath packages/data/app/src/routes/[lab]/[model].tsx:1327",
+   "usageLinePath packages/data/app/src/routes/[lab]/index.tsx:971"
+  ],
+  [
+   "modelUsageLineY packages/data/app/src/routes/[lab]/[model].tsx:1304",
+   "usageLineY packages/data/app/src/routes/[lab]/index.tsx:948"
+  ],
+  [
+   "modelUsagePointX packages/data/app/src/routes/[lab]/[model].tsx:1309",
+   "usagePointX packages/data/app/src/routes/[lab]/index.tsx:953"
+  ],
+  [
+   "next packages/desktop/plugins/goal/machine.js:68",
+   "nextAttempt packages/desktop/plugins/pairing/machine.js:47"
+  ],
+  [
+   "nonEmptyString packages/core/src/session/project-fallback.ts:110",
+   "text packages/tui/src/mini/stream-v2.subagent.ts:160"
+  ],
+  [
+   "normalize packages/ui/src/data-display/project-avatar/generated.ts:193",
+   "normalize packages/ui/src/data-display/project-avatar/procedural-kit.ts:240"
+  ],
+  [
+   "normalize services/site/src/lib/sitemap.ts:124",
+   "trim services/site/src/component/site/search-reveal.ts:88"
+  ],
+  [
+   "normalizePath packages/desktop/scripts/guardrails/arch-check.mjs:190",
+   "normalizeRoot packages/desktop/scripts/guardrails/rust-scan.mjs:26"
+  ],
+  [
+   "nuls packages/core/src/git.ts:1523",
+   "nuls packages/core/src/plugin/vcs/git.ts:191"
+  ],
+  [
+   "number packages/cli-rs/crates/plugin/src/pipe/compat/render.ts:893",
+   "offset packages/cli-rs/crates/plugin/src/pipe/compat/render.ts:889"
+  ],
+  [
+   "oklchToHex packages/theme/src/tui/color.ts:72",
+   "oklchToHex packages/ui/src/theme/color.ts:170"
+  ],
+  [
+   "oklchToRgb packages/theme/src/tui/color.ts:42",
+   "oklchToRgb packages/ui/src/theme/color.ts:87"
+  ],
+  [
+   "pack packages/cli-rs/parity/oracle/U.1-themes.ts:19",
+   "pack packages/cli-rs/parity/oracle/U.4a-syntax.ts:17"
+  ],
+  [
+   "pathFlavor packages/tui/src/component/media/model.ts:171",
+   "pathFlavor packages/util/src/media.ts:161"
+  ],
+  [
+   "pick packages/desktop/perf/busy-fixture.ts:202",
+   "pick packages/ui/src/data-display/project-avatar/procedural-kit.ts:129"
+  ],
+  [
+   "prefersMarkdown packages/data/app/src/lib/language.ts:20",
+   "prefersMarkdown services/site/src/lib/content-negotiation.ts:2"
+  ],
+  [
+   "promptID packages/cli-rs/parity/scenarios/C.10/fixture.ts:28",
+   "promptID packages/cli-rs/parity/scenarios/M.1/fixture.ts:69"
+  ],
+  [
+   "px packages/ui/src/components/image-flight.ts:159",
+   "px packages/ui/src/components/image-zoom.ts:118"
+  ],
+  [
+   "range services/site/src/component/site/arcade/layers-tuning.ts:14",
+   "range services/site/src/component/site/arcade3d/tuning.ts:13"
+  ],
+  [
+   "readSystemStatus packages/data/app/src/routes/stats-shell.tsx:336",
+   "readSystemStatus services/site/src/component/legal.tsx:57"
+  ],
+  [
+   "rgbToOklch packages/theme/src/tui/color.ts:27",
+   "rgbToOklch packages/ui/src/theme/color.ts:62"
+  ],
+  [
+   "running packages/cli-rs/parity/oracle/U.5-tool-info.ts:28",
+   "running packages/cli-rs/parity/scenarios/E.7b/inline.app.ts:14"
+  ],
+  [
+   "same services/site/src/component/site/history.ts:182",
+   "same services/site/src/component/site/settings.ts:1634"
+  ],
+  [
+   "sanitize packages/core/src/plugin/command.ts:117",
+   "scrubToolCallID packages/ai/src/protocols/anthropic-messages.ts:529"
+  ],
+  [
+   "slash packages/core/src/file-access.ts:148",
+   "slashes services/site/script/i18n-plugin.ts:24"
+  ],
+  [
+   "start packages/nav-menus/src/index.ts:69",
+   "start services/site/src/component/site/fan-motion.ts:8"
+  ],
+  [
+   "startsWith packages/ai/src/utils/media-type.ts:3",
+   "startsWith packages/core/src/mime.ts:92"
+  ],
+  [
+   "storagePath packages/core/src/database/path.ts:6",
+   "toPosix packages/ai/script/promise-surface.ts:87"
+  ],
+  [
+   "stripComment packages/merman/src/gantt/parser.ts:154",
+   "stripTimelineComment packages/merman/src/timeline/parser.ts:112"
+  ],
+  [
+   "stripTags services/site/src/component/site/search-index.ts:437",
+   "stripTags services/site/src/routes/index.tsx:959"
+  ],
+  [
+   "stripWeak packages/cli/src/services/web-ui.ts:150",
+   "stripWeak packages/desktop/scripts/web-serve.ts:58"
+  ],
+  [
+   "stripWeak packages/server/src/handlers/fs.ts:190",
+   "stripWeak packages/server/src/middleware/etag.ts:32"
+  ],
+  [
+   "svgUri packages/data/app/src/og/card.ts:367",
+   "svgUri services/site/script/og.ts:504"
+  ],
+  [
+   "themeToCss packages/ui/src/theme/resolve.ts:557",
+   "themeV2ToCss packages/ui/src/theme/v2/resolve.ts:407"
+  ],
+  [
+   "trim packages/desktop/plugins/ssh/command.js:375",
+   "trim packages/desktop/plugins/wsl/runtime.js:657"
+  ],
+  [
+   "truncate packages/cli/src/commands/handlers/stats.ts:288",
+   "truncate packages/tui/src/util/locale.ts:31"
+  ],
+  [
+   "unique packages/data/core/src/domain/stat.ts:262",
+   "unique services/site/src/lib/changelog-notes.ts:560"
+  ],
+  [
+   "uniqueModels packages/data/app/src/lib/comparison-pages.ts:268",
+   "uniqueModels packages/data/app/src/routes/compare/index.tsx:513"
+  ],
+  [
+   "word packages/tui/src/component/media/model.ts:200",
+   "word packages/util/src/media.ts:192"
+  ]
+ ],
+ "drifted": [
+  [
+   "truncate packages/cli/src/commands/handlers/stats.ts:288",
+   "truncate packages/core/src/plugin/goal.ts:565",
+   "truncate packages/core/src/session/subagent-completion.ts:45",
+   "truncate packages/script/src/highlights.ts:54",
+   "truncate packages/tui/src/routes/session/form.tsx:42"
+  ],
+  [
+   "escape packages/cli-rs/script/gen/accents.ts:11",
+   "escapeAttribute packages/util/src/qr.ts:321",
+   "escapeHtml packages/core/src/oauth/page.ts:154",
+   "escapeSystemUpdateText packages/ai/src/protocols/shared.ts:264"
+  ],
+  [
+   "matches packages/tui/src/plugin/context.tsx:666",
+   "matches packages/ui/src/forms/typeahead/typeahead.lab.tsx:13",
+   "matches services/site/src/i18n/check.ts:142",
+   "matches services/site/src/static/routes.ts:36"
+  ],
+  [
+   "asString packages/ai/script/recording-cost-report.ts:39",
+   "stringValue packages/data/app/src/routes/model-catalog.ts:500",
+   "stringValue packages/data/core/src/domain/home.ts:458"
+  ],
+  [
+   "clean packages/cli-rs/script/notices.ts:149",
+   "clean packages/core/src/session/subagent-completion.ts:42",
+   "clean services/site/script/legal-history.ts:205"
+  ],
+  [
+   "formatCatalogUnitPrice packages/data/app/src/component/model-compare-detail.tsx:1149",
+   "formatCatalogUnitPrice packages/data/app/src/routes/[lab]/[model].tsx:1477",
+   "formatCatalogUnitPrice packages/data/app/src/routes/compare/index.tsx:557"
+  ],
+  [
+   "matchesIfNoneMatch packages/cli/src/services/web-ui.ts:154",
+   "matchesIfNoneMatch packages/server/src/handlers/media.ts:40",
+   "matchesIfNoneMatch packages/server/src/middleware/etag.ts:37"
+  ],
+  [
+   "median packages/cli-rs/script/perf.ts:208",
+   "median packages/core/src/session/stats.ts:461",
+   "median packages/desktop/perf/linux-launch.ts:90"
+  ],
+  [
+   "plain packages/script/src/highlights.ts:46",
+   "plain services/site/src/lib/changelog-notes.ts:440",
+   "plain services/site/src/routes/changelog.xml.ts:96"
+  ],
+  [
+   "basenameOf packages/cli-rs/crates/plugin/src/pipe/compat/core.ts:165",
+   "basenameOf packages/ui/src/components/file-icons/choose-icon-name.ts:528"
+  ],
+  [
+   "capitalizeLabel packages/data/app/src/routes/[lab]/[model].tsx:1388",
+   "modality packages/tui/src/component/model-options.tsx:112"
+  ],
+  [
+   "cellWidth packages/latex/src/layout.ts:703",
+   "cellWidth services/site/src/component/site/hero-title.ts:21"
+  ],
+  [
+   "contains packages/tui/src/component/dialog-workspaces.tsx:409",
+   "contains packages/tui/src/plugin/structure.ts:53"
+  ],
+  [
+   "countLines packages/desktop/plugins/context/raw_modal_views.js:213",
+   "lines packages/core/src/codemode/diffs.ts:99"
+  ],
+  [
+   "decode packages/server/src/location.ts:88",
+   "decode packages/tui/src/component/media/model.ts:229"
+  ],
+  [
+   "defined packages/ai/script/catalog.ts:265",
+   "defined packages/ai/src/api.ts:415"
+  ],
+  [
+   "dict packages/tui/src/mini/tool.ts:143",
+   "dict packages/tui/src/util/permission.ts:189"
+  ],
+  [
+   "displayDateTime packages/data/app/src/lib/comparison-pages.ts:280",
+   "released packages/core/src/models-dev.ts:529"
+  ],
+  [
+   "fingerprint packages/core/src/plugin/provider/gateway.ts:29",
+   "fingerprint packages/core/src/shared-cache.ts:42"
+  ],
+  [
+   "formatCatalogDate packages/data/app/src/routes/[lab]/index.tsx:896",
+   "formatCatalogMonth packages/data/app/src/routes/[lab]/[model].tsx:1439"
+  ],
+  [
+   "formatCatalogLabName packages/data/app/src/routes/model-catalog.ts:169",
+   "formatProvider packages/data/core/src/domain/home.ts:1397"
+  ],
+  [
+   "formatCatalogLimit packages/data/app/src/component/model-compare-detail.tsx:1145",
+   "formatLimit packages/data/app/src/lib/agent-formats.ts:660"
+  ],
+  [
+   "formatGeoTokens packages/data/app/src/routes/[lab]/[model].tsx:1193",
+   "formatGeoTokens packages/data/app/src/share/sections.ts:643"
+  ],
+  [
+   "formatModelPrice packages/data/app/src/component/model-compare-detail.tsx:1154",
+   "formatModelPrice packages/data/app/src/routes/[lab]/[model].tsx:1482"
+  ],
+  [
+   "formatPercent packages/data/app/src/component/model-compare-detail.tsx:1201",
+   "formatPercent packages/data/app/src/routes/[lab]/index.tsx:916"
+  ],
+  [
+   "formatUsers packages/data/app/src/routes/[lab]/[model].tsx:1461",
+   "formatUsers packages/data/app/src/share/sections.ts:602"
+  ],
+  [
+   "hasOwn packages/desktop/plugins/ssh/app.js:17",
+   "hasOwn packages/desktop/plugins/ssh/command.js:55"
+  ],
+  [
+   "hueDistance packages/theme/src/tui/v1-migrate.ts:343",
+   "hueDistance packages/ui/src/theme/color.ts:182"
+  ],
+  [
+   "isJsonContentType packages/desktop/apps/web/boot.js:636",
+   "isJsonMediaType packages/codemode/src/codemode/openapi/spec.ts:282"
+  ],
+  [
+   "isMissing packages/core/src/environment/local.ts:221",
+   "isMissing packages/core/src/util/private-executable.ts:91"
+  ],
+  [
+   "isSpace packages/desktop/plugins/context/json.js:16",
+   "isSpace packages/desktop/plugins/ssh/command.js:59"
+  ],
+  [
+   "json packages/desktop/perf/mock-server.ts:327",
+   "json services/update/src/index.ts:698"
+  ],
+  [
+   "kind packages/core/src/plugin/vcs/git.ts:183",
+   "kind packages/core/src/plugin/vcs/hg.ts:163"
+  ],
+  [
+   "legalText services/site/src/component/site/legal.tsx:437",
+   "legalText services/site/src/lib/legal.ts:149"
+  ],
+  [
+   "lists packages/cli-rs/parity/scenarios/M.3/prequeued.pty.ts:16",
+   "lists packages/cli-rs/parity/scenarios/M.3/reconnect.pty.ts:7"
+  ],
+  [
+   "markdownBody packages/tui/src/mini/entry.body.ts:41",
+   "markdownBody packages/tui/src/mini/tool.ts:1260"
+  ],
+  [
+   "mentions packages/tui/src/component/media/model.ts:186",
+   "mentions packages/util/src/media.ts:177"
+  ],
+  [
+   "modality packages/core/src/models-dev.ts:793",
+   "modality packages/tui/src/component/model-options.tsx:112"
+  ],
+  [
+   "modelCost packages/data/app/src/routes/compare-radar.tsx:313",
+   "modelCost packages/data/app/src/routes/compare/index.tsx:533"
+  ],
+  [
+   "nonEmptyString packages/codemode/src/codemode/openapi/spec.ts:22",
+   "nonEmptyString packages/core/src/session/project-fallback.ts:110"
+  ],
+  [
+   "norm packages/core/src/session/context-usage-classify.ts:13",
+   "norm packages/desktop/scripts/guardrails/engine-revision.mjs:46"
+  ],
+  [
+   "normalize packages/util/src/patch.ts:377",
+   "trim services/site/src/component/site/search-reveal.ts:88"
+  ],
+  [
+   "normalizeSequenceMinParticipantGap packages/merman/src/sequence/options.ts:6",
+   "normalizeStateMinStateGap packages/merman/src/state/options.ts:8"
+  ],
+  [
+   "own packages/codemode/src/codemode/openapi/spec.ts:26",
+   "stringOption packages/core/src/plugin/provider/cloudflare-workers-ai.ts:68"
+  ],
+  [
+   "parse packages/core/src/pdf.ts:145",
+   "parse packages/server/src/range.ts:4"
+  ],
+  [
+   "pathFlavor packages/tui/src/component/media/model.ts:171",
+   "serverPathFlavor packages/tui/src/prompt/reference-completion.ts:19"
+  ],
+  [
+   "prefersMarkdown packages/data/app/src/lib/language.ts:20",
+   "prefersMarkdown services/site/src/middleware.ts:178"
+  ],
+  [
+   "providerSlug packages/data/app/src/routes/[lab]/[model].tsx:1500",
+   "providerSlug packages/data/core/src/domain/home.ts:1455"
+  ],
+  [
+   "providerSlug packages/data/app/src/routes/[lab]/[model].tsx:1500",
+   "slugify packages/core/src/plugin/provider/opencode-artifacts.ts:183"
+  ],
+  [
+   "requestPathname packages/server/src/middleware/etag.ts:20",
+   "requestPathname packages/server/src/request-site.ts:26"
+  ],
+  [
+   "round services/site/src/component/video-editor/editor.tsx:1639",
+   "roundRadarCoordinate packages/data/app/src/routes/compare-radar.tsx:378"
+  ],
+  [
+   "route packages/data/app/src/lib/locale.ts:133",
+   "route services/site/src/lib/language.ts:65"
+  ],
+  [
+   "stem packages/codemode/src/codemode/tool-runtime.ts:257",
+   "stem packages/core/src/tool/plugin/read.ts:346"
+  ],
+  [
+   "stripComment packages/merman/src/gantt/parser.ts:154",
+   "stripComment packages/merman/src/gitgraph/parser.ts:204"
+  ],
+  [
+   "stripWeak packages/cli/src/services/web-ui.ts:150",
+   "stripWeak packages/server/src/handlers/fs.ts:190"
+  ],
+  [
+   "textBody packages/tui/src/mini/entry.body.ts:18",
+   "textBody packages/tui/src/mini/tool.ts:1249"
+  ],
+  [
+   "toBytes packages/core/src/codemode/bun.ts:308",
+   "toBytes packages/core/src/machine/worker-client.ts:142"
+  ],
+  [
+   "trim packages/desktop/plugins/ssh/command.js:375",
+   "trim services/site/src/component/site/search-reveal.ts:88"
+  ],
+  [
+   "truncateMiddle packages/tui/src/util/locale.ts:69",
+   "truncateMiddle packages/util/src/path.ts:25"
+  ],
+  [
+   "truncateReason packages/core/src/machine/mux.ts:252",
+   "truncateReason packages/server/src/middleware/schema-error.ts:10"
+  ],
+  [
+   "union packages/cli-rs/script/gen/plugin-types-ts.ts:252",
+   "union packages/cli-rs/script/rust/example.ts:109"
+  ],
+  [
+   "unknownKeys packages/tui/src/config/keybind.ts:364",
+   "unknownKeys packages/tui/src/config/v1/keybind.ts:455"
+  ],
+  [
+   "validPort packages/desktop/plugins/ssh/command.js:63",
+   "validPort packages/desktop/plugins/wsl/runtime.js:555"
+  ],
+  [
+   "validURL packages/core/src/push/list.ts:83",
+   "validURL packages/tui/src/util/form.ts:133"
+  ],
+  [
+   "validVersion packages/desktop/plugins/wsl/runtime.js:184",
+   "validVersion services/update/src/index.ts:686"
+  ]
+ ]
+}

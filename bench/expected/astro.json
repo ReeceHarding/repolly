@@ -1,0 +1,152 @@
+{
+ "flocks": [
+  [
+   "slotName packages/integrations/mdx/src/server.ts:6",
+   "slotName packages/renderers/preact/src/server.ts:11",
+   "slotName packages/renderers/react/src/server-v17.ts:6",
+   "slotName packages/renderers/react/src/server.ts:9",
+   "slotName packages/renderers/solid-js/src/slot-name.ts:2"
+  ],
+  [
+   "appendForwardSlash packages/astro/src/assets/endpoint/node.ts:79",
+   "appendForwardSlash packages/integrations/mdx/src/utils.ts:28",
+   "appendForwardSlash packages/integrations/partytown/src/index.ts:17",
+   "appendForwardSlash packages/internal-helpers/src/path.ts:10"
+  ],
+  [
+   "prependForwardSlash packages/integrations/markdoc/src/utils.ts:50",
+   "prependForwardSlash packages/integrations/node/src/serve-static.ts:237",
+   "prependForwardSlash packages/internal-helpers/src/path.ts:14",
+   "prependForwardSlash packages/underscore-redirects/src/astro.ts:226"
+  ],
+  [
+   "escapeRegExp packages/astro/src/vite-plugin-routes/index.ts:35",
+   "escapeRegExp packages/astro/src/vite-plugin-scripts/page-ssr.ts:10",
+   "escapeRegex packages/integrations/netlify/src/index.ts:43"
+  ],
+  [
+   "escapeSlotName packages/integrations/svelte/src/escape.ts:4",
+   "escapeSlotName packages/renderers/solid-js/src/server.ts:15",
+   "escapeSlotName packages/renderers/svelte/src/escape.ts:4"
+  ],
+  [
+   "needsHydration packages/renderers/react/src/server.ts:102",
+   "needsHydration packages/renderers/svelte/src/server.ts:18",
+   "shouldHydrate packages/renderers/preact/src/server.ts:99"
+  ],
+  [
+   "removeLeadingForwardSlash packages/integrations/netlify/src/image-service.ts:20",
+   "removeLeadingForwardSlash packages/integrations/vercel/src/image/build-service.ts:176",
+   "removeLeadingForwardSlash packages/internal-helpers/src/path.ts:49"
+  ],
+  [
+   "encodeActionPathKey packages/astro/src/actions/runtime/client.ts:245",
+   "encodeModuleId packages/vite-plugin-astro/src/vite-plugin-component-assets/index.ts:503"
+  ],
+  [
+   "escapeAttribute packages/markdown/remark/src/rehype-prism.ts:21",
+   "escapeAttribute packages/markdown/satteri/src/satteri-processor.ts:418"
+  ],
+  [
+   "findMatchingImport packages/markdown/remark/src/mdx/rehype-analyze-astro-metadata.ts:237",
+   "findMatchingImport packages/markdown/satteri/src/mdx/hast-astro-metadata.ts:60"
+  ],
+  [
+   "fromRendererPackage packages/integrations/preact/src/container-renderer.ts:8",
+   "fromRendererPackage packages/integrations/preact/src/index.ts:11"
+  ],
+  [
+   "fromRendererPackage packages/integrations/react/src/container-renderer.ts:8",
+   "fromRendererPackage packages/integrations/react/src/index.ts:7"
+  ],
+  [
+   "fromRendererPackage packages/integrations/solid/src/container-renderer.ts:5",
+   "fromRendererPackage packages/integrations/solid/src/index.ts:10"
+  ],
+  [
+   "fromRendererPackage packages/integrations/svelte/src/container-renderer.ts:5",
+   "fromRendererPackage packages/integrations/svelte/src/index.ts:8"
+  ],
+  [
+   "fromRendererPackage packages/integrations/vue/src/container-renderer.ts:5",
+   "fromRendererPackage packages/integrations/vue/src/index.ts:11"
+  ],
+  [
+   "getComponentFromVirtualModuleCssName packages/astro/src/vite-plugin-css/index.ts:56",
+   "getComponentFromVirtualModulePageName packages/astro/src/vite-plugin-pages/page.ts:71"
+  ],
+  [
+   "getFirstForwardedValue packages/astro/src/core/app/validate-headers.ts:8",
+   "getFirstForwardedValue packages/internal-helpers/src/request.ts:6"
+  ],
+  [
+   "getPropagationHint packages/runtime/src/internal/server/render/astro/factory.ts:21",
+   "getPropagationHint packages/runtime/src/internal/server/render/head-propagation/runtime.ts:15"
+  ],
+  [
+   "getRedirectStatus packages/integrations/vercel/src/lib/redirects.ts:109",
+   "getRedirectStatus packages/underscore-redirects/src/astro.ts:12"
+  ],
+  [
+   "getResolvedHostForHttpServer packages/astro/src/core/preview/util.ts:1",
+   "getResolvedHostForHttpServer packages/integrations/node/src/log-listening-on.ts:34"
+  ],
+  [
+   "incrementId packages/renderers/preact/src/context.ts:30",
+   "incrementId packages/renderers/solid-js/src/context.ts:32"
+  ],
+  [
+   "isComponent packages/markdown/remark/src/mdx/rehype-analyze-astro-metadata.ts:186",
+   "isComponent packages/markdown/satteri/src/mdx/jsx-utils.ts:12"
+  ],
+  [
+   "isFormRequest packages/integrations/react/src/actions.ts:68",
+   "isFormRequest packages/renderers/react/src/server.ts:281"
+  ],
+  [
+   "isPropagatedAssetsModule packages/astro/src/content/runtime.ts:878",
+   "isPropagatedAssetsModule packages/integrations/markdoc/components/TreeNode.ts:182"
+  ],
+  [
+   "isUnifiedProcessor packages/integrations/mdx/src/processor-guards.ts:8",
+   "isUnifiedProcessor packages/markdown/remark/src/processor.ts:85"
+  ],
+  [
+   "isValidURL packages/astro-rss/src/util.ts:26",
+   "isValidUrl packages/integrations/markdoc/src/utils.ts:54"
+  ],
+  [
+   "joinSegments packages/astro/src/core/routing/create-manifest.ts:1014",
+   "joinSegments packages/astro/src/core/routing/parse-route.ts:99"
+  ],
+  [
+   "resolveCommand packages/create-astro/src/shell.ts:31",
+   "resolveCommand packages/upgrade/src/shell.ts:31"
+  ]
+ ],
+ "drifted": [
+  [
+   "fromRendererPackage packages/integrations/preact/src/container-renderer.ts:8",
+   "fromRendererPackage packages/integrations/react/src/container-renderer.ts:8",
+   "fromRendererPackage packages/integrations/solid/src/container-renderer.ts:5",
+   "fromRendererPackage packages/integrations/svelte/src/container-renderer.ts:5",
+   "fromRendererPackage packages/integrations/vue/src/container-renderer.ts:5"
+  ],
+  [
+   "getParts packages/astro/src/core/routing/create-manifest.ts:53",
+   "getParts packages/astro/src/core/routing/parts.ts:8"
+  ],
+  [
+   "isPlainObject packages/astro/src/assets/utils/deterministic-string.ts:12",
+   "isPlainObject packages/astro/src/core/middleware/index.ts:197"
+  ],
+  [
+   "isRenderInstruction packages/runtime/src/internal/server/render/instruction.ts:64",
+   "isVNode packages/runtime/src/jsx-runtime/index.ts:15"
+  ],
+  [
+   "resolveDirAsUrl packages/astro/src/core/config/schemas/relative.ts:9",
+   "resolveDirAsUrl packages/vite-plugin-astro/src/plugin.ts:215"
+  ]
+ ]
+}

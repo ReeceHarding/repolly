@@ -1,0 +1,229 @@
+{
+ "flocks": [
+  [
+   "isEntryObject packages/payload/src/uploads/fileVersioning/storedFiles.ts:287",
+   "isJsonObject packages/payload/src/duplicateDocument/removeUnreadableFields.ts:129",
+   "isObject packages/payload/src/utilities/isValidationErrorPathLocalized.ts:212",
+   "isObject packages/ui/src/elements/PublishButton/validateAllLocales.ts:333",
+   "isPlainObject packages/payload/src/uploads/registerUploadVariants.ts:251",
+   "isPlainObject packages/plugin-import-export/src/utilities/isPlainObject.ts:1",
+   "isRecord packages/db-mongodb/src/predefinedMigrations/migrateSizesToVariants.ts:193",
+   "isRecord packages/payload/src/uploads/sanitizeUploadData.ts:23",
+   "isRecord packages/plugin-ecommerce/src/endpoints/confirmOrder.ts:592",
+   "isRecord packages/plugin-ecommerce/src/payments/adapters/stripe/confirmOrder.ts:202",
+   "isRecord packages/plugin-ecommerce/src/payments/adapters/stripe/validateSettlement.ts:206",
+   "isRecord tools/releaser/src/lib/sbom/validateSbom.ts:179",
+   "isRecord tools/upgrade/toolchain.ts:286",
+   "isSelectRecord packages/plugin-cloud-storage/src/utilities/getStorageLocationSelect.ts:67",
+   "isSelectTree packages/graphql/src/utilities/select.ts:191"
+  ],
+  [
+   "escapeRegExp packages/create-payload-app/src/lib/configure-pnpm-builds.ts:106",
+   "escapeRegExp packages/payload/src/utilities/escapeRegExp.ts:6",
+   "escapeRegex packages/plugin-import-export/src/utilities/buildDisabledFieldRegex.ts:44",
+   "escapeRegex packages/plugin-import-export/src/utilities/fieldToRegex.ts:39"
+  ],
+  [
+   "toKebabCase packages/payload/src/utilities/toKebabCase.ts:1",
+   "toKebabCase templates/ecommerce/src/utilities/toKebabCase.ts:1",
+   "toKebabCase templates/website/src/utilities/toKebabCase.ts:1",
+   "toKebabCase templates/with-vercel-website/src/utilities/toKebabCase.ts:1"
+  ],
+  [
+   "authenticated templates/website/src/access/authenticated.ts:7",
+   "authenticated templates/with-vercel-website/src/access/authenticated.ts:7",
+   "defaultAccess packages/plugin-mcp/src/defaultAccess.ts:3"
+  ],
+  [
+   "failure packages/create-payload-app/src/lib/tanstack/transform-root-route.ts:136",
+   "failure packages/create-payload-app/src/lib/tanstack/transform-router.ts:194",
+   "failure packages/create-payload-app/src/lib/tanstack/transform-vite-config.ts:281"
+  ],
+  [
+   "isFunc packages/payload/src/uploads/fetchAPI-multipart/utilities.ts:37",
+   "isReactComponentOrFunction packages/payload/src/utilities/isReactComponent.ts:17",
+   "isStripeRESTAccess packages/plugin-stripe/src/utilities/sanitizeStripeRESTConfig.ts:42"
+  ],
+  [
+   "isObject packages/payload/src/utilities/telemetry/featureInfo/getFeatureInfo.ts:388",
+   "isRecord packages/codemod/src/transforms/migrate-build-script/index.ts:29",
+   "isRecord tools/releaser/src/utils/publishGitHubRelease.ts:141"
+  ],
+  [
+   "isPolymorphicRelValue packages/plugin-import-export/src/utilities/polymorphicRel.ts:6",
+   "isValidRelationObject packages/db-mongodb/src/utilities/transform.ts:27",
+   "valueIsValueWithRelation packages/payload/src/fields/config/types.ts:1318"
+  ],
+  [
+   "populatePublishedAt templates/ecommerce/src/hooks/populatePublishedAt.ts:3",
+   "populatePublishedAt templates/website/src/hooks/populatePublishedAt.ts:3",
+   "populatePublishedAt templates/with-vercel-website/src/hooks/populatePublishedAt.ts:3"
+  ],
+  [
+   "themeIsValid templates/ecommerce/src/providers/Theme/types.ts:8",
+   "themeIsValid templates/website/src/providers/Theme/types.ts:8",
+   "themeIsValid templates/with-vercel-website/src/providers/Theme/types.ts:8"
+  ],
+  [
+   "adminOnly templates/ecommerce/src/access/adminOnly.ts:5",
+   "adminOnlyFieldAccess templates/ecommerce/src/access/adminOnlyFieldAccess.ts:5"
+  ],
+  [
+   "asRecord tools/upgrade/index.ts:968",
+   "getObjectValue packages/ui/src/views/Dashboard/Default/ModularDashboard/utils/localeUtils.ts:11"
+  ],
+  [
+   "authenticatedOrPublished templates/website/src/access/authenticatedOrPublished.ts:3",
+   "authenticatedOrPublished templates/with-vercel-website/src/access/authenticatedOrPublished.ts:3"
+  ],
+  [
+   "capitaliseFirstLetter templates/ecommerce/src/utilities/capitaliseFirstLetter.ts:1",
+   "capitalizeFirstLetter packages/payload/src/utilities/formatLabels.ts:4"
+  ],
+  [
+   "colorize packages/payload/src/utilities/miniChalk.ts:15",
+   "colorize packages/plugin-multi-tenant/src/utilities/miniChalk.ts:15"
+  ],
+  [
+   "convertFromBaseValue packages/plugin-ecommerce/src/react/provider/utilities.ts:6",
+   "convertFromBaseValue packages/plugin-ecommerce/src/ui/utilities.ts:30"
+  ],
+  [
+   "deepMerge templates/website/src/utilities/deepMerge.ts:18",
+   "deepMerge templates/with-vercel-website/src/utilities/deepMerge.ts:18"
+  ],
+  [
+   "deepMergeSimple packages/translations/src/utilities/deepMergeSimple.ts:11",
+   "deepMergeSimple packages/ui/src/utilities/deepMerge.ts:13"
+  ],
+  [
+   "email packages/db-mongodb/src/models/buildSchema.ts:468",
+   "slug packages/db-mongodb/src/models/buildSchema.ts:897"
+  ],
+  [
+   "formatAuthors templates/website/src/utilities/formatAuthors.ts:13",
+   "formatAuthors templates/with-vercel-website/src/utilities/formatAuthors.ts:13"
+  ],
+  [
+   "formatDateTime templates/website/src/utilities/formatDateTime.ts:1",
+   "formatDateTime templates/with-vercel-website/src/utilities/formatDateTime.ts:1"
+  ],
+  [
+   "formatOptions packages/ui/src/elements/WhereBuilder/Condition/Select/formatOptions.ts:6",
+   "formatOptions packages/ui/src/fields/Select/index.tsx:17"
+  ],
+  [
+   "generateTitle templates/website/src/plugins/index.ts:15",
+   "generateTitle templates/with-vercel-website/src/plugins/index.ts:15"
+  ],
+  [
+   "generateURL packages/codemod/src/transforms/remove-seo-generate-url/aliased.input.ts:4",
+   "generateURL packages/codemod/src/transforms/remove-seo-generate-url/aliased.output.ts:4"
+  ],
+  [
+   "getRelationshipID packages/plugin-ecommerce/src/endpoints/confirmOrder.ts:570",
+   "getRelationshipID packages/plugin-ecommerce/src/payments/adapters/stripe/validateSettlement.ts:35"
+  ],
+  [
+   "internalDocToHref packages/codemod/src/transforms/remove-lexical-internal-doc-to-href/aliased.input.ts:4",
+   "internalDocToHref packages/codemod/src/transforms/remove-lexical-internal-doc-to-href/aliased.output.ts:4"
+  ],
+  [
+   "isNestedRelationshipQuery packages/payload/src/database/isNestedRelationshipQuery.ts:14",
+   "isPlainObject packages/payload/src/database/cloneWhere.ts:32"
+  ],
+  [
+   "isObject templates/website/src/utilities/deepMerge.ts:9",
+   "isObject templates/with-vercel-website/src/utilities/deepMerge.ts:9"
+  ],
+  [
+   "isRecord packages/plugin-import-export/src/components/RelationshipCell/getRelationshipGroups.ts:155",
+   "isRecord packages/ui/src/forms/fieldSchemasToFormState/serverFunctions/mergeAllowedFieldOverrides.ts:50"
+  ],
+  [
+   "isReplacementHandler packages/drizzle/src/queries/buildOperatorConstraint.ts:32",
+   "isReplacementHandler packages/drizzle/src/queries/validateOperatorHandlers.ts:5"
+  ],
+  [
+   "isVersionedConfigTypeName packages/codemod/src/transforms/migrate-versions-default/index.ts:12",
+   "isVersionedConfigTypeName packages/codemod/src/transforms/remove-versions-true/index.ts:12"
+  ],
+  [
+   "removeUndefined packages/payload/src/utilities/removeUndefined.ts:1",
+   "removeUndefined packages/ui/src/utilities/removeUndefined.ts:1"
+  ],
+  [
+   "revalidateDelete templates/website/src/collections/Pages/hooks/revalidatePage.ts:35",
+   "revalidateDelete templates/with-vercel-website/src/collections/Pages/hooks/revalidatePage.ts:35"
+  ],
+  [
+   "revalidateFooter templates/website/src/Footer/hooks/revalidateFooter.ts:5",
+   "revalidateFooter templates/with-vercel-website/src/Footer/hooks/revalidateFooter.ts:5"
+  ],
+  [
+   "revalidatePage templates/website/src/collections/Pages/hooks/revalidatePage.ts:7",
+   "revalidatePage templates/with-vercel-website/src/collections/Pages/hooks/revalidatePage.ts:7"
+  ],
+  [
+   "revalidatePost templates/website/src/collections/Posts/hooks/revalidatePost.ts:7",
+   "revalidatePost templates/with-vercel-website/src/collections/Posts/hooks/revalidatePost.ts:7"
+  ],
+  [
+   "setsAreEqual packages/payload/src/utilities/setsAreEqual.ts:1",
+   "setsAreEqual packages/ui/src/utilities/setsAreEqual.ts:4"
+  ]
+ ],
+ "drifted": [
+  [
+   "isObject templates/ecommerce/src/utilities/deepMerge.ts:8",
+   "isObject templates/website/src/utilities/deepMerge.ts:9",
+   "isRecord packages/codemod/src/transforms/migrate-build-script/index.ts:29",
+   "isRecord packages/db-mongodb/src/predefinedMigrations/migrateSizesToVariants.ts:193"
+  ],
+  [
+   "isPlainObject packages/payload/src/database/cloneWhere.ts:32",
+   "isPlainObject packages/payload/src/utilities/isPlainObject.ts:3",
+   "isRecord packages/db-mongodb/src/predefinedMigrations/migrateSizesToVariants.ts:193"
+  ],
+  [
+   "adminOnly templates/ecommerce/src/access/adminOnly.ts:5",
+   "customerOnlyFieldAccess templates/ecommerce/src/access/customerOnlyFieldAccess.ts:5"
+  ],
+  [
+   "asRecord tools/upgrade/toolchain.ts:290",
+   "getObjectValue packages/ui/src/views/Dashboard/Default/ModularDashboard/utils/localeUtils.ts:11"
+  ],
+  [
+   "defaultAccess packages/payload/src/auth/defaultAccess.ts:3",
+   "defaultAccess packages/plugin-mcp/src/defaultAccess.ts:3"
+  ],
+  [
+   "generateCookie packages/payload/src/auth/cookies.ts:28",
+   "generateCookie packages/plugin-multi-tenant/src/utilities/generateCookie.ts:26"
+  ],
+  [
+   "getObjectFolder packages/plugin-cloud-storage/src/hooks/afterChange.ts:25",
+   "getObjectFolder packages/plugin-cloud-storage/src/hooks/afterRead.ts:19"
+  ],
+  [
+   "getValueByPath packages/ui/src/widgets/Activity/utils/documents.ts:8",
+   "getValueByPath packages/ui/src/widgets/CollectionQuery/index.tsx:384"
+  ],
+  [
+   "isTemporaryFailure packages/storage-azure/src/client/handleAzureUpload.ts:20",
+   "isTransientStatus tools/releaser/src/lib/getPackageRegistryVersions.ts:105"
+  ],
+  [
+   "requireDocumentID packages/plugin-ecommerce/src/endpoints/confirmOrder.ts:576",
+   "requireDocumentID packages/plugin-ecommerce/src/payments/adapters/stripe/confirmOrder.ts:185"
+  ],
+  [
+   "revalidatePage templates/ecommerce/src/collections/Pages/hooks/revalidatePage.ts:7",
+   "revalidatePost templates/website/src/collections/Posts/hooks/revalidatePost.ts:7"
+  ],
+  [
+   "sanitizeUrl packages/payload/src/utilities/sanitizeUrl.ts:6",
+   "sanitizeUrl packages/richtext-lexical/src/lexical/utils/url.ts:1"
+  ]
+ ]
+}

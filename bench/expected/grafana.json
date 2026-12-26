@@ -1,0 +1,508 @@
+{
+ "flocks": [
+  [
+   "isBuildLinkToLogLine public/app/plugins/panel/logstable/types.ts:17",
+   "isFunction public/app/core/components/AppChrome/PageCanvas/parsePageCanvasModel.ts:9",
+   "isIsFilterLabelActive public/app/plugins/panel/logs/types.ts:41",
+   "isIsLabelFilterActive public/app/plugins/panel/logstable/types.ts:29",
+   "isLoader public/app/features/dashboard-scene/lifecycle/pendingChangePreview.ts:227",
+   "isOnClickFilterLabel public/app/plugins/panel/logs/types.ts:25",
+   "isOnClickFilterOutLabel public/app/plugins/panel/logs/types.ts:29",
+   "isOnClickFilterOutString public/app/plugins/panel/logs/types.ts:37",
+   "isOnClickFilterOutString public/app/plugins/panel/logstable/types.ts:25",
+   "isOnClickFilterString public/app/plugins/panel/logs/types.ts:33",
+   "isOnClickFilterString public/app/plugins/panel/logstable/types.ts:21",
+   "isOnClickHideField public/app/plugins/panel/logs/types.ts:49",
+   "isOnClickShowField public/app/plugins/panel/logs/types.ts:45",
+   "isOnLogOptionsChange public/app/plugins/panel/logs/types.ts:61",
+   "isOnLogsTableOptionsChange public/app/plugins/panel/logstable/types.ts:13",
+   "isOnNewLogsReceivedType public/app/plugins/panel/logs/types.ts:57",
+   "isSetDisplayedFields public/app/plugins/panel/logs/types.ts:53"
+  ],
+  [
+   "isDashboardData public/app/features/dashboard/services/DashboardLoaderSrv.ts:27",
+   "isObject packages/grafana-data/src/types/data.ts:234",
+   "isObject packages/grafana-ui/src/components/JSONFormatter/json_explorer/helpers.ts:14",
+   "isObject public/app/features/alerting/unified/utils/misc.ts:279",
+   "isObject public/app/features/panel-screenshot/PanelScreenshotServiceImpl.ts:134",
+   "isObject public/app/plugins/panel/text/v2/handlebars.ts:293",
+   "isObjectRecord public/app/features/dashboard-scene/saving/getDashboardChanges.ts:156",
+   "isRecord packages/rolldown.config.parts.ts:9",
+   "isRecord public/app/core/components/AppChrome/PageCanvas/parsePageCanvasModel.ts:5",
+   "isRecord public/app/core/utils/isRecord.ts:1",
+   "isRecord public/app/features/dashboard-scene/sharing/DownloadDiagnosticsRenderer.tsx:55",
+   "isRecord public/app/features/plugins/components/restrictedGrafanaApis/extensionSidebar/extensionSidebarApi.ts:27",
+   "isRecord scripts/cuj-smoke.ts:81",
+   "isRecordOrArray public/app/features/panel/panellinks/link_srv.ts:83",
+   "isStagedAlertmanagerConfig public/app/features/alerting/unified/settings/import/stagedConfig.ts:81"
+  ],
+  [
+   "isGrammar public/app/plugins/panel/logs/types.ts:74",
+   "isJsonObject public/app/features/dashboard-scene/utils/crossDashboardVariablesSelection.ts:662",
+   "isObject packages/grafana-runtime/src/utils/chunkedQueryResponse.ts:46",
+   "isObject packages/grafana-ui/src/bin/minimum.ts:119",
+   "isObject public/app/features/dashboard-scene/v2schema/validation.ts:12",
+   "isPlainObject packages/grafana-ui/src/components/Table/TableNG/utils.ts:2071",
+   "isPlainObject scripts/pnpm-pack-hooks.cjs:8",
+   "isRecord packages/grafana-test-utils/src/handlers/apis/dashboard.grafana.app/v2beta1/handlers.ts:87",
+   "isRecord public/app/features/alerting/unified/components/import-to-gma/resolveAlertmanagerConfig.ts:33",
+   "isRecord public/app/features/dashboard-scene/panel-edit/PanelEditNext/QueryEditor/coauthoring/queryCoauthoringPrompts.ts:91",
+   "isRecord public/app/features/dashboard-scene/v2schema/dashboardSchemaFetcher.ts:410",
+   "isRecordOfString public/app/features/datasources/api.ts:139",
+   "isYamlMapping public/app/features/provisioning/utils/markdownFrontmatter.ts:44"
+  ],
+  [
+   "clamp packages/grafana-ui/src/utils/clamp.ts:1",
+   "clamp public/app/features/dashboard-scene/composer/ComposerOverlay.tsx:1908",
+   "clamp public/app/plugins/panel/stat/v2/VizRepeater/clamp.ts:1",
+   "inBounds public/app/plugins/panel/nodeGraph/usePanning.ts:182"
+  ],
+  [
+   "backWardToOption packages/grafana-sql/src/types.ts:91",
+   "stringToSelectableValue public/app/features/alerting/unified/utils/amroutes.ts:219",
+   "toOption packages/grafana-data/src/utils/selectUtils.ts:3"
+  ],
+  [
+   "capitalise public/app/features/alerting/unified/triage/scene/filters/SeverityFilter.tsx:89",
+   "capitalize public/app/core/components/RolePicker/RolePickerMenu.tsx:345",
+   "formatLevel public/app/features/logs/components/panel/LogLineDetailsSummary.tsx:93"
+  ],
+  [
+   "escapeRegExp packages/grafana-ui/src/components/MatchersUI/FieldsByFrameRefIdMatcher.tsx:249",
+   "escapeRegExp public/app/features/explore/TraceView/components/logsLink.ts:176",
+   "escapeRegexMetacharacters public/app/features/alerting/unified/triage/scene/expressionBuilder.ts:74"
+  ],
+  [
+   "firstVariableValue public/app/features/query/components/queryDataSourceIdentity.ts:9",
+   "variableInterpolation packages/grafana-runtime/src/services/dataSource/resolveRef.ts:128",
+   "variableInterpolation public/app/features/plugins/datasource_srv.ts:370"
+  ],
+  [
+   "formatLabel public/app/core/components/Select/DashboardPicker.tsx:28",
+   "getAPIReducerPath packages/grafana-alerting/src/grafana/api/util.ts:15",
+   "viewKey public/app/features/dashboard-scene/lifecycle/pendingChangePreview.ts:125"
+  ],
+  [
+   "histSort packages/grafana-data/src/transformations/transformers/histogram.ts:46",
+   "numericCompare packages/grafana-data/src/utils/arrayUtils.ts:39",
+   "numericComparer packages/grafana-data/src/field/fieldComparers.ts:50"
+  ],
+  [
+   "matcherToOperator public/app/features/alerting/unified/utils/alertmanager.ts:62",
+   "matcherToOperator public/app/features/alerting/unified/utils/matchers.ts:257",
+   "toMatcherOperator public/app/features/alerting/unified/triage/scene/queries.ts:16"
+  ],
+  [
+   "normalizeProposalQuery public/app/features/dashboard-scene/panel-edit/PanelEditNext/QueryEditor/coauthoring/queryCoauthoringPrompts.ts:107",
+   "normalizeWhitespace public/app/features/notebook/scene/outline/NotebookOutline.tsx:259",
+   "oneLine public/app/features/dashboard-scene/composer/ComposerOverlay.tsx:1548"
+  ],
+  [
+   "normalizeRepoPath public/app/features/provisioning/components/BulkActions/utils.ts:140",
+   "stripSlashes public/app/features/provisioning/utils/git.ts:56",
+   "trimSlashes public/app/features/provisioning/utils/markdownResourceLinks.ts:92"
+  ],
+  [
+   "arrayMove public/app/core/utils/arrayMove.ts:1",
+   "arrayMove public/app/plugins/datasource/graphite/utils.ts:29"
+  ],
+  [
+   "arrayToRecord public/app/features/alerting/unified/utils/misc.ts:114",
+   "toRecord public/app/features/alerting/unified/components/rule-editor/alert-rule-form/formValuesToAppPlatform.ts:161"
+  ],
+  [
+   "buildScaleKey packages/grafana-ui/src/components/uPlot/internal.ts:9",
+   "buildScaleKey packages/grafana-ui/src/graveyard/GraphNG/utils.ts:143"
+  ],
+  [
+   "buildWarningNav public/app/core/reducers/navModel.ts:57",
+   "getWarningNav public/app/core/navigation/errorModels.ts:12"
+  ],
+  [
+   "byTitle public/app/features/stars/utils.ts:20",
+   "sortRolesByName public/app/core/components/RolePicker/RolePickerMenu.tsx:343"
+  ],
+  [
+   "calculateGridDimensions packages/grafana-ui/src/utils/squares.ts:10",
+   "calculateGridDimensions public/app/plugins/panel/stat/v2/VizRepeater/squares.ts:1"
+  ],
+  [
+   "calculateSizeOfChild packages/grafana-ui/src/utils/squares.ts:37",
+   "calculateSizeOfChild public/app/plugins/panel/stat/v2/VizRepeater/squares.ts:28"
+  ],
+  [
+   "centerNodes public/app/plugins/panel/nodeGraph/forceLayout.js:129",
+   "centerNodes public/app/plugins/panel/nodeGraph/layeredLayout.js:182"
+  ],
+  [
+   "chooseRandomElement devenv/docker/blocks/elastic/data/data.js:38",
+   "chooseRandomElement devenv/docker/blocks/loki/data/data.js:38"
+  ],
+  [
+   "clamp public/app/features/dashboard-scene/composer/regionCapture.ts:153",
+   "clamp public/app/features/dashboard-scene/panel-edit/PanelEditNext/QueryEditor/coauthoring/queryCoauthoringGroupLayout.ts:45"
+  ],
+  [
+   "cleanNeedle packages/grafana-data/src/text/text.ts:28",
+   "cleanNeedle public/app/features/logs/components/panel/grammar.ts:88"
+  ],
+  [
+   "compareAPIVersions packages/grafana-runtime/src/services/apiDiscovery/versions.ts:24",
+   "compareVersions public/swagger/apiSpecs.ts:43"
+  ],
+  [
+   "computableField public/app/plugins/panel/nodeGraph/utils.ts:359",
+   "numericFieldFilter public/app/plugins/panel/candlestick/module.tsx:21"
+  ],
+  [
+   "convertRefToDefinitionKey public/app/features/dashboard-scene/v2schema/dashboardSchemaFetcher.ts:105",
+   "toLokiLabelName public/app/features/explore/TraceView/crossSignalConfig.ts:6"
+  ],
+  [
+   "convertToSingle public/app/features/variables/shared/multiOptions.ts:27",
+   "firstValue public/app/features/dashboard-scene/utils/persistUseCrossDashboardVariables.ts:227"
+  ],
+  [
+   "countLeaves public/app/features/dashboard-scene/variables/utils.ts:140",
+   "countLeaves public/app/features/variables/inspect/utils.ts:154"
+  ],
+  [
+   "createRulePositionHash public/app/features/alerting/unified/rule-list/rulePositionHash.ts:18",
+   "getAnnotationKey public/app/plugins/panel/timeseries/plugins/AnnotationsPlugin.tsx:359"
+  ],
+  [
+   "drawRadialArcPath packages/grafana-ui/src/components/RadialGauge/utils.ts:240",
+   "drawRadialArcPath public/app/plugins/panel/gauge/RadialGauge/utils.ts:240"
+  ],
+  [
+   "emptyToNull public/app/features/dashboard-scene/panel-edit/PanelEditNext/QueryEditor/Body/QueryEditorDetailsSidebar.tsx:23",
+   "emptyToNull public/app/features/query/components/QueryGroupOptions.tsx:420"
+  ],
+  [
+   "escapePrometheusLabelValue public/app/features/alerting/unified/triage/instance-details/instanceStateUtils.ts:10",
+   "formatString packages/grafana-ui/src/components/JSONFormatter/json_explorer/helpers.ts:7"
+  ],
+  [
+   "extractV1Entries public/app/features/dashboard-scene/serialization/groupByMigration.ts:168",
+   "extractV2Entries public/app/features/dashboard-scene/serialization/groupByMigration.ts:249"
+  ],
+  [
+   "formatLabels public/app/features/alerting/unified/components/expressions/util.ts:48",
+   "summarizeMatchRecord public/app/features/alerting/unified/settings/import/stagedConfig.ts:171"
+  ],
+  [
+   "getAngleBetweenSegments packages/grafana-ui/src/components/RadialGauge/utils.ts:267",
+   "getAngleBetweenSegments public/app/plugins/panel/gauge/RadialGauge/utils.ts:267"
+  ],
+  [
+   "getAnonFilters public/app/features/admin/state/actions.ts:176",
+   "getFilters public/app/features/admin/state/actions.ts:109"
+  ],
+  [
+   "getCurrentFrameIndex public/app/features/table/utils.ts:26",
+   "getCurrentFrameIndex public/app/plugins/panel/text/v2/utils.ts:13"
+  ],
+  [
+   "getDisplayName packages/grafana-ui/src/components/Table/TableNG/utils.ts:1120",
+   "getFieldName public/app/plugins/panel/xychart/XYChartTooltip.tsx:42"
+  ],
+  [
+   "getFieldConfigMinMax packages/grafana-ui/src/components/RadialGauge/utils.ts:40",
+   "getFieldConfigMinMax public/app/plugins/panel/gauge/RadialGauge/utils.ts:40"
+  ],
+  [
+   "getFieldDisplayProcessor packages/grafana-ui/src/components/RadialGauge/utils.ts:25",
+   "getFieldDisplayProcessor public/app/plugins/panel/gauge/RadialGauge/utils.ts:25"
+  ],
+  [
+   "getFilteredOptions packages/grafana-ui/src/components/Table/TableNG/Filter/utils.ts:211",
+   "getFilteredOptions packages/grafana-ui/src/components/Table/utils.ts:276"
+  ],
+  [
+   "getGradientCss packages/grafana-ui/src/components/RadialGauge/colors.ts:168",
+   "getGradientCss public/app/plugins/panel/gauge/RadialGauge/colors.ts:168"
+  ],
+  [
+   "getGradientStopsForPercent packages/grafana-ui/src/components/RadialGauge/colors.ts:98",
+   "getGradientStopsForPercent public/app/plugins/panel/gauge/RadialGauge/colors.ts:98"
+  ],
+  [
+   "getHasTokenInstructions public/app/features/provisioning/utils/git.ts:140",
+   "supportsWebhooks public/app/features/provisioning/utils/repositoryTypes.ts:108"
+  ],
+  [
+   "getLabel public/app/plugins/panel/barchart/quickEdits.ts:49",
+   "getLabel public/app/plugins/panel/bargauge/quickEdits.ts:50"
+  ],
+  [
+   "getOptimalSegmentCount packages/grafana-ui/src/components/RadialGauge/utils.ts:274",
+   "getOptimalSegmentCount public/app/plugins/panel/gauge/RadialGauge/utils.ts:274"
+  ],
+  [
+   "getProxyApiUrl public/app/features/alerting/unified/api/incidentsApi.ts:105",
+   "getProxyApiUrl public/app/features/alerting/unified/api/onCallApi.ts:84"
+  ],
+  [
+   "getQueryParamValue public/app/core/utils/query.ts:52",
+   "unsetIfBlank packages/grafana-alerting/src/grafana/notificationSettings/notificationSettingsValue.ts:34"
+  ],
+  [
+   "getRandomInRange public/app/features/admin/AdminSettingsTable.tsx:80",
+   "mapFromViewSubRange public/app/features/explore/TraceView/components/TraceTimelineViewer/TimelineHeaderRow/TimelineViewingLayer.tsx:115"
+  ],
+  [
+   "getReducer public/app/plugins/panel/barchart/migrations.ts:56",
+   "getReducerForMigration packages/grafana-ui/src/components/SingleStatShared/SingleStatBaseOptions.ts:443"
+  ],
+  [
+   "getScaleDistributionPart packages/grafana-ui/src/components/uPlot/internal.ts:35",
+   "getScaleDistributionPart packages/grafana-ui/src/graveyard/GraphNG/utils.ts:169"
+  ],
+  [
+   "getSeverityIcon packages/grafana-ui/src/components/PanelChrome/PanelStatus.tsx:43",
+   "getSeverityIcon public/app/features/dashboard-scene/inspect/StandardErrorsAndNoticesInspector.tsx:50"
+  ],
+  [
+   "getSparklineDimensions packages/grafana-ui/src/components/RadialGauge/RadialSparkline.tsx:27",
+   "getSparklineDimensions public/app/plugins/panel/gauge/RadialGauge/RadialSparkline.tsx:26"
+  ],
+  [
+   "graphBounds public/app/plugins/panel/nodeGraph/forceLayout.js:140",
+   "graphBounds public/app/plugins/panel/nodeGraph/layeredLayout.js:193"
+  ],
+  [
+   "hasValue public/app/plugins/panel/text/v2/suggestions.ts:193",
+   "shouldDrawYValue public/app/core/components/TimelineChart/timeline.ts:65"
+  ],
+  [
+   "incrRoundDn packages/grafana-data/src/transformations/transformers/histogram.ts:577",
+   "incrRoundDn public/app/plugins/panel/histogram/Histogram.tsx:35"
+  ],
+  [
+   "incrRoundUp packages/grafana-data/src/transformations/transformers/histogram.ts:570",
+   "incrRoundUp public/app/plugins/panel/histogram/Histogram.tsx:39"
+  ],
+  [
+   "isAlertingRule public/app/features/alerting/unified/utils/rules.ts:105",
+   "isAlertingRule public/app/features/dashboard-scene/panel-edit/PanelEditNext/QueryEditor/hooks/useAlertRulesForPanel.ts:18"
+  ],
+  [
+   "isAlertmanagerDataSource public/app/features/alerting/unified/utils/datasource.ts:105",
+   "isAlertmanagerDataSourceInstance public/app/features/alerting/unified/utils/datasource.ts:99"
+  ],
+  [
+   "isBooleanReducer packages/grafana-data/src/transformations/matchers/fieldValueMatcher.ts:17",
+   "isBooleanReducer packages/grafana-ui/src/components/MatchersUI/FieldValueMatcher.tsx:42"
+  ],
+  [
+   "isCoreApp public/app/plugins/panel/logs/types.ts:65",
+   "isCoreApp public/app/plugins/panel/logstable/types.ts:33"
+  ],
+  [
+   "isDataSourceManagedRuleByType public/app/features/alerting/unified/utils/rules.ts:504",
+   "isDataSourceManagedRuleType public/app/features/alerting/unified/plugin-proxy/proxies.ts:160"
+  ],
+  [
+   "isDataSourceRef packages/grafana-runtime/src/services/dataSource/resolveRef.ts:124",
+   "isDatasourceRef public/app/features/plugins/datasource_srv.ts:377"
+  ],
+  [
+   "isErrorLike public/app/features/alerting/unified/utils/k8s/errors.ts:111",
+   "isErrorLike public/app/features/alerting/unified/utils/redux.ts:8"
+  ],
+  [
+   "isIntegerArray scripts/cli/bundleMetrics/chunks.mts:181",
+   "isModuleIds scripts/cli/bundleMetrics/modules.mts:165"
+  ],
+  [
+   "isInternalAlertmanager public/app/features/alerting/unified/components/settings/SettingsContext.tsx:43",
+   "shouldUseK8sApi public/app/features/alerting/unified/utils/k8s/utils.ts:11"
+  ],
+  [
+   "isLegacyUnhealthyHealthCheckError packages/grafana-plugin-compat/src/apps.ts:56",
+   "isUnhealthyHealthCheckError packages/grafana-runtime/src/services/pluginHealth/getAppPluginHealth.ts:13"
+  ],
+  [
+   "isParsable public/app/core/history/RichHistoryLocalStorage.ts:310",
+   "isValidJson public/app/features/dashboard-scene/v2schema/DashboardSchemaEditor.tsx:242"
+  ],
+  [
+   "isPrivateLabelKey packages/grafana-alerting/src/grafana/rules/utils/labels.ts:55",
+   "isPrivateLabelKey public/app/features/alerting/unified/utils/labels.ts:48"
+  ],
+  [
+   "isSameIdentifier public/app/features/expressions/components/SqlExpressions/SqlEditor/completionSituation.ts:449",
+   "isSameIdentifier public/app/features/expressions/components/SqlExpressions/SqlEditor/utils.ts:197"
+  ],
+  [
+   "isStringArray public/app/features/dashboard-scene/panel-edit/PanelEditNext/QueryEditor/coauthoring/queryCoauthoringMentions.ts:28",
+   "isStringArray scripts/cli/bundleMetrics/chunks.mts:185"
+  ],
+  [
+   "labelsObjectToSortedEntries public/app/features/logs/components/panel/export.ts:15",
+   "recordToOverrides public/app/core/components/AppChrome/FeatureControl/FeatureControlProvider.tsx:15"
+  ],
+  [
+   "markdownCell public/app/features/notebook/addPanel/appendPanelToNotebook.ts:53",
+   "markdownCell public/app/features/notebook/mutation-api/test-utils.ts:20"
+  ],
+  [
+   "matchesPrefixes public/app/features/explore/TraceView/components/TraceTimelineViewer/SpanDetail/attributeCategories.ts:183",
+   "matchesPrefixes public/app/features/logs/components/otel/details.ts:182"
+  ],
+  [
+   "matchesRequestedType public/app/features/dashboard-scene/utils/dashboardControls.ts:100",
+   "matchesType packages/grafana-runtime/src/services/dataSource/settings.ts:205"
+  ],
+  [
+   "modulo packages/grafana-ui/src/components/DateTimePickers/TimeRangePicker/hooks.ts:5",
+   "modulo packages/grafana-ui/src/components/Menu/hooks.ts:4"
+  ],
+  [
+   "modulo packages/grafana-ui/src/components/Typeahead/Typeahead.tsx:18",
+   "modulo public/app/core/components/SuggestionsInput/SuggestionsInput.tsx:19"
+  ],
+  [
+   "moveItemImmutably packages/grafana-data/src/utils/arrayUtils.ts:4",
+   "reorder public/app/features/dashboard-scene/panel-edit/PanelEditNext/QueryEditor/Sidebar/DraggableList/useSidebarDragAndDrop.ts:20"
+  ],
+  [
+   "nullToUndefThreshold packages/grafana-data/src/transformations/transformers/nulls/nullToUndefThreshold.ts:3",
+   "nullToUndefThreshold packages/grafana-ui/src/graveyard/GraphNG/nullToUndefThreshold.ts:6"
+  ],
+  [
+   "objRemoveUndefined packages/grafana-data/src/utils/object.ts:1",
+   "withoutUndefined packages/grafana-alerting/src/grafana/notificationSettings/notificationSettingsValue.ts:23"
+  ],
+  [
+   "objectLabelsToArray public/app/features/alerting/unified/utils/labels.ts:12",
+   "recordToPairs public/app/features/alerting/unified/components/receivers/form/fields/KeyValueMapInput.tsx:148"
+  ],
+  [
+   "resolveAppFromLink public/app/features/logs/components/panel/LogLineDetailsFields.tsx:498",
+   "resolveAppFromLink public/app/features/logs/components/panel/LogLineOTelDetailsFields.tsx:381"
+  ],
+  [
+   "resolvedThresholdValue packages/grafana-ui/src/components/RadialGauge/RadialScaleLabels.tsx:30",
+   "resolvedThresholdValue public/app/plugins/panel/gauge/RadialGauge/RadialScaleLabels.tsx:29"
+  ],
+  [
+   "shortenValue public/app/plugins/panel/barchart/utils.ts:491",
+   "truncatePart public/app/features/admin/Users/AnonUsersTable.tsx:41"
+  ],
+  [
+   "shouldRenderAnnotationLine public/app/plugins/panel/timeseries/plugins/utils.ts:40",
+   "shouldRenderAnnotationRegion public/app/plugins/panel/timeseries/plugins/utils.ts:47"
+  ],
+  [
+   "sortByLabel public/app/features/alerting/unified/components/rule-editor/GrafanaEvaluationBehavior.tsx:56",
+   "sortOptionByLabelFn public/app/features/dashboard-scene/settings/annotations/AnnotationBasicOptions.tsx:236"
+  ],
+  [
+   "sortOptions packages/grafana-ui/src/components/Table/TableNG/Filter/utils.ts:225",
+   "sortOptions packages/grafana-ui/src/components/Table/utils.ts:252"
+  ],
+  [
+   "stableKey packages/grafana-runtime/src/services/dataSource/hooks.ts:81",
+   "stableKey public/app/features/query/components/QueryEditorRows.tsx:353"
+  ],
+  [
+   "stringArrayField public/app/features/notebook/list/useNotebooksList.ts:311",
+   "toOrigins public/app/features/dashboard-scene/scene/sandbox-consent/sandboxConsent.ts:125"
+  ],
+  [
+   "stringsToSelectableValues public/app/features/alerting/unified/utils/amroutes.ts:224",
+   "toOptions public/app/features/home/Overview/SolutionFilterActions.tsx:193"
+  ],
+  [
+   "toAlertExpressionMap public/app/features/alerting/unified/components/rule-editor/alert-rule-form/formValuesToAppPlatform.ts:105",
+   "toRecordingExpressionMap public/app/features/alerting/unified/components/rule-editor/alert-rule-form/formValuesToAppPlatform.ts:112"
+  ],
+  [
+   "toIconName packages/grafana-data/src/types/icon.ts:343",
+   "toIconName public/app/core/navtree/buildPluginNav.ts:380"
+  ],
+  [
+   "toMs public/app/features/dashboard-scene/serialization/creationPreferences.ts:29",
+   "toMs public/app/features/org/dashboard-preferences/model.ts:130"
+  ],
+  [
+   "toRad packages/grafana-ui/src/components/RadialGauge/utils.ts:107",
+   "toRad public/app/plugins/panel/gauge/RadialGauge/utils.ts:107"
+  ]
+ ],
+ "drifted": [
+  [
+   "clamp packages/grafana-ui/src/utils/clamp.ts:1",
+   "clamp public/app/features/dashboard-scene/composer/regionCapture.ts:153"
+  ],
+  [
+   "daysFromCivil packages/grafana-data/src/datetime/easytz.js:265",
+   "daysFromCivil packages/grafana-data/src/datetime/luxon_moment_compat/luxon.js:1919"
+  ],
+  [
+   "daysInMonth packages/grafana-data/src/datetime/easytz.js:264",
+   "daysInMonth packages/grafana-data/src/datetime/luxon_moment_compat/luxon.js:1911"
+  ],
+  [
+   "filterRulerRulesConfig public/app/features/alerting/unified/components/import-to-gma/ConfirmConvertModal.tsx:271",
+   "filterRulerRulesConfig public/app/features/alerting/unified/components/import-to-gma/useImport.ts:105"
+  ],
+  [
+   "getCellOptions packages/grafana-ui/src/components/Table/TableNG/utils.ts:662",
+   "getCellOptions packages/grafana-ui/src/components/Table/cellUtils.ts:55"
+  ],
+  [
+   "getNameOrUid packages/grafana-runtime/src/services/dataSource/resolveRef.ts:117",
+   "getNameOrUid public/app/features/plugins/datasource_srv.ts:361"
+  ],
+  [
+   "isAllowedRefresh public/app/features/dashboard-scene/serialization/creationPreferences.ts:38",
+   "isAllowedRefresh public/app/features/org/dashboard-preferences/model.ts:140"
+  ],
+  [
+   "isDateTimeInput packages/grafana-data/src/datetime/moment_wrapper.ts:75",
+   "isDateTimeInput public/app/plugins/panel/text/v2/handlebars.ts:281"
+  ],
+  [
+   "isObject packages/grafana-data/src/types/data.ts:234",
+   "isObject packages/grafana-runtime/src/utils/chunkedQueryResponse.ts:46"
+  ],
+  [
+   "isShallowEqual packages/grafana-ui/src/components/CodeMirror/useStableProps.ts:7",
+   "isShallowEqual public/app/core/utils/isShallowEqual.ts:4"
+  ],
+  [
+   "isUUID packages/grafana-data/src/utils/uuid.ts:3",
+   "looksLikeRandomToken public/app/features/alerting/unified/components/import-to-gma/preview/redactPreviewSecrets.ts:223"
+  ],
+  [
+   "knownOtelLanguage public/app/features/logs/components/panel/LogLineDetailsError.tsx:107",
+   "readImmediateParent public/app/features/provisioning/utils/resourceKinds.ts:184"
+  ],
+  [
+   "migrateTableDisplayModeToCellOptions packages/grafana-ui/src/components/Table/TableNG/utils.ts:1060",
+   "migrateTableDisplayModeToCellOptions packages/grafana-ui/src/components/Table/cellUtils.ts:74"
+  ],
+  [
+   "modulo packages/grafana-ui/src/components/DateTimePickers/TimeRangePicker/hooks.ts:5",
+   "modulo packages/grafana-ui/src/components/Typeahead/Typeahead.tsx:18"
+  ],
+  [
+   "normalizePath public/app/features/scopes/dashboards/scopeNavgiationUtils.ts:35",
+   "normalizePath scripts/meticulous-coverage-by-codeowner.mjs:53"
+  ],
+  [
+   "round packages/grafana-data/src/themes/createTypography.ts:187",
+   "round public/app/features/dashboard-scene/scene/planningSampleData.ts:482"
+  ],
+  [
+   "sameValues public/app/core/components/AppChrome/PageCanvas/navigation.ts:6",
+   "sameValues public/app/core/components/OptionsUI/strings.tsx:80"
+  ],
+  [
+   "slugify packages/grafana-test-utils/src/handlers/api/search/handlers.ts:13",
+   "slugify public/app/features/notebook/addPanel/appendPanelToNotebook.ts:97"
+  ]
+ ]
+}

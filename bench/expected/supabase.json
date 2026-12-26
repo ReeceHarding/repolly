@@ -1,0 +1,343 @@
+{
+ "flocks": [
+  [
+   "isValidEmail apps/www/app/(products)/compute/_components/WaitlistForm.tsx:42",
+   "isValidEmail apps/www/app/api-v2/submit-form-compute-waitlist/route.tsx:10",
+   "isValidEmail apps/www/app/api-v2/submit-form-contact-sales/route.tsx:21",
+   "isValidEmail apps/www/app/api-v2/submit-form-newsletter/route.tsx:11",
+   "isValidEmail apps/www/app/api-v2/submit-form-security-newsletter/route.tsx:10",
+   "isValidEmail apps/www/app/api-v2/submit-form-sos2025-newsletter/route.tsx:8",
+   "isValidEmail apps/www/app/api-v2/submit-form-subprocessor-updates/route.tsx:10",
+   "isValidEmail apps/www/app/api-v2/submit-form-talk-to-partnership/route.tsx:21",
+   "isValidEmail apps/www/components/Forms/RequestADemoForm.tsx:66",
+   "isValidEmail apps/www/components/Forms/TalkToPartnershipTeamForm.tsx:57",
+   "isValidEmail apps/www/components/SecurityNewsletterForm.tsx:4",
+   "isValidEmail apps/www/components/SubprocessorUpdatesForm.tsx:6"
+  ],
+  [
+   "addHours apps/www/components/LaunchWeek/11/LW11Meetups.tsx:18",
+   "addHours apps/www/components/LaunchWeek/12/LWMeetups.tsx:17",
+   "addHours apps/www/components/LaunchWeek/15/LW15Meetups.tsx:275",
+   "addHours apps/www/components/LaunchWeek/X/LWXMeetups.tsx:18"
+  ],
+  [
+   "escapeRegExp apps/studio/hooks/misc/useCheckPermissions.ts:10",
+   "escapeRegExp apps/studio/scripts/vercel-spa-routes.ts:33",
+   "escapeRegex apps/studio/redirects.shared.ts:425",
+   "escapeRegex scripts/bump-package.ts:31"
+  ],
+  [
+   "getIdentifierWhereClause packages/pg-meta/src/pg-meta-foreign-tables.ts:76",
+   "getIdentifierWhereClause packages/pg-meta/src/pg-meta-materialized-views.ts:76",
+   "getIdentifierWhereClause packages/pg-meta/src/pg-meta-tables.ts:67",
+   "getIdentifierWhereClause packages/pg-meta/src/pg-meta-views.ts:74"
+  ],
+  [
+   "isCompanyEmail apps/www/app/api-v2/submit-form-contact-sales/route.tsx:26",
+   "isCompanyEmail apps/www/app/api-v2/submit-form-talk-to-partnership/route.tsx:26",
+   "isCompanyEmail apps/www/components/Forms/RequestADemoForm.tsx:84",
+   "isCompanyEmail apps/www/components/Forms/TalkToPartnershipTeamForm.tsx:75"
+  ],
+  [
+   "isComplexValue apps/studio/components/grid/components/header/filter/FilterPopoverNew.utils.ts:63",
+   "isOptionRecord apps/studio/components/grid/components/header/filter/FilterPopoverNew.tsx:93",
+   "isRecord apps/studio/lib/ai/braintrust-logger.ts:47",
+   "isRecord apps/studio/lib/fga-refinements.ts:30"
+  ],
+  [
+   "isConditionalObject apps/studio/components/interfaces/ConnectSheet/connect.resolver.ts:32",
+   "isObject apps/studio/lib/helpers.ts:427",
+   "isPlainRow apps/studio/components/ui/AIAssistantPanel/AssistantQueryCell.utils.ts:185",
+   "isRecord apps/studio/data/database/db-integrity.schema.ts:102"
+  ],
+  [
+   "normalizeLabel apps/studio/lib/status-page/status-page.utils.ts:18",
+   "normalizeSearch apps/studio/components/interfaces/Platform/Webhooks/PlatformWebhooks.utils.ts:39",
+   "normalizeSearchValue apps/studio/components/ui/GlobalShortcuts/ShortcutsReferenceSheet.tsx:85",
+   "normalizeTitle apps/kb/scripts/federated-content/troubleshooting-sync-shared.ts:137"
+  ],
+  [
+   "breadcrumbListSchema apps/kb/src/lib/json-ld.ts:106",
+   "breadcrumbListSchema apps/ui-library/lib/json-ld.ts:50",
+   "breadcrumbListSchema apps/www/lib/json-ld.ts:136"
+  ],
+  [
+   "capitalizeFirstLetter apps/studio/components/interfaces/Support/SupportStatus.utils.ts:7",
+   "formatPermissionDescription apps/studio/components/interfaces/Organization/OAuthApps/AuthorizeRequesterDetails.tsx:417",
+   "toTitle packages/generator/helpers.ts:16"
+  ],
+  [
+   "getTableKey apps/studio/components/layouts/ProjectNeedsSecuring/ProjectNeedsSecuring.utils.ts:6",
+   "tableLabel apps/studio/components/interfaces/Database/Replication/DestinationPanel/DestinationForm/BigQuery/TableOptions.tsx:17",
+   "tableLabel apps/studio/components/interfaces/Database/Replication/DestinationPanel/DestinationForm/TableCopySelection.tsx:34"
+  ],
+  [
+   "isUnixMicro apps/studio/components/interfaces/Settings/Logs/Logs.utils.ts:37",
+   "isUnixMicro apps/studio/lib/datetime.tsx:17",
+   "isUnixMicro packages/ui-patterns/src/TimestampInfo/index.tsx:22"
+  ],
+  [
+   "serializeJsonLd apps/kb/src/lib/json-ld.ts:19",
+   "serializeJsonLd apps/ui-library/lib/json-ld.ts:4",
+   "serializeJsonLd apps/www/lib/json-ld.ts:21"
+  ],
+  [
+   "addSelfClosingTags apps/www/lib/mdx/addSelfClosingTags.ts:7",
+   "addSelfClosingTags apps/www/lib/mdx/mdxSerialize.ts:23"
+  ],
+  [
+   "clamp apps/kb/src/lib/ascii/field.ts:29",
+   "clamp packages/ui-patterns/src/Trace/utils.ts:297"
+  ],
+  [
+   "code packages/common/agent-setup-prompt-self-hosted.ts:54",
+   "code packages/common/agent-setup-prompt.ts:89"
+  ],
+  [
+   "commaSeparatedStringIntoArray apps/studio/lib/api/apiHelpers.ts:101",
+   "parseDbSchemaString apps/studio/data/config/project-postgrest-config-query.ts:14"
+  ],
+  [
+   "contentToCamelCase apps/studio/hooks/custom-content/useCustomContent.ts:19",
+   "featureToCamelCase packages/common/enabled-features/index.ts:42"
+  ],
+  [
+   "decodeRouteParam apps/www/lib/helpers.tsx:244",
+   "safeDecodeURIComponent apps/studio/components/interfaces/Reports/Reports.utils.tsx:34"
+  ],
+  [
+   "distance apps/kb/src/lib/ascii/warp-canvas.ts:136",
+   "distance apps/www/app/(products)/compute/_components/ComputeVisual.tsx:454"
+  ],
+  [
+   "escapeIlikeLiteral packages/pg-meta/src/helpers.ts:43",
+   "escapeLike packages/docs-search/src/ingest.ts:17"
+  ],
+  [
+   "formatAttributeValue packages/ui-patterns/src/Trace/utils.ts:378",
+   "stringifyParamValue apps/studio/components/interfaces/App/StudioFrameworkProvider.tsx:24"
+  ],
+  [
+   "formatCents apps/studio/components/interfaces/Organization/InvoicesSettings/InvoiceAmountCell.tsx:6",
+   "formatCents apps/studio/components/interfaces/Organization/InvoicesSettings/InvoicePaymentMethod.tsx:13"
+  ],
+  [
+   "formatInvalidEmailSnippet apps/studio/components/interfaces/Organization/BillingSettings/BillingEmail.utils.tsx:6",
+   "formatInvalidEmailSnippet apps/studio/components/interfaces/Organization/TeamSettings/InviteMemberButton.utils.ts:10"
+  ],
+  [
+   "formatLabelList apps/studio/components/interfaces/Issues/Issues.utils.ts:15",
+   "listNames packages/common/agent-setup-prompt.ts:91"
+  ],
+  [
+   "formatResourceList apps/studio/components/ui/ResourceExhaustionWarningBanner/ResourceExhaustionWarningBanner.utils.ts:86",
+   "joinWithAnd apps/studio/components/interfaces/Database/Replication/Destinations.utils.ts:5"
+  ],
+  [
+   "generatePlaceholder apps/studio/components/interfaces/Explorer/QueryEditor/index.tsx:85",
+   "generatePlaceholder apps/studio/components/interfaces/SQLEditor/SQLEditorEditorPanel.tsx:26"
+  ],
+  [
+   "getDay5omt01Motion apps/www/components/LaunchWeek/7/Releases/Day5.tsx:28",
+   "getDay5omt02Motion apps/www/components/LaunchWeek/7/Releases/Day5.tsx:36"
+  ],
+  [
+   "getDefaultSchemas apps/studio/components/interfaces/Settings/API/DataApiEnableSwitch.utils.ts:45",
+   "getExposedSchemas apps/studio/components/layouts/ProjectNeedsSecuring/ProjectNeedsSecuring.utils.ts:19"
+  ],
+  [
+   "getDistance apps/www/components/Wrapped/Pages/Home.tsx:44",
+   "getDistance apps/www/components/Wrapped/Pages/Intro.tsx:29"
+  ],
+  [
+   "getIdentifierWhereClause packages/pg-meta/src/pg-meta-publications.ts:53",
+   "getIdentifierWhereClause packages/pg-meta/src/pg-meta-roles.ts:74"
+  ],
+  [
+   "getRandomNumber apps/www/components/Products/Functions/QueryLogs.tsx:46",
+   "getRandomNumber apps/www/components/Products/VectorAI/DeployGlobally.tsx:4"
+  ],
+  [
+   "granteeSql packages/pg-meta/src/pg-meta-column-privileges.ts:110",
+   "granteeSql packages/pg-meta/src/pg-meta-table-privileges.ts:151"
+  ],
+  [
+   "hasHttpUrlProtocol apps/studio/lib/validation/http-url.ts:8",
+   "isAbsoluteUrl apps/www/lib/blog-images.ts:17"
+  ],
+  [
+   "hasProjectScopedAssistantContext apps/studio/components/interfaces/Support/SupportAssistantSuccessCard.tsx:28",
+   "hasProjectScopedAssistantContext apps/studio/components/ui/AIAssistantPanel/SupportAssistantSuccessCardContent.tsx:60"
+  ],
+  [
+   "isActionCommand packages/ui-patterns/src/CommandMenu/internal/CommandMenuItem.tsx:13",
+   "isActionCommand packages/ui-patterns/src/CommandMenu/internal/types.ts:26"
+  ],
+  [
+   "isDateColumn apps/studio/components/grid/utils/types.ts:53",
+   "isDateColumn apps/studio/components/interfaces/TableGridEditor/SidePanelEditor/RowEditor/DateTimeInput/DateTimeInput.utils.ts:17"
+  ],
+  [
+   "isDateTimeColumn apps/studio/components/grid/utils/types.ts:48",
+   "isDateTimeColumn apps/studio/components/interfaces/TableGridEditor/SidePanelEditor/RowEditor/DateTimeInput/DateTimeInput.utils.ts:13"
+  ],
+  [
+   "isEmpty apps/studio/components/interfaces/UnifiedLogs/ServiceFlow/utils/attributeSections.ts:43",
+   "isEmptyNumberInput apps/studio/lib/forms/zod-number-input.ts:3"
+  ],
+  [
+   "isFilterOperatorObject packages/ui-patterns/src/FilterBar/utils.ts:79",
+   "isFilterOptionObject packages/ui-patterns/src/FilterBar/utils.ts:75"
+  ],
+  [
+   "isMetadataListErrorVisible apps/studio/components/interfaces/Database/Replication/DestinationPanel/DestinationForm/useRefreshOnOpen.ts:17",
+   "isMetadataListLoading apps/studio/components/interfaces/Database/Replication/DestinationPanel/DestinationForm/useRefreshOnOpen.ts:14"
+  ],
+  [
+   "isRouteCommand packages/ui-patterns/src/CommandMenu/internal/CommandMenuItem.tsx:14",
+   "isRouteCommand packages/ui-patterns/src/CommandMenu/internal/types.ts:27"
+  ],
+  [
+   "isSafeHttpUrl apps/www/lib/events.ts:47",
+   "isValidHttpUrl apps/studio/lib/helpers.ts:240"
+  ],
+  [
+   "isSidebarId apps/studio/components/layouts/Navigation/NavigationBar/StudioMobileSheetNav.tsx:15",
+   "isSidebarId apps/studio/components/layouts/ProjectLayout/LayoutSidebar/index.tsx:9"
+  ],
+  [
+   "isTimeColumn apps/studio/components/grid/utils/types.ts:58",
+   "isTimeColumn apps/studio/components/interfaces/TableGridEditor/SidePanelEditor/RowEditor/DateTimeInput/DateTimeInput.utils.ts:21"
+  ],
+  [
+   "isValidJsonString apps/studio/components/interfaces/Database/Replication/DestinationPanel/DestinationForm/BigQuery/BigQuery.utils.ts:64",
+   "verifyJSON apps/studio/components/grid/components/editor/JsonEditor.tsx:30"
+  ],
+  [
+   "joinSqlFragments apps/studio/data/logs/safe-analytics-sql.ts:131",
+   "joinSqlFragments packages/pg-meta/src/pg-format/index.ts:421"
+  ],
+  [
+   "normalize apps/studio/components/interfaces/Organization/BillingSettings/BillingCustomerData/useBillingCustomerDataForm.ts:242",
+   "normalizeRequiredString apps/studio/components/interfaces/Database/Replication/DestinationPanel/DestinationForm/DestinationForm.utils.ts:46"
+  ],
+  [
+   "normalizeOptionalString apps/studio/components/interfaces/Database/Replication/DestinationPanel/DestinationForm/DestinationForm.utils.ts:41",
+   "trim apps/studio/data/organizations/onboarding-survey-mutation.ts:21"
+  ],
+  [
+   "normalizeOrganizationSettingsPath apps/studio/components/layouts/ProjectLayout/OrganizationSettingsLayout.tsx:28",
+   "sanitizeUrlHashParams apps/studio/lib/sanitize.ts:1"
+  ],
+  [
+   "parseEmails apps/studio/components/interfaces/Organization/BillingSettings/BillingEmail.utils.tsx:27",
+   "parseEmails apps/studio/components/interfaces/Organization/TeamSettings/InviteMemberButton.utils.ts:44"
+  ],
+  [
+   "parseStoragePath apps/studio/components/interfaces/Storage/StorageExplorer/StorageExplorer.utils.tsx:68",
+   "splitPath apps/studio/components/interfaces/Storage/StorageExplorer/archivedOverlay.utils.ts:6"
+  ],
+  [
+   "pick apps/www/app/(products)/database/_components/VisualDemo.tsx:250",
+   "randomItem apps/www/app/(products)/compute/_components/ComputeVisual.tsx:88"
+  ],
+  [
+   "productStageToSlug apps/www/lib/changelog.utils.ts:111",
+   "toSectionId packages/ui-patterns/src/CommandMenu/internal/CommandSection.tsx:3"
+  ],
+  [
+   "resolveChartColor apps/studio/components/ui/Charts/ComposedChart.utils.tsx:61",
+   "resolveThemedIconSrc apps/studio/lib/brand-icons.ts:27"
+  ],
+  [
+   "safeJsonParse apps/studio/components/interfaces/EdgeFunctions/EdgeFunctions.eszip.ts:166",
+   "tryParseJson apps/studio/components/ui/AIAssistantPanel/MessagePartQueryLogs.utils.ts:160"
+  ],
+  [
+   "shortDemoVersionId apps/studio/components/ui/BannerStack/Banners/BannerStorageVersioning.tsx:128",
+   "shortVersion apps/studio/components/interfaces/Storage/StorageExplorer/VersionHistory.tsx:46"
+  ],
+  [
+   "statusOnEdit apps/studio/state/notebooks/notebooks-state.ts:13",
+   "statusOnEdit apps/studio/state/sql-editor/sql-editor-lifecycle.ts:70"
+  ],
+  [
+   "takeFirst apps/www/components/LaunchWeek/14/hooks/use-conf-data.tsx:179",
+   "takeFirst apps/www/components/LaunchWeek/15/hooks/use-conf-data.tsx:191"
+  ],
+  [
+   "toFieldValue apps/studio/components/interfaces/Storage/FilesBuckets/BucketVersioningFields/LifecyclePolicySection.tsx:28",
+   "toFieldValue apps/studio/components/interfaces/Storage/StoragePolicies/BucketLifecycleRules/LifecycleRuleSheet.tsx:74"
+  ],
+  [
+   "toProjectHomepageHref apps/studio/components/interfaces/ConfigDrift/ConfigurationDriftPage.constants.ts:24",
+   "toProjectHref apps/studio/components/interfaces/ConfigDrift/ConfigurationDriftPage.constants.ts:34"
+  ],
+  [
+   "transformOutsideCodeFences apps/www/lib/mdx/addSelfClosingTags.ts:1",
+   "transformOutsideCodeFences apps/www/lib/mdx/mdxSerialize.ts:12"
+  ],
+  [
+   "tryFormatInitialValue apps/studio/components/grid/components/editor/JsonEditor.tsx:47",
+   "tryFormatInitialValue apps/studio/components/interfaces/Integrations/Queues/SingleQueue/MessageDetailsPanel.tsx:36"
+  ],
+  [
+   "unescapeSqlLiteral apps/studio/components/interfaces/Integrations/CronJobs/CronJobs.utils.tsx:13",
+   "unquoteLiteral apps/studio/components/interfaces/Storage/Storage.utils.ts:126"
+  ],
+  [
+   "whereClause apps/studio/components/interfaces/UnifiedLogs/UnifiedLogs.queries.bq.ts:121",
+   "whereClause apps/studio/components/interfaces/UnifiedLogs/UnifiedLogs.queries.ts:322"
+  ]
+ ],
+ "drifted": [
+  [
+   "formatCellValue apps/studio/components/ui/DataGridResults/DataGridResults.utils.ts:27",
+   "formatCellValue apps/www/app/(products)/database/_components/VisualDemo.tsx:254"
+  ],
+  [
+   "formatClipboardValue apps/studio/components/grid/utils/common.ts:1",
+   "formatClipboardValue apps/studio/components/ui/DataGridResults/DataGridResults.utils.ts:19"
+  ],
+  [
+   "formatNumber apps/studio/components/interfaces/DiskManagement/DiskManagement.utils.ts:406",
+   "formatNumber apps/studio/components/interfaces/Organization/BillingSettings/BillingBreakdown/UpcomingInvoice/utils.ts:27"
+  ],
+  [
+   "getConnectionStrings apps/studio/components/interfaces/Connect/DatabaseSettings.utils.ts:13",
+   "getConnectionStrings apps/studio/components/interfaces/ConnectSheet/DatabaseSettings.utils.ts:124"
+  ],
+  [
+   "getFilter apps/studio/components/ui/DataTable/DataTableFilters/DataTableFilterInput.tsx:10",
+   "getFilter apps/studio/components/ui/DataTable/DataTableFilters/DataTableFilterSlider.tsx:11"
+  ],
+  [
+   "getIdentifierWhereClause packages/pg-meta/src/pg-meta-policies.ts:40",
+   "getIdentifierWhereClause packages/pg-meta/src/pg-meta-triggers.ts:17"
+  ],
+  [
+   "getMaxTokenCount packages/ai-commands/src/tokenizer.ts:84",
+   "getMaxTokenCount supabase/functions/common/tokenizer.ts:73"
+  ],
+  [
+   "getPartnerManagedResourceCta apps/studio/components/interfaces/Organization/BillingSettings/Subscription/PlanUpdateSidePanel.tsx:32",
+   "getPartnerManagedResourceCta apps/studio/components/interfaces/Organization/InvoicesSettings/InvoicesSettings.tsx:40"
+  ],
+  [
+   "hasHttpUrlProtocol apps/studio/lib/validation/http-url.ts:8",
+   "isAbsoluteUrl apps/studio/lib/internal-url.ts:68"
+  ],
+  [
+   "isConditionalObject apps/studio/components/interfaces/ConnectSheet/connect.resolver.ts:32",
+   "isObject packages/ui/src/lib/utils/mergeDeep.ts:4"
+  ],
+  [
+   "isConditionalObject apps/studio/components/interfaces/ConnectSheet/connect.resolver.ts:32",
+   "isOptionRecord apps/studio/components/grid/components/header/filter/FilterPopoverNew.tsx:93"
+  ],
+  [
+   "toKebabCase packages/build-icons/src/utils/helpers.mjs:33",
+   "toKebabCase packages/icons/src/createSupabaseIcon.ts:31"
+  ]
+ ]
+}

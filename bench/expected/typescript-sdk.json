@@ -26,6 +26,10 @@
    "toError packages/server/src/server/serveStdio.ts:842"
   ],
   [
+   "base64UrlEncode packages/client/src/client/dpop.ts:93",
+   "bytesToBase64Url packages/server/src/server/requestStateCodec.ts:82"
+  ],
+  [
    "comparableResource packages/server-legacy/src/auth/middleware/bearerAuth.ts:32",
    "comparableResource packages/server/src/server/middleware/bearerAuth.ts:86"
   ],
@@ -36,6 +40,10 @@
   [
    "echoableRequestId packages/middleware/node/src/toNodeHandler.ts:380",
    "echoableRequestId packages/server/src/server/createMcpHandler.ts:276"
+  ],
+  [
+   "encodeBase64 packages/core-internal/src/ext/skills/bytes.ts:18",
+   "toBase64 packages/core-internal/src/ext/events/webhookSignature.ts:7"
   ],
   [
    "hasRequestMethod2026 packages/core-internal/src/wire/rev2026-07-28/registry.ts:70",

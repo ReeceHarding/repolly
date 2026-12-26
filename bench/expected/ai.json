@@ -1,0 +1,538 @@
+{
+ "flocks": [
+  [
+   "log tools/durable-harness-e2e/test-bad-tool.mts:111",
+   "log tools/durable-harness-e2e/test-builtin-tool-approval.mts:139",
+   "log tools/durable-harness-e2e/test-cancel-turn.mts:92",
+   "log tools/durable-harness-e2e/test-coding.mts:82",
+   "log tools/durable-harness-e2e/test-custom-tool-approval.mts:138",
+   "log tools/durable-harness-e2e/test-image-input.mts:93",
+   "log tools/durable-harness-e2e/test-long-model-stream.mts:89",
+   "log tools/durable-harness-e2e/test-mcp-context7.mts:84",
+   "log tools/durable-harness-e2e/test-queued-prompts.mts:109",
+   "log tools/durable-harness-e2e/test-replay-safe-bad-tool.mts:120",
+   "log tools/durable-harness-e2e/test-skill.mts:82",
+   "log tools/durable-harness-e2e/test-steer.mts:131",
+   "log tools/durable-harness-e2e/test-structured-output.mts:95",
+   "log tools/durable-harness-e2e/test-tool-calls.mts:115",
+   "log tools/harness-e2e/util/runner.mts:103"
+  ],
+  [
+   "declareProviderOptions packages/anthropic/src/anthropic-model-catalog.ts:904",
+   "declareProviderOptions packages/cerebras/src/cerebras-model-catalog.ts:194",
+   "declareProviderOptions packages/cohere/src/cohere-model-catalog.ts:874",
+   "declareProviderOptions packages/groq/src/groq-model-catalog.ts:482",
+   "declareProviderOptions packages/mistral/src/mistral-model-catalog.ts:811",
+   "declareProviderOptions packages/openai/src/openai-model-catalog.ts:2203",
+   "declareProviderOptions packages/perplexity/src/perplexity-model-catalog.ts:402",
+   "declareProviderOptions packages/xai/src/xai-model-catalog.ts:564"
+  ],
+  [
+   "mapAlibabaFinishReason packages/alibaba/src/map-alibaba-finish-reason.ts:3",
+   "mapGroqFinishReason packages/groq/src/map-groq-finish-reason.ts:3",
+   "mapMoonshotAIFinishReason packages/moonshotai/src/map-moonshotai-finish-reason.ts:3",
+   "mapOpenAICompatibleFinishReason packages/openai-compatible/src/chat/map-openai-compatible-finish-reason.ts:3",
+   "mapOpenAICompatibleFinishReason packages/openai-compatible/src/completion/map-openai-compatible-finish-reason.ts:3",
+   "mapOpenAIFinishReason packages/openai/src/completion/map-openai-finish-reason.ts:3",
+   "mapXaiFinishReason packages/xai/src/map-xai-finish-reason.ts:3"
+  ],
+  [
+   "errorMessage packages/workflow-harness/src/run-harness-agent.ts:808",
+   "getErrorMessage packages/code-mode/src/utils/serialization.ts:69",
+   "getErrorMessage packages/harness-fx/src/fx-drive.ts:383",
+   "getErrorMessage packages/harness-pi/src/pi-drive.ts:309",
+   "getErrorText packages/harness-cline/src/cline-utils.ts:46",
+   "toErrorMessage packages/harness-ai-sdk/src/ai-sdk-drive.ts:280"
+  ],
+  [
+   "getFirstFrameImage packages/alibaba/src/alibaba-video-model.ts:166",
+   "getFirstFrameImage packages/bytedance/src/bytedance-video-model.ts:114",
+   "getFirstFrameImage packages/google-vertex/src/google-vertex-video-model.ts:43",
+   "getFirstFrameImage packages/google/src/google-video-model.ts:45",
+   "getFirstFrameImage packages/klingai/src/klingai-video-model.ts:95",
+   "getFirstFrameImage packages/xai/src/xai-video-model.ts:58"
+  ],
+  [
+   "asError packages/ai/src/realtime/connect-realtime.ts:268",
+   "asError packages/ai/src/ui/websocket-chat-transport.ts:211",
+   "asError packages/mistral/src/realtime/mistral-realtime-transport.ts:102",
+   "toError packages/harness-codex/src/codex-app-server.ts:465",
+   "toError packages/react/src/mcp-apps/bridge.ts:48"
+  ],
+  [
+   "getName packages/codemod/src/codemods/v7/rename-system-to-instructions.ts:3",
+   "getPropertyName packages/codemod/src/codemods/v7/remove-experimental-active-tools.ts:3",
+   "getPropertyName packages/codemod/src/codemods/v7/remove-experimental-prepare-step.ts:3",
+   "getPropertyName packages/codemod/src/codemods/v7/replace-anthropic-cache-creation-input-tokens.ts:3",
+   "getPropertyName packages/codemod/src/codemods/v7/replace-experimental-output-with-output.ts:3"
+  ],
+  [
+   "isNonEmptyString packages/harness-codex/src/codex-auth.ts:134",
+   "isNonEmptyString packages/harness-fx/src/fx-auth.ts:128",
+   "isNonEmptyString packages/harness-opencode/src/opencode-auth.ts:37",
+   "isNonEmptyString packages/harness-pi/src/pi-auth.ts:39",
+   "isNonEmptyString packages/harness/src/agent/v2/internal/resolve-authentication.ts:130"
+  ],
+  [
+   "isRetryableStatusCode packages/ai/src/error/stream-provider-error.ts:70",
+   "isRetryableStatusCode packages/ai/src/prompt/normalize-stream-provider-error.ts:86",
+   "isRetryableStatusCode packages/deepseek/src/chat/deepseek-chat-language-model.ts:151",
+   "isRetryableStatusCode packages/openai/src/openai-stream-error.ts:290",
+   "isRetryableStatusCode packages/xai/src/responses/xai-responses-language-model.ts:141"
+  ],
+  [
+   "serializeCohereToolCallArguments packages/cohere/src/convert-to-cohere-chat-prompt.ts:23",
+   "serializeDeepSeekToolCallArguments packages/deepseek/src/chat/convert-to-deepseek-chat-messages.ts:63",
+   "serializeGroqToolCallArguments packages/groq/src/convert-to-groq-chat-messages.ts:14",
+   "serializeMistralToolCallArguments packages/mistral/src/convert-to-mistral-chat-messages.ts:125",
+   "serializeToolCallArguments packages/openai-compatible/src/chat/convert-to-openai-compatible-chat-messages.ts:199"
+  ],
+  [
+   "addCounts packages/google/src/convert-google-usage.ts:104",
+   "addTokenCounts packages/ai/src/types/usage.ts:178",
+   "addTokens packages/azure/src/azure-mai-image-model.ts:193",
+   "sumTokenCounts packages/ai/src/generate-text/sum-token-counts.ts:5"
+  ],
+  [
+   "compactUsage packages/google/src/realtime/google-realtime-event-mapper.ts:572",
+   "compactUsage packages/google/src/realtime/interactions/google-interactions-realtime-event-mapper.ts:832",
+   "compactUsage packages/openai/src/realtime/openai-realtime-event-mapper.ts:329",
+   "compactUsage packages/xai/src/realtime/xai-realtime-event-mapper.ts:312"
+  ],
+  [
+   "getLastFrameImage packages/alibaba/src/alibaba-video-model.ts:173",
+   "getLastFrameImage packages/google-vertex/src/google-vertex-video-model.ts:56",
+   "getLastFrameImage packages/google/src/google-video-model.ts:58",
+   "getLastFrameImage packages/xai/src/xai-video-model.ts:65"
+  ],
+  [
+   "isVideoFile packages/bytedance/src/bytedance-video-model.ts:127",
+   "isVideoFile packages/klingai/src/klingai-v4-video.ts:80",
+   "isVideoFile packages/klingai/src/klingai-video-model.ts:63",
+   "isVideoFile packages/xai/src/xai-video-model.ts:78"
+  ],
+  [
+   "setName packages/codemod/src/codemods/v7/rename-system-to-instructions.ts:10",
+   "setPropertyName packages/codemod/src/codemods/v7/remove-experimental-active-tools.ts:10",
+   "setPropertyName packages/codemod/src/codemods/v7/remove-experimental-prepare-step.ts:10",
+   "setPropertyName packages/codemod/src/codemods/v7/replace-experimental-output-with-output.ts:10"
+  ],
+  [
+   "compact packages/tencent/src/tencent-vod-video.ts:39",
+   "pruneUndefined packages/google/src/interactions/google-interactions-language-model.ts:836",
+   "removeOnlyUndefined packages/fal/src/fal-image-model.ts:285"
+  ],
+  [
+   "fileToImageString packages/alibaba/src/alibaba-video-model.ts:157",
+   "fileToImageString packages/klingai/src/klingai-video-model.ts:50",
+   "fileToKlingBase64OrUrl packages/klingai/src/klingai-v4-tasks.ts:94"
+  ],
+  [
+   "findRow packages/google-vertex/src/google-vertex-model-matrix.ts:747",
+   "getOwn packages/ai/src/util/get-own.ts:11",
+   "getOwn packages/harness/src/agent/internal/get-own.ts:1"
+  ],
+  [
+   "foldName packages/harness/src/agent/v2/internal/match-file-path-glob.ts:109",
+   "foldName packages/harness/src/utils/write-protected-path-matching.ts:110",
+   "normalizeSkillNameKey packages/harness/src/utils/v2/merge-skills.ts:7"
+  ],
+  [
+   "formatConstraintValue packages/anthropic/src/sanitize-json-schema.ts:197",
+   "toText packages/harness-claude-code/src/claude-code-host-tools.ts:437",
+   "toText packages/harness-codex/src/codex-host-tools.ts:455"
+  ],
+  [
+   "getHttpStatusCode packages/ai/src/prompt/normalize-stream-provider-error.ts:118",
+   "getHttpStatusCode packages/deepseek/src/chat/deepseek-chat-language-model.ts:139",
+   "getHttpStatusCode packages/xai/src/responses/xai-responses-language-model.ts:129"
+  ],
+  [
+   "isAscii packages/amazon-bedrock/src/amazon-bedrock-sigv4-fetch.ts:118",
+   "isAscii packages/anthropic-aws/src/anthropic-aws-fetch.ts:114",
+   "isAsciiSegment packages/harness/src/utils/write-protected-path-matching.ts:96"
+  ],
+  [
+   "isAudioFile packages/bytedance/src/bytedance-video-model.ts:130",
+   "isAudioFile packages/klingai/src/klingai-v4-video.ts:83",
+   "isAudioReference packages/xai/src/xai-video-model.ts:86"
+  ],
+  [
+   "isError packages/ai/src/prompt/normalize-stream-provider-error.ts:97",
+   "isError packages/provider-utils/src/speech-stream-envelope.ts:263",
+   "isError packages/provider-utils/src/transcription-stream-envelope.ts:203"
+  ],
+  [
+   "isString packages/code-mode/src/tool-prompt.ts:810",
+   "isString packages/provider-utils/src/speech-stream-envelope.ts:352",
+   "isString packages/provider-utils/src/transcription-stream-envelope.ts:313"
+  ],
+  [
+   "nonImageFrameMediaType packages/black-forest-labs/src/black-forest-labs-video-model.ts:221",
+   "nonImageFrameMediaType packages/meta/src/meta-video-model.ts:287",
+   "nonImageFrameMediaType packages/minimax/src/minimax-video-model.ts:121"
+  ],
+  [
+   "parseDurationSeconds packages/google-vertex/src/google-vertex-transcription-model.ts:44",
+   "parseOffsetSeconds packages/google-vertex/src/gemini-transcription/google-vertex-gemini-transcription-model.ts:796",
+   "parseOffsetSeconds packages/google/src/transcription/google-transcription-model.ts:748"
+  ],
+  [
+   "toJSONValue packages/harness-claude-code/src/to-json-value.ts:16",
+   "toJSONValue packages/harness-pi/src/to-json-value.ts:19",
+   "toPiJsonValue packages/harness-pi/src/to-json-value.ts:52"
+  ],
+  [
+   "base64url packages/google-vertex/src/edge/google-vertex-auth-edge.ts:63",
+   "base64url packages/klingai/src/klingai-auth.ts:7"
+  ],
+  [
+   "buildLoginToken packages/harness-codex/src/codex-auth.ts:184",
+   "buildLoginToken packages/harness-fx/src/fx-auth.ts:201"
+  ],
+  [
+   "builtinToolNameFromCallType packages/google/src/interactions/build-google-interactions-stream-transform.ts:50",
+   "builtinToolNameFromCallType packages/google/src/interactions/parse-google-interactions-outputs.ts:78"
+  ],
+  [
+   "builtinToolNameFromResultType packages/google/src/interactions/build-google-interactions-stream-transform.ts:54",
+   "builtinToolNameFromResultType packages/google/src/interactions/parse-google-interactions-outputs.ts:82"
+  ],
+  [
+   "calculateOutputChunkTimingStats packages/ai/src/generate-text/stream-language-model-call.ts:880",
+   "calculateOutputChunkTimingStats packages/harness/src/agent/v2/internal/step-performance.ts:207"
+  ],
+  [
+   "clone packages/harness/src/agent/v2/internal/create-drive-context.ts:76",
+   "cloneValue packages/harness/src/agent/v2/in-memory-world.ts:2114"
+  ],
+  [
+   "cloneAgentDefinitions packages/harness-claude-code/src/claude-code-drive.ts:2978",
+   "cloneAgents packages/harness-claude-code/src/claude-code-harness.ts:294"
+  ],
+  [
+   "cloneMetadata packages/react/src/chat.react.ts:10",
+   "cloneMetadata packages/vue/src/use-chat.ts:21"
+  ],
+  [
+   "compactJson packages/tencent/src/tencent-vod-video.ts:252",
+   "removeUndefinedEntries packages/provider-utils/src/remove-undefined-entries.ts:6"
+  ],
+  [
+   "dedupeToolNames packages/harness/src/agent/internal/tool-filtering.ts:83",
+   "dedupeToolNames packages/harness/src/agent/v2/internal/tool-filtering.ts:114"
+  ],
+  [
+   "encodeHarnessPathSegment packages/harness/src/utils/harness-state-directory-path.ts:34",
+   "encodeHarnessPathSegment packages/harness/src/utils/v2/harness-state-directory.ts:17"
+  ],
+  [
+   "formatFileUrl packages/alibaba/src/convert-to-alibaba-chat-messages.ts:14",
+   "formatFileUrl packages/mistral/src/convert-to-mistral-chat-messages.ts:21"
+  ],
+  [
+   "formatStreamError packages/tui/src/agent-tui-runner.ts:676",
+   "formatStreamError packages/tui/src/tui/terminal-renderer.ts:999"
+  ],
+  [
+   "getBuiltinToolFilteringDenialReason packages/harness-deepagents/src/bridge/tool-filtering.ts:29",
+   "getHarnessV1BuiltinToolFilteringDenialReason packages/harness/src/v1/harness-v1-tool-filtering.ts:21"
+  ],
+  [
+   "getEventTimestamp packages/otel/src/open-telemetry.ts:144",
+   "getTimestamp packages/workflow/src/workflow-agent-telemetry.ts:353"
+  ],
+  [
+   "getInputReferences packages/google-vertex/src/google-vertex-video-model.ts:63",
+   "getInputReferences packages/google/src/google-video-model.ts:65"
+  ],
+  [
+   "getLiveWebSocketURL packages/google/src/speech-translation/google-speech-translation-model.ts:45",
+   "getLiveWebSocketURL packages/google/src/transcription/google-transcription-model.ts:57"
+  ],
+  [
+   "getMessage packages/harness-claude-code/src/claude-code-drive.ts:2964",
+   "getMessage packages/harness-codex/src/codex-drive.ts:3477"
+  ],
+  [
+   "getNonEmptyString packages/google/src/interactions/convert-to-google-interactions-input.ts:655",
+   "nonEmptyString packages/harness-acp/src/v1/bridge/resolve-acp-model-id.ts:45"
+  ],
+  [
+   "getOpenAIRealtimeConnection packages/openai/src/speech-translation/openai-speech-translation-model.ts:372",
+   "getOpenAIRealtimeConnection packages/openai/src/transcription/openai-transcription-model.ts:700"
+  ],
+  [
+   "getProviderOptionsName packages/anthropic/src/anthropic-language-model.ts:297",
+   "stripFileExtension packages/provider-utils/src/strip-file-extension.ts:9"
+  ],
+  [
+   "getResponseMetadata packages/openai-compatible/src/chat/get-response-metadata.ts:3",
+   "getResponseMetadata packages/openai/src/chat/get-response-metadata.ts:3"
+  ],
+  [
+   "getString packages/ai/src/prompt/normalize-stream-provider-error.ts:104",
+   "getStringOption packages/deepseek/src/responses/convert-to-deepseek-responses-input.ts:266"
+  ],
+  [
+   "getStringOrNumber packages/ai/src/prompt/normalize-stream-provider-error.ts:108",
+   "getStringOrNumber packages/openai/src/openai-stream-error.ts:271"
+  ],
+  [
+   "getTurnKey packages/harness-claude-code/src/claude-code-drive.ts:2934",
+   "getTurnKey packages/harness-codex/src/codex-drive.ts:3447"
+  ],
+  [
+   "isAbsoluteSandboxHomeDir packages/harness/src/utils/sandbox-home-dir.ts:86",
+   "isAbsoluteSandboxPath packages/harness/src/agent/v2/internal/sandbox-path.ts:57"
+  ],
+  [
+   "isAstNode packages/harness/src/next/discover-durable-agent-modules.ts:48",
+   "isWarning packages/provider-utils/src/transcription-stream-envelope.ts:328"
+  ],
+  [
+   "isBuiltinToolOutput packages/harness-fx/src/fx-tool-results.ts:77",
+   "isFxToolOutput packages/harness-fx/src/fx-tool-paths.ts:174"
+  ],
+  [
+   "isCodexChatgptAuthMode packages/harness-codex/src/codex-auth.ts:208",
+   "isCodexChatgptAuthMode packages/harness-fx/src/fx-auth.ts:326"
+  ],
+  [
+   "isCustomReasoning packages/harness/src/utils/v2/map-reasoning-to-harness-effort.ts:21",
+   "isCustomReasoning packages/provider-utils/src/map-reasoning-to-provider.ts:23"
+  ],
+  [
+   "isDecisionStateParts packages/ai/src/decide/decision-state.ts:25",
+   "isDecisionStateParts packages/otel/src/stringify-for-telemetry.ts:64"
+  ],
+  [
+   "isFileNotFoundError packages/sandbox-just-bash/src/just-bash-sandbox-session.ts:408",
+   "isFileNotFoundError packages/sandbox-vercel/src/vercel-sandbox-session.ts:707"
+  ],
+  [
+   "isLiveTranscriptionModelId packages/google-vertex/src/gemini-transcription/google-vertex-gemini-transcription-model.ts:57",
+   "isLiveTranscriptionModelId packages/google/src/transcription/google-transcription-model.ts:64"
+  ],
+  [
+   "isMessageEvent packages/mcp/src/tool/mcp-http-transport.ts:38",
+   "isMessageEvent packages/mcp/src/tool/mcp-sse-transport.ts:20"
+  ],
+  [
+   "isOptional packages/provider-utils/src/speech-stream-envelope.ts:356",
+   "isOptional packages/provider-utils/src/transcription-stream-envelope.ts:321"
+  ],
+  [
+   "isRecord packages/harness/src/bridge/is-record.ts:7",
+   "isRecord packages/provider-utils/src/is-record.ts:4"
+  ],
+  [
+   "isSameValue packages/google/src/realtime/interactions/google-interactions-realtime-event-mapper.ts:155",
+   "jsonEqual packages/code-mode/src/interrupt-continuation.ts:164"
+  ],
+  [
+   "isStatementOrVarDecl packages/codemod/src/codemods/v5/not-implemented/move-tool-invocations-to-parts.ts:8",
+   "isStatementOrVarDecl packages/codemod/src/codemods/v5/not-implemented/pattern.ts:48"
+  ],
+  [
+   "mapAnthropicResponseContextManagement packages/anthropic/src/anthropic-batch.ts:1180",
+   "mapAnthropicResponseContextManagement packages/anthropic/src/anthropic-language-model.ts:4029"
+  ],
+  [
+   "mapResponseUsage packages/openai/src/realtime/openai-realtime-event-mapper.ts:283",
+   "mapResponseUsage packages/xai/src/realtime/xai-realtime-event-mapper.ts:266"
+  ],
+  [
+   "mapTranscriptionUsage packages/openai/src/realtime/openai-realtime-event-mapper.ts:309",
+   "mapTranscriptionUsage packages/xai/src/realtime/xai-realtime-event-mapper.ts:292"
+  ],
+  [
+   "parseAndValidateRecipe tools/durable-harness-e2e/test-structured-output.mts:263",
+   "parseAndValidateRecipe tools/harness-e2e/test-structured-output.mts:48"
+  ],
+  [
+   "parseEnvList packages/harness/src/bridge/index.ts:229",
+   "parseList packages/harness/src/agent/internal/resolve-observability.ts:14"
+  ],
+  [
+   "parseJsonRecordSync packages/harness-fx/src/fx-auth.ts:136",
+   "safeParseJsonSync packages/harness-opencode/src/opencode-auth.ts:45"
+  ],
+  [
+   "parseResolution packages/topaz/src/topaz-video-model.ts:652",
+   "parseSize packages/topaz/src/topaz-image-model.ts:432"
+  ],
+  [
+   "quotePosixShellArg packages/harness/src/agent/v2/internal/resolve-sandbox-canonical-paths.ts:82",
+   "shellQuote packages/harness/src/utils/v2/work-dir-path.ts:111"
+  ],
+  [
+   "shouldRecord packages/otel/src/legacy-open-telemetry.ts:79",
+   "shouldRecord packages/otel/src/select-attributes.ts:13"
+  ],
+  [
+   "slugify skills/adr-skill/scripts/bootstrap_adr.js:84",
+   "slugify skills/adr-skill/scripts/new_adr.js:19"
+  ],
+  [
+   "toAnthropicToolInput packages/anthropic/src/convert-to-anthropic-prompt.ts:1957",
+   "toBedrockToolInput packages/amazon-bedrock/src/convert-to-amazon-bedrock-chat-messages.ts:765"
+  ],
+  [
+   "toBase64url packages/ai/src/util/canonical-hash.ts:30",
+   "toBase64url packages/mcp/src/tool/mcp-app-fingerprint.ts:30"
+  ],
+  [
+   "toCommonName packages/harness-deepagents/src/bridge/approvals.ts:39",
+   "toCommonName packages/harness-deepagents/src/bridge/create-emit-stream-event.ts:82"
+  ],
+  [
+   "toPosix skills/adr-skill/scripts/bootstrap_adr.js:94",
+   "toPosix skills/adr-skill/scripts/new_adr.js:29"
+  ],
+  [
+   "toPromptSubmission packages/harness-fx/src/fx-log-state.ts:280",
+   "toPromptSubmission packages/harness-pi/src/pi-log-state.ts:190"
+  ],
+  [
+   "toText packages/google/src/google-decision-model.ts:374",
+   "toText packages/openai/src/openai-decision-model.ts:364"
+  ],
+  [
+   "toWindowsExtendedLengthPath packages/harness-codex/src/codex-auth.ts:392",
+   "toWindowsExtendedLengthPath packages/harness-fx/src/fx-auth.ts:606"
+  ],
+  [
+   "tokenize packages/ai/src/tool-search/prepare-tool-search.ts:215",
+   "tokenize packages/harness-ai-sdk/src/builtin-tools/tool-search-tool.ts:160"
+  ],
+  [
+   "toolCapabilities packages/deepinfra/src/deepinfra-model-catalog.ts:79",
+   "toolCapabilities packages/togetherai/src/togetherai-model-catalog.ts:91"
+  ],
+  [
+   "validateLiveInputAudioFormat packages/google-vertex/src/gemini-transcription/google-vertex-gemini-transcription-model.ts:780",
+   "validateLiveInputAudioFormat packages/google/src/transcription/google-transcription-model.ts:756"
+  ],
+  [
+   "validateMultimodalContentLength packages/google-vertex/src/google-vertex-embedding-model.ts:305",
+   "validateMultimodalContentLength packages/google/src/google-embedding-model.ts:224"
+  ]
+ ],
+ "drifted": [
+  [
+   "isAbortError packages/harness-ai-sdk/src/ai-sdk-drive.ts:322",
+   "isAbortError packages/harness-cline/src/cline-session.ts:141",
+   "isAbortError packages/provider-utils/src/is-abort-error.ts:1"
+  ],
+  [
+   "prepareTools packages/alibaba/src/alibaba-prepare-tools.ts:11",
+   "prepareTools packages/cohere/src/cohere-prepare-tools.ts:8",
+   "prepareTools packages/mistral/src/mistral-prepare-tools.ts:8"
+  ],
+  [
+   "canonicalJSON packages/ai/src/util/canonical-hash.ts:10",
+   "canonicalJSON packages/mcp/src/tool/mcp-app-fingerprint.ts:16"
+  ],
+  [
+   "canonicalizeJSON packages/harness-acp/src/v1/bridge/canonical-json-fingerprint.ts:5",
+   "sortIdentityValue packages/harness-acp/src/acp-auth.ts:267"
+  ],
+  [
+   "compact packages/tencent/src/tencent-tokenhub-video.ts:39",
+   "removeOnlyUndefined packages/fal/src/fal-image-model.ts:285"
+  ],
+  [
+   "convertInputReferenceImage packages/google-vertex/src/google-vertex-video-model.ts:107",
+   "convertInputReferenceImage packages/google/src/google-video-model.ts:137"
+  ],
+  [
+   "encodeCodexNativeDocument packages/harness-codex/src/codex-auth.ts:256",
+   "encodeCodexNativeDocument packages/harness-fx/src/fx-auth.ts:395"
+  ],
+  [
+   "errorMessage packages/policy-opa/src/opa/opa-policy.ts:383",
+   "getErrorMessage packages/code-mode/src/utils/serialization.ts:69"
+  ],
+  [
+   "findModelEntry packages/cohere/src/cohere-model-catalog.ts:800",
+   "findModelEntry packages/xai/src/xai-model-catalog.ts:521"
+  ],
+  [
+   "getGroqStreamErrorMetadata packages/groq/src/groq-chat-language-model.ts:68",
+   "getMoonshotAIStreamErrorMetadata packages/moonshotai/src/moonshotai-chat-language-model.ts:75"
+  ],
+  [
+   "getName packages/harness/src/next/discover-durable-agent-modules.ts:218",
+   "getPropertyName packages/codemod/src/codemods/v7/remove-experimental-active-tools.ts:3"
+  ],
+  [
+   "getPropertyName packages/codemod/src/codemods/v7/move-include-raw-chunks-to-include.ts:3",
+   "getPropertyName packages/codemod/src/codemods/v7/remove-experimental-active-tools.ts:3"
+  ],
+  [
+   "isAbortError packages/harness-cline/src/cline-session.ts:141",
+   "isAbortError packages/workflow-harness/src/run-harness-agent.ts:831"
+  ],
+  [
+   "isAstNode packages/harness/src/next/discover-durable-agent-modules.ts:48",
+   "isWarning packages/provider-utils/src/speech-stream-envelope.ts:378"
+  ],
+  [
+   "isFileNotFoundError packages/sandbox-just-bash/src/just-bash-sandbox-session.ts:408",
+   "isFileNotFoundError packages/sandbox-just-bash/src/utils.ts:118"
+  ],
+  [
+   "isNonEmptyString packages/harness-codex/src/codex-auth.ts:134",
+   "isNonEmptyString packages/harness-github-copilot/src/github-copilot-subscription.ts:304"
+  ],
+  [
+   "isProbability packages/ai/src/decide/validate-decision.ts:140",
+   "isTokenCount packages/deepgram/src/deepgram-transcription-provider-metadata.ts:272"
+  ],
+  [
+   "mapModelFinishReason packages/harness-cline/src/cline-utils.ts:78",
+   "toHarnessFinishReason packages/harness-claude-code/src/claude-code-usage.ts:48"
+  ],
+  [
+   "parseSize packages/azure/src/azure-mai-image-model.ts:197",
+   "parseSize packages/topaz/src/topaz-image-model.ts:432"
+  ],
+  [
+   "parseToolCallInput packages/google/src/convert-to-google-messages.ts:841",
+   "safeParseJson packages/devtools/src/viewer/client/utils.ts:241"
+  ],
+  [
+   "prepareTools packages/groq/src/groq-prepare-tools.ts:9",
+   "prepareTools packages/moonshotai/src/moonshotai-prepare-tools.ts:11"
+  ],
+  [
+   "redactAnthropicMcpServers packages/gateway/src/redact-gateway-request-credentials.ts:72",
+   "redactMcpServers packages/anthropic/src/redact-anthropic-request-credentials.ts:51"
+  ],
+  [
+   "resolveGatewayRealtimeApi packages/gateway/src/gateway-provider.ts:1003",
+   "resolveRealtimeApi packages/openai/src/realtime/openai-realtime-factory.ts:37"
+  ],
+  [
+   "securityQuote packages/harness-codex/src/codex-auth.ts:440",
+   "securityQuote packages/harness-fx/src/fx-auth.ts:653"
+  ],
+  [
+   "supportsJsonSchemaOutput packages/alibaba/src/supports-json-schema-output.ts:2",
+   "supportsPreservedThinking packages/alibaba/src/supports-preserved-thinking.ts:2"
+  ],
+  [
+   "toCamelCase packages/gateway/src/gateway-model-catalog-options.ts:514",
+   "toCamelCase packages/openai-compatible/src/utils/to-camel-case.ts:3"
+  ],
+  [
+   "toHarnessQuestionsInput packages/harness-claude-code/src/claude-code-question-tool.ts:171",
+   "toHarnessQuestionsInput packages/harness-opencode/src/opencode-question-tool.ts:125"
+  ],
+  [
+   "tokenize packages/ai/src/tool-search/prepare-tool-search.ts:215",
+   "tokenize packages/harness-pi/src/pi-tool-search.ts:106"
+  ]
+ ]
+}

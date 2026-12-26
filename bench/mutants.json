@@ -2,53 +2,53 @@
   "excalidraw": {
     "number": {
       "noticed": 384,
-      "unsure": 28,
-      "missed": 16
+      "unsure": 37,
+      "missed": 7
     },
     "method": {
       "noticed": 131,
-      "unsure": 19,
-      "missed": 27
+      "unsure": 23,
+      "missed": 23
     },
     "sums": {
-      "noticed": 338,
-      "unsure": 14,
-      "missed": 5
+      "noticed": 337,
+      "unsure": 17,
+      "missed": 2
     },
     "and, or": {
       "noticed": 173,
-      "unsure": 34,
-      "missed": 12
+      "unsure": 39,
+      "missed": 7
     },
     "text": {
       "noticed": 187,
-      "unsure": 20,
-      "missed": 13
+      "unsure": 29,
+      "missed": 4
     },
     "equal or not": {
       "noticed": 192,
-      "unsure": 16,
-      "missed": 9
+      "unsure": 25,
+      "missed": 0
     },
     "one off": {
       "noticed": 110,
-      "unsure": 14,
-      "missed": 21
+      "unsure": 20,
+      "missed": 15
     },
     "pattern": {
       "noticed": 23,
-      "unsure": 3,
-      "missed": 3
+      "unsure": 4,
+      "missed": 2
     },
     "guard left out": {
       "noticed": 109,
-      "unsure": 17,
-      "missed": 11
+      "unsure": 23,
+      "missed": 5
     },
     "not": {
       "noticed": 69,
-      "unsure": 10,
-      "missed": 2
+      "unsure": 12,
+      "missed": 0
     },
     "?.": {
       "noticed": 18,
@@ -57,8 +57,8 @@
     },
     "step left out": {
       "noticed": 8,
-      "unsure": 0,
-      "missed": 2
+      "unsure": 1,
+      "missed": 1
     }
   }
 }

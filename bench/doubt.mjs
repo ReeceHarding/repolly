@@ -4,6 +4,7 @@
 //   npm run bench:doubt -- --n=50000 cline
 import { crossExaminer } from '../lib/cross.mjs'
 import { load } from '../lib/index.mjs'
+import { onlyRounding } from '../lib/print.mjs'
 import { scanner } from '../lib/scan.mjs'
 import { chosen, fetchRepo, label } from './repos.mjs'
 
@@ -12,6 +13,7 @@ const n = Number(args.find((a) => a.startsWith('--n='))?.slice(4) ?? 20000)
 let all = 0
 let broken = 0
 let slow = 0
+let rounded = 0
 for (const r of chosen(args)) {
   const ix = load(fetchRepo(r))
   if (!ix) {
@@ -24,17 +26,20 @@ for (const r of chosen(args)) {
     return { n: Math.max(...fns.map((f) => f.forms[0].n)), fns }
   })
   const bad = await crossExaminer(scanner(ix.root), ix.dir).torment(groups, n)
-  const wrong = bad.filter((x) => x.show)
+  const differ = bad.filter((x) => x.show)
+  // One of them says 9999.00005 and the other 9999.00005001, because they get there in different ways.
+  const wrong = differ.filter((x) => !x.show.every(onlyRounding))
   all += groups.length
   broken += wrong.length
-  slow += bad.length - wrong.length
+  slow += bad.length - differ.length
+  rounded += differ.length - wrong.length
   console.log(
-    `${r.id.padEnd(15)} ${String(groups.length).padStart(4)} flocks, ${wrong.length} proved wrong${bad.length > wrong.length ? `, ${bad.length - wrong.length} too slow to finish` : ''}`,
+    `${r.id.padEnd(15)} ${String(groups.length).padStart(4)} flocks, ${wrong.length} proved wrong${differ.length > wrong.length ? `, ${differ.length - wrong.length} only in the last digits of a number` : ''}${bad.length > differ.length ? `, ${bad.length - differ.length} too slow to finish` : ''}`,
   )
   for (const { fns, show } of wrong)
     console.log(`  ${fns.map(label).join('\n  ')}\n    ${JSON.stringify(show[0]).slice(0, 400)}`)
 }
 console.log(
-  `${broken} of ${all - slow} flocks proved wrong by ${n.toLocaleString('en-US')} more questions each.${slow ? ` ${slow} more were too slow to finish.` : ''}`,
+  `${broken} of ${all - slow} flocks proved wrong by ${n.toLocaleString('en-US')} more questions each.${rounded ? ` ${rounded} more only differ in the last digits of a number.` : ''}${slow ? ` ${slow} more were too slow to finish.` : ''}`,
 )
 process.exit(broken ? 1 : 0)

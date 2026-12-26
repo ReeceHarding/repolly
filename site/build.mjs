@@ -13,9 +13,10 @@ import {
 import { join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { chosen, fetchRepo } from '../bench/repos.mjs'
-import { real } from '../lib/index.mjs'
+import { hear } from '../lib/find.mjs'
+import { load, real } from '../lib/index.mjs'
 import { cacheDir } from '../lib/lock.mjs'
-import { page, pageData } from '../lib/report.mjs'
+import { js, page, pageData } from '../lib/report.mjs'
 
 const HERE = fileURLToPath(new URL('.', import.meta.url))
 const args = process.argv.slice(2)
@@ -29,8 +30,9 @@ mkdirSync(join(OUT, 'licenses'))
 // their own.
 const free = (r, file) => /^(MIT|Apache-2\.0)$/.test(r.license) && !/(^|\/)ee\//.test(file)
 const hide = (r, data) => {
-  for (const c of [...data.flocks.flatMap((g) => g.code), ...data.drift.flatMap((q) => q.versions)])
-    if (!free(r, (Array.isArray(c.at[0]) ? c.at[0] : c.at)[1])) c.text = null
+  for (const c of data.flocks.flatMap((g) => g.code)) if (!free(r, c.at[1])) c.text = null
+  for (const v of data.drift.flatMap((q) => q.versions))
+    if (!free(r, data.files[data.fns[v.who[0]][0]])) v.text = null
   return data
 }
 
@@ -43,7 +45,9 @@ for (const r of repos) {
     process.exit(1)
   }
   const ix = JSON.parse(readFileSync(file, 'utf8'))
-  const data = hide(r, { ...pageData({ ...ix, remote: r.repo, sha: r.sha }), root: '' })
+  const now = load(ix.root)
+  const hello = now ? await hear({ fns: now.fns, ix: now }, 'Hello, World!') : []
+  const data = hide(r, { ...pageData({ ...ix, remote: r.repo, sha: r.sha }, hello), root: '' })
   if (free(r, '')) {
     const papers = readdirSync(ix.root)
       .filter((f) => /^(licen[sc]e|notice)/i.test(f))
@@ -65,7 +69,7 @@ for (const r of repos) {
     drift: data.drift.length,
   })
   for (const g of data.flocks)
-    for (const [name] of g.at) {
+    for (const name of g.who.map((i) => data.fns[i][1])) {
       const e = names.get(name) ?? { n: 0, repos: new Set() }
       e.n++
       e.repos.add(r.id)
@@ -78,7 +82,6 @@ const parts = Object.fromEntries(
     .slice(1)
     .reduce((out, x, i, list) => (i % 2 ? out : [...out, [x, list[i + 1]]]), []),
 )
-const js = (x) => JSON.stringify(x).replaceAll('<', '\\u003c')
 const often = [...names]
   .map(([name, e]) => [name, e.n, e.repos.size])
   .sort((a, b) => b[1] - a[1])
@@ -96,14 +99,25 @@ const swap = (from, to) => {
 }
 swap(
   '<title>repolly</title>',
-  `<title>repolly: this function already exists</title>
-<meta name="description" content="Runs the functions in your JavaScript or TypeScript repo and compares their answers. Finds copies, copies that drifted apart, and what a change really changed.">
+  `<title>repolly: find duplicate functions in JavaScript and TypeScript</title>
+<meta name="description" content="Finds duplicate functions in JavaScript and TypeScript by running them and comparing their answers. Also finds copies that drifted apart, and shows which answers a change has really changed.">
 <meta property="og:title" content="This function already exists">
-<meta property="og:description" content="repolly runs the functions in your repo and compares their answers.">
-<meta property="og:image" content="https://datonefeed.github.io/repolly/social.png">
+<meta property="og:description" content="repolly finds duplicate functions by running them. Every bird is a function, and copies fly together.">
+<meta property="og:image" content="https://datonefeed.github.io/repolly/social.jpg">
 <meta name="twitter:card" content="summary_large_image">`,
 )
 swap('<h1 id="head"></h1>', '<h2 id="head"></h2>')
+swap(
+  '<button type="button" id="snap"',
+  '<a id="star" class="glass" href="https://github.com/datonefeed/repolly"><svg class="i"><use href="#i-star"/></svg><span>GitHub</span></a><button type="button" id="snap"',
+)
+swap(
+  '</defs>',
+  `<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.800 2.500 5.200 5.700.700-4.200 3.900 1.100 5.600-5.100-2.800-5.100 2.800L8 13.600 3.800 9.700l5.700-.700z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.500" y="8.500" width="11.500" height="11.500" rx="2.800"/><path d="M15.500 5.400A2.800 2.800 0 0 0 13 4H6.800A2.800 2.800 0 0 0 4 6.800V13a2.800 2.800 0 0 0 1.400 2.400"/></symbol>
+<symbol id="i-done" viewBox="0 0 24 24"><path d="m5 12.500 4.700 4.700L19.500 7.300"/></symbol>
+</defs>`,
+)
 const shown = repos.filter((r) => free(r, '')).map((r) => `<a href="licenses/${r.id}.txt">${r.name}</a>`)
 swap(
   '<p><a href="https://github.com/datonefeed/repolly">github.com/datonefeed/repolly</a></p>',
@@ -111,7 +125,7 @@ swap(
 <p><a href="https://github.com/datonefeed/repolly">github.com/datonefeed/repolly</a></p>`,
 )
 writeFileSync(join(OUT, 'index.html'), html)
-if (existsSync(join(HERE, 'social.png'))) copyFileSync(join(HERE, 'social.png'), join(OUT, 'social.png'))
+if (existsSync(join(HERE, 'social.jpg'))) copyFileSync(join(HERE, 'social.jpg'), join(OUT, 'social.jpg'))
 writeFileSync(join(OUT, '.nojekyll'), '')
 
 const sum = (k) => all.reduce((n, r) => n + r[k], 0)

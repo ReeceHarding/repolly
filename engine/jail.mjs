@@ -1,10 +1,12 @@
 // The interview room. Everything a function could reach outside itself (network, clock, browser, processes)
 // is replaced. A function that touches any of it has that question thrown out. Nothing is guessed.
-import { createHash } from 'node:crypto'
+import crypto, { createHash } from 'node:crypto'
 import { readFileSync, writeSync } from 'node:fs'
+import { syncBuiltinESMExports } from 'node:module'
 import { pathToFileURL } from 'node:url'
+import { types } from 'node:util'
 import { calls, makeLive } from './live.mjs'
-import { STAND_IN } from './ser.mjs'
+import { STAND_IN, written } from './ser.mjs'
 import { fits, values } from './shapes.mjs'
 import { NOW } from './values.mjs'
 
@@ -16,6 +18,7 @@ process.argv = ['node', 'x.js']
 const S = (globalThis.__repolly = {
   armed: false,
   touched: false,
+  tired: false,
   windows: false,
   moved: [],
   steps: 0,
@@ -40,12 +43,57 @@ class FakeDate extends Date {
   }
 }
 globalThis.Date = FakeDate
+const clock = performance.now.bind(performance)
+const usage = process.cpuUsage.bind(process)
+performance.now = () => 1000
+// Every Response has a WeakRef in it, and those are only let go of when Node gets to do something else for a moment.
+// Without that, a few functions that make them use up all the memory there is.
+const soon = setImmediate
+export const breath = () => new Promise((r) => soon(r))
 let seed = 1
 export const sameDice = () => (seed = 1)
 Math.random = () => {
   seed = (seed * 48271) % 2147483647
   return seed / 2147483647
 }
+// node:crypto and the crypto of the browser roll the same dice. The real one is asked as well, because it says no to
+// some questions.
+const dice = Math.random
+const shuffle = (view, from = 0, size = view.byteLength - from) => {
+  const bytes =
+    view instanceof ArrayBuffer
+      ? new Uint8Array(view)
+      : new Uint8Array(view.buffer, view.byteOffset, view.byteLength)
+  for (let i = from; i < from + size; i++) bytes[i] = Math.floor(dice() * 256)
+  return view
+}
+const uuid = () => {
+  const s = shuffle(Buffer.alloc(16)).toString('hex')
+  return `${s.slice(0, 8)}-${s.slice(8, 12)}-4${s.slice(13, 16)}-${'89ab'[parseInt(s[16], 16) % 4]}${s.slice(17, 20)}-${s.slice(20)}`
+}
+const { randomBytes, randomFillSync, randomInt } = crypto
+const { getRandomValues } = Crypto.prototype
+for (const [k, value] of Object.entries({
+  randomBytes: (n, then) => (then ? trip() : shuffle(randomBytes(n))),
+  randomFillSync: (view, ...where) => {
+    const unit = view?.BYTES_PER_ELEMENT ?? 1
+    return shuffle(randomFillSync(view, ...where), ...where.map((n) => n * unit))
+  },
+  randomFill: () => trip(),
+  pseudoRandomBytes: (n) => shuffle(randomBytes(n)),
+  randomInt: (a, b, then) => {
+    if (typeof b === 'function' || then) return trip()
+    const [low, high] = b === undefined ? [0, a] : [a, b]
+    randomInt(low, high)
+    return low + Math.floor(dice() * (high - low))
+  },
+  randomUUID: uuid,
+  getRandomValues: (view) => shuffle(Reflect.apply(getRandomValues, globalThis.crypto, [view])),
+}))
+  for (const at of [crypto, Crypto.prototype])
+    if (Object.getOwnPropertyDescriptor(at, k)?.configurable)
+      Object.defineProperty(at, k, { value, writable: true, configurable: true, enumerable: true })
+syncBuiltinESMExports()
 
 // Whatever a function takes from the computer it runs on is fixed here: Linux, American English. Every other
 // question of the second round is asked on a Windows computer in Turkey, where 1,234.5 is written 1.234,5, a small I
@@ -78,12 +126,26 @@ const compare = String.prototype.localeCompare
 String.prototype.localeCompare = function (other, ...a) {
   return Reflect.apply(compare, this, [other, ...orHere(a)])
 }
+// const money = new Intl.NumberFormat() at the top of a file is made at home, while the file loads, and it has to come
+// along on the journey.
+const travelling = (make) => {
+  const at = new Map()
+  const here = () => at.get(place) ?? at.set(place, make()).get(place)
+  return new Proxy(here(), {
+    get: (_, k) => {
+      const v = here()[k]
+      return typeof v === 'function' ? (...a) => Reflect.apply(here()[k], here(), a) : v
+    },
+  })
+}
 for (const k of Object.getOwnPropertyNames(Intl))
-  if (/^[A-Z]/.test(k) && k !== 'Locale' && typeof Intl[k] === 'function')
+  if (/^[A-Z]/.test(k) && k !== 'Locale' && typeof Intl[k] === 'function') {
+    const wherever = (a, make) => (S.armed || orHere(a)[0] === a[0] ? make() : travelling(make))
     Intl[k] = new Proxy(Intl[k], {
-      construct: (t, a, n) => Reflect.construct(t, orHere(a), n),
-      apply: (t, self, a) => Reflect.apply(t, self, orHere(a)),
+      construct: (t, a, n) => wherever(a, () => Reflect.construct(t, orHere(a), n)),
+      apply: (t, self, a) => wherever(a, () => Reflect.apply(t, self, orHere(a))),
     })
+  }
 
 const hole = () =>
   new Proxy(function () {}, {
@@ -96,7 +158,8 @@ const hole = () =>
       }
       if (k === Symbol.iterator) return function* () {}
       trip()
-      return hole()
+      // Node asks for symbols of its own to see whether something is a key, say. If the answer is yes, it crashes.
+      return typeof k !== 'symbol' ? hole() : /ispose/.test(k.description) ? () => {} : undefined
     },
     apply() {
       trip()
@@ -125,7 +188,22 @@ let marks = new Map()
 let file = -1
 let spots = []
 const news = []
+// Work is counted and not timed: every mark in the code, every round of a loop, every part of an answer. A question
+// that takes too much of it is thrown out, and it is the same question on every computer.
+const WORK = 5_000_000
+const ROUNDS = 200_000
+// Whoever never comes to an end again and again gets less time to think about it.
+let patience = 1
+export const hurry = (often = 0) => (patience = often < 20 ? 1 : often < 200 ? 0.1 : 0.01)
+let work = 0
+let began = 0
+let end = Infinity
+const tire = () => {
+  if (S.armed) S.tired = true
+  trip()
+}
 globalThis.__repollyHit = (f, k) => {
+  if (++work > end) tire()
   if (f !== file) {
     file = f
     spots = marks.get(f) ?? marks.set(f, []).get(f)
@@ -159,6 +237,33 @@ export const takeMarks = () => {
   file = -1
   return all
 }
+// new RegExp(`${prefix}\\s+${name}`): what it looks like in the end is only known here. So it says when it is used, and
+// the first round tells the parent, who makes questions out of it. The ones made while the files load are always the
+// same. The others may be made from the question itself, and only count when they come up again and again.
+let patterns = new Map()
+const { exec, [Symbol.split]: split, [Symbol.matchAll]: matchAll } = RegExp.prototype
+globalThis.__repollyPattern = (re) => {
+  if (!(re instanceof RegExp)) return re
+  const times = S.armed ? 1 : 1000
+  const using = (real) =>
+    function (...a) {
+      const id = `/${this.source}/${this.flags}`
+      if (S.armed && id.length < 1500) patterns.set(id, (patterns.get(id) ?? 0) + times)
+      return Reflect.apply(real, this, a)
+    }
+  for (const [k, real] of [
+    ['exec', exec],
+    [Symbol.split, split],
+    [Symbol.matchAll, matchAll],
+  ])
+    Object.defineProperty(re, k, { value: using(real), writable: true, configurable: true })
+  return re
+}
+export const takePatterns = () => {
+  const all = [...patterns].filter(([, n]) => n >= 20).map(([id]) => id)
+  patterns = new Map()
+  return all.length > 6 ? [] : all
+}
 // import(name), where the name is not written down. It could be anything.
 globalThis.__repollyImport = () => {
   trip()
@@ -166,9 +271,9 @@ globalThis.__repollyImport = () => {
 }
 // Every loop in the repo's code counts its rounds here. A question that leads to an endless loop is thrown out, after
 // the same number of rounds on every computer.
-const ROUNDS = 200_000
 globalThis.__repollyTick = () => {
-  if (S.armed && ++S.steps > ROUNDS) trip()
+  work++
+  if (S.armed && ++S.steps > ROUNDS * patience) tire()
 }
 globalThis.__repollyBase = (f) => {
   try {
@@ -186,6 +291,35 @@ globalThis.__repollyTry = (f) => {
 }
 
 globalThis.__repollySome = (f) => globalThis.__repollyTry(f) ?? hole()
+// Puts the functions of a CommonJS file among the things it hands out. When that is a stand-in, everybody else has the
+// same one, so it gets something in front of it instead.
+globalThis.__repollyHand = (module, get) => {
+  try {
+    const fns = get()
+    const all = module.exports
+    if (types.isProxy(all))
+      module.exports = new Proxy(all, { get: (t, k) => (Object.hasOwn(fns, k) ? fns[k] : t[k]) })
+    else
+      Object.defineProperties(
+        all,
+        Object.fromEntries(Object.entries(fns).map(([k, value]) => [k, { value }])),
+      )
+  } catch {}
+}
+// The same for scripts that wait for something while they load. Everything that really takes time is a stand-in, so
+// what has not come after a hundred turns never will.
+globalThis.__repollyTryLater = async (f) => {
+  const never = async () => {
+    for (let i = 0; i < 100; i++) await breath()
+    return hole()
+  }
+  try {
+    return await Promise.race([f(), never()])
+  } catch {
+    return hole()
+  }
+}
+globalThis.__repollySomeLater = async (f) => (await globalThis.__repollyTryLater(f)) ?? hole()
 
 // What a callback answers depends only on what it was asked.
 const pick = (text, n) => {
@@ -193,13 +327,22 @@ const pick = (text, n) => {
   for (let i = 0; i < text.length; i++) h = (h * 31 + text.charCodeAt(i)) % 1000003
   return h % n
 }
-const reply = ({ r, k }, args) => {
+const replies = new WeakMap()
+const repliesTo = (r) => {
   // Every object has a "constructor", which matters when an answer is used as a key.
   const list = [...values(r, 8), ...(fits(r, 'constructor') ? ['constructor'] : [])]
+  const all = { list, size: JSON.stringify(list).length / list.length }
+  replies.set(r, all)
+  return all
+}
+const reply = ({ r, k }, args) => {
+  const { list, size } = replies.get(r) ?? repliesTo(r)
   let text = ''
   try {
     text = JSON.stringify(args) ?? ''
   } catch {}
+  work += 20 + ((text.length + size) >> 3)
+  if (work > end) tire()
   return list[(pick(text, list.length) + k) % list.length]
 }
 export const live = makeLive(FakeDate, hole, reply)
@@ -257,10 +400,34 @@ for (const k of PROCESS.split(' '))
   try {
     Object.defineProperty(process, k, { value: () => trip(), writable: true, configurable: true })
   } catch {}
+for (const k of [
+  'hrtime',
+  'uptime',
+  'cpuUsage',
+  'memoryUsage',
+  'resourceUsage',
+  'constrainedMemory',
+  'availableMemory',
+])
+  Object.defineProperty(process, k, {
+    value: Object.assign(() => trip(), { bigint: () => trip(), rss: () => trip() }),
+  })
+// The same process on every computer, with nothing in it that says whose it is.
+for (const [k, value] of Object.entries({
+  pid: 4242,
+  ppid: 1,
+  arch: 'x64',
+  title: 'node',
+  execPath: '/usr/bin/node',
+  execArgv: [],
+  env: { PATH: '/usr/bin:/bin', HOME: '/home/me', LANG: 'en_US.UTF-8' },
+}))
+  Object.defineProperty(process, k, { value, writable: true, configurable: true })
 for (const k of ['stdout', 'stderr', 'stdin'])
   Object.defineProperty(process, k, { value: hole(), configurable: true })
-process.on('unhandledRejection', () => {})
-process.on('uncaughtException', () => {})
+// REPOLLY_DEBUG=2 shows what else goes wrong in here.
+for (const k of ['unhandledRejection', 'uncaughtException'])
+  process.on(k, (e) => job.debug && say({ debug: String(e?.stack ?? e).slice(0, 300), out: k }))
 process.exit = () => {
   trip()
 }
@@ -269,26 +436,26 @@ export const finish = () => {
   exit(0)
 }
 
-// Says it is still alive every 0.3 seconds, so that the parent only gives up when a single question hangs.
-// A function that is hopelessly slow is dropped, early if possible. Stopping halfway and keeping the rest
-// would make the result depend on how fast the machine is.
-export function stopwatch(limit, questions = 1) {
-  const start = performance.now()
+// Says when a function has done more work than it is given, and then it is dropped. Never halfway: keeping the answers
+// it gave so far would be another way to depend on luck. There is a clock as well, for work that nobody counts, but far
+// behind, and it only runs while we do. It also tells the parent every 0.3 seconds that we are still alive, so that a
+// child is only given up when a single question hangs.
+const busy = () => {
+  const { user, system } = usage()
+  return (user + system) / 1000
+}
+export function budget(most, limit) {
+  const from = work + written()
+  const start = clock()
+  const started = busy()
   let beat = start
-  let last = start
-  let n = 0
   return () => {
-    const now = performance.now()
-    const took = now - last
-    last = now
+    const now = clock()
     if (now - beat > 300) {
       beat = now
       say({ alive: 1 })
     }
-    const spent = now - start
-    return (
-      spent > limit || took > 500 || (++n > 4 && spent > 250 && (spent / (n - 1)) * questions > limit * 1.5)
-    )
+    return work + written() - from > most || (now - start > limit && busy() - started > limit)
   }
 }
 
@@ -299,12 +466,16 @@ export async function load(dir, out) {
   return loaded.get(url)
 }
 
-// Asks one question. Returns null if the function reached outside, or { o } or { e }.
-export function call(fn, args) {
+// Asks one question. Returns null if the function reached outside, or { o } or { e }. goOn: this still belongs to the
+// question before.
+export function call(fn, args, goOn) {
   S.touched = false
+  S.tired = false
   S.steps = 0
   S.armed = true
-  news.length = 0
+  began = work
+  end = work + WORK * patience
+  if (!goOn) news.length = 0
   let o, e
   try {
     o = fn(...args)
@@ -312,6 +483,7 @@ export function call(fn, args) {
     e = x ?? new Error('null')
   }
   S.armed = false
+  end = Infinity
   const outside =
     S.touched ||
     e instanceof Trip ||
@@ -322,4 +494,6 @@ export function call(fn, args) {
   throwOut()
   return null
 }
+export const wasTired = () => S.tired
+export const workedHard = (much) => S.tired || work - began > much
 export const digest = () => createHash('md5')

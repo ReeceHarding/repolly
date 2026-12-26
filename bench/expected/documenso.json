@@ -1,0 +1,17 @@
+{
+ "flocks": [
+  [
+   "adjustPositionForRotation packages/lib/server-only/pdf/insert-field-in-pdf-v1.ts:505",
+   "adjustPositionForRotation packages/lib/server-only/pdf/legacy-insert-field-in-pdf.ts:352"
+  ],
+  [
+   "buildPage scripts/generate-content-alignment-test-pdf.mjs:213",
+   "buildPage scripts/generate-overflow-test-pdf.mjs:210"
+  ],
+  [
+   "parseAdminRuleListValue packages/lib/utils/admin-rules.ts:45",
+   "parseTsaEnv packages/ee/server-only/signing/csc/tsa-resolver.ts:96"
+  ]
+ ],
+ "drifted": []
+}

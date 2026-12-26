@@ -1,13 +1,35 @@
 # Contributing
 
-The best thing you can send is a wrong flock: two functions repolly calls the same although they are not. Open an issue with both functions and an input that tells them apart. That becomes a test, and the questions get better for everybody.
+You do not have to write code to make repolly better. This is what helps, the quickest first.
 
-To change the code:
+## Prove it wrong
+
+Run it on a repo you know, open a flock and read the code. If you find an input on which two of its functions give different answers, [send it](https://github.com/datonefeed/repolly/issues/new?template=wrong-flock.yml). Nothing is worth more here: the question that was missing becomes a test, and from the next version on it is asked in every repo. Your name goes on [the list](README.md#prove-it-wrong).
+
+## Show what it found
+
+Post a picture of your sky in [Show and tell](https://github.com/datonefeed/repolly/discussions/categories/show-and-tell), or the strangest two functions that turned out to be the same.
+
+## Take a small task
+
+The issues with the label [good first issue](https://github.com/datonefeed/repolly/labels/good%20first%20issue) say which file to open and when the task is done. Leave a comment before you start, so that nobody writes the same thing twice.
+
+## Build one of the big ones
+
+[Help wanted](https://github.com/datonefeed/repolly/labels/help%20wanted) has the parts that are missing: methods of classes, async functions, other languages. Open a draft pull request early, so that we can talk about the way before you have gone all of it.
+
+## Working on the code
 
     npm install
-    npm test                         # about a minute
+    npm test                         # about two minutes
     npm run bench -- excalidraw      # a real repository, compared with the expected result
 
-[AGENTS.md](AGENTS.md) explains how a run goes from file to file, the rules that must hold, and the traps we fell into. It is written for people as much as for coding agents.
+[AGENTS.md](AGENTS.md) explains how a run goes from file to file, the rules that must hold, and the traps we fell into. It is written for people as much as for coding agents. Code from an agent is welcome, as long as you have read it and can answer questions about it.
 
-If a change makes flocks appear or disappear in the bench, read the code of every one of them before you save the new result with `--accept`. A flock too few is fine. A wrong one is not.
+Three things matter more than the rest:
+
+- **A wrong flock is worse than a missed one.** No condition gets looser to find more.
+- **A wrong flock becomes a test first,** and is fixed after that.
+- **When flocks come or go in the bench, read the code of every one of them** before you save the new result with `--accept`.
+
+We are [kind to each other](CODE_OF_CONDUCT.md).
