@@ -119,9 +119,9 @@ Nó chạy code trong repo của bạn nên code đó bị khoá lại: một ti
 
 ## Chưa làm được gì
 
-Hàm async, class, hàm nằm trong hàm khác, component React, và mọi thứ cần mạng, ổ đĩa hay màn hình. Ở một repo bình thường, nó hỏi được khoảng một nửa số hàm nằm ở cấp ngoài cùng của file. Chưa có ngôn ngữ nào ngoài JavaScript và TypeScript.
+Class, hàm nằm trong hàm khác, component React, và mọi thứ cần mạng, ổ đĩa hay màn hình. Ở một repo bình thường, nó hỏi được khoảng một nửa số hàm nằm ở cấp ngoài cùng của file. Chưa có ngôn ngữ nào ngoài JavaScript và TypeScript.
 
-[Hàm trong class](https://github.com/datonefeed/repolly/issues/1) sẽ làm trước, rồi tới [hàm async](https://github.com/datonefeed/repolly/issues/2). Bạn muốn nhận một phần không?
+[Hàm trong class](https://github.com/datonefeed/repolly/issues/1) sẽ làm trước. Bạn muốn nhận phần đó không?
 
 ## Chứng minh nó sai
 

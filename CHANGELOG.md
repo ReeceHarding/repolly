@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Async functions are asked as well. A rejection counts like an error that was thrown, and a function that hands back a promise is only ever compared as the same as others that do.
+
 ## 0.1.0
 
 First release.

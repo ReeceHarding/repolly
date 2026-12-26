@@ -34,9 +34,11 @@ const write = (x) => {
     return '?'
   }
 }
-const NOTHING = [() => {}, () => {}]
-const isPromise = (o) => o && typeof o === 'object' && typeof o.then === 'function'
 const isThing = (v) => v !== null && typeof v === 'object'
+
+// What a function handed back at once is dealt with at once, and only a promise is waited for. An await for nothing
+// would let whatever an earlier call left behind run in between, and that changes what some functions say.
+const once = (x, then) => (x instanceof Promise ? x.then(then) : then(x))
 
 // Questions for one signature, with what the input looks like before anybody touches it.
 const asked = new Map()
@@ -98,19 +100,18 @@ function nature(o, args) {
   return out
 }
 // One answer as text: what came back or was thrown, what happened to the input, which callbacks were called.
+// line is what gets compared: an answer that comes later is never the same as one that is there at once.
 function answer(fn, question, watchInput) {
   const args = question.q.map(live)
   calls.length = 0
-  const r = call(fn, args)
+  return once(call(fn, args), (r) => read(r, args, question, watchInput))
+}
+function read(r, args, question, watchInput) {
   if (!r) return null
-  if (isPromise(r.o)) {
-    r.o.then(...NOTHING)
-    throwOut()
-    return { promise: true }
-  }
   // To look at an answer is to run code as well: a getter, an iterator, a toJSON.
   const seen = call(
     () => {
+      if (r.later === 'thenable') cannotSee('thenable') // it has more to it than what it resolves to
       let text = r.e ? 'E:' + r.e.name + (byHand(r.e) ? ':' + r.e.message : '') : write(r.o)
       const out = text
       let changed = false
@@ -122,7 +123,8 @@ function answer(fn, question, watchInput) {
         }
       }
       if (calls.length) text += ' > ' + write(calls.slice(0, 50))
-      return { text, out, args, r, changed, sort: nature(r.o, question.things ? args : []) }
+      const line = r.later ? `${r.later} ${text}` : text
+      return { text, line, out, args, r, changed, sort: nature(r.o, question.things ? args : []) }
     },
     [],
     true,
@@ -179,9 +181,15 @@ function modest(fn, own = []) {
         fn,
         q.map((v) => live(scale(v, top))),
       )
-      grows.set(large, workedHard(LARGE / 10) || (Boolean(r) && isBulky(r.o)))
-      throwOut()
+      return once(r, (r) => {
+        grows.set(large, workedHard(LARGE / 10) || (Boolean(r) && isBulky(r.o)))
+        throwOut()
+        return spared(q, large)
+      })
     }
+    return spared(q, large)
+  }
+  function spared(q, large) {
     if (!grows.get(large)) return false
     const top = Math.max(...q.map(largest))
     if (!near.has(top)) return true
@@ -218,15 +226,17 @@ async function survey(item) {
   sameDice()
   for (const question of list) {
     if (tired()) return { skip: 'slow' }
-    if (spared(question)) {
+    let large = spared(question)
+    if (large instanceof Promise) large = await large
+    if (large) {
       lines.push('large')
       continue
     }
-    const a = answer(fn, question, watchInput)
-    if (a?.promise) return { skip: 'async' }
+    let a = answer(fn, question, watchInput)
+    if (a instanceof Promise) a = await a
     if (!a) bad++
     if (!a && bad > 24 && bad === lines.length + 1) return { skip: 'outside' }
-    lines.push(a ? a.text + ' ' + a.sort : '-')
+    lines.push(a ? a.line + ' ' + a.sort : '-')
     // A function that leaves its input alone ten times in a row is not one that changes it.
     if (a?.changed) watchInput = 'always'
     else if (watchInput === true && lines.length >= 10) watchInput = false
@@ -363,17 +373,19 @@ async function interview(p, list, at, common, numbers) {
       p.sorts.push('')
       continue
     }
-    const spare = spared(question)
-    const a = spare ? null : answer(p.fn, question, true)
+    let spare = spared(question)
+    if (spare instanceof Promise) spare = await spare
+    let a = spare ? null : answer(p.fn, question, true)
+    if (a instanceof Promise) a = await a
     if (spare || (!a && wasTired())) p.tired.add(i)
     if (!a && !spare && wasTired()) hurry(++often)
-    if (!a || a.promise) {
+    if (!a) {
       p.lines.push('-')
       p.sorts.push('')
       continue
     }
     p.n++
-    p.lines.push(a.text)
+    p.lines.push(a.line)
     p.sorts.push(a.sort)
     if (!common(i)) continue
     p.common++
@@ -565,7 +577,7 @@ async function cross(group, at) {
     const heard = new Set(list.map((x) => JSON.stringify(x.q)))
     for (const p of part) p.heard = [...p.heard, heard]
     const all = await interviews(part, list, at)
-    if (all.length > 1) quarrel(all, list, at, group.any)
+    if (all.length > 1) await quarrel(all, list, at, group.any)
     return all.filter(many)
   }
 
@@ -653,7 +665,7 @@ async function cross(group, at) {
     for (const same of sitting) {
       // If they are all written the same, then what never ran is the same as well.
       const all = same.flatMap((p) => report(p, same.length > 1, group.any))
-      say({ i: at, same: all, show: samples(same[0], askList(sig, job.max)) })
+      say({ i: at, same: all, show: await samples(same[0], askList(sig, job.max)) })
     }
   }
 }
@@ -664,7 +676,7 @@ async function compare(group, at) {
   const sig = JSON.stringify({ need: group.need, ...(group.rest && { rest: 1 }) })
   const list = [...askList(sig, 160), ...exam(group, people, job.exam)]
   const all = await interviews(people, list, at)
-  if (all.length > 1) quarrel(all, list, at)
+  if (all.length > 1) await quarrel(all, list, at)
 }
 
 // The code itself, without its own name and our marks. The bundler already removed types, comments and layout.
@@ -728,19 +740,20 @@ function cost({ q }) {
   return n
 }
 const CUT = 240
-const spell = (p, question, room = CUT, sort = false) => {
-  const a = answer(p.fn, question, true)
-  if (!a || a.promise) return null
-  const cut = (s) => (s.length > room ? s.slice(0, room) + '…' : s)
-  return {
-    ...(a.r.e ? { e: cut(a.out.slice(2)) } : { v: cut(a.out) }),
-    ...(a.changed && { now: cut(write(a.args)) }),
-    ...(calls.length && { calls: cut(write(calls.slice(0, 5))) }),
-    ...(sort && a.sort && { sort: a.sort }),
-  }
-}
+const spell = (p, question, room = CUT, sort = false) =>
+  once(answer(p.fn, question, true), (a) => {
+    if (!a) return null
+    const cut = (s) => (s.length > room ? s.slice(0, room) + '…' : s)
+    return {
+      ...(a.r.e ? { e: cut(a.out.slice(2)) } : { v: cut(a.out) }),
+      ...(a.r.later && { later: 1 }),
+      ...(a.changed && { now: cut(write(a.args)) }),
+      ...(calls.length && { calls: cut(write(calls.slice(0, 5))) }),
+      ...(sort && a.sort && { sort: a.sort }),
+    }
+  })
 // A few questions and answers that give an idea of what a function does.
-function samples(p, list) {
+async function samples(p, list) {
   const seen = new Map()
   const out = []
   sameDice()
@@ -749,7 +762,8 @@ function samples(p, list) {
     .map((x, i) => [cost(x), i, x])
     .sort((a, b) => a[0] - b[0] || a[1] - b[1])
   for (const [, , x] of easy.slice(0, 80)) {
-    const a = spell(p, x)
+    let a = spell(p, x)
+    if (a instanceof Promise) a = await a
     if (!a || (a.e && out.length) || (a.v?.length ?? 0) > 90) continue
     const key = JSON.stringify(a)
     if (seen.has(key)) continue
@@ -762,16 +776,20 @@ function samples(p, list) {
 }
 // Asked the same thing twice, does it say something else? A counter does, or dice of its own. What sets two of
 // those apart is not the question.
-const moody = (p, list) =>
-  list.some((question) => {
-    const [a, b] = [0, 1].map(() => {
+const moody = async (p, list) => {
+  for (const question of list) {
+    const said = []
+    for (let i = 0; i < 2; i++) {
       sameDice()
-      return JSON.stringify(spell(p, question))
-    })
-    return a !== b
-  })
+      const a = spell(p, question)
+      said.push(JSON.stringify(a instanceof Promise ? await a : a))
+    }
+    if (said[0] !== said[1]) return true
+  }
+  return false
+}
 // Functions that agree on most questions but not on all of them. Picks the questions that show it best.
-function quarrel(families, list, at, any) {
+async function quarrel(families, list, at, any) {
   // Who hands back a copy and who the thing itself only matters when somebody asks about just these two.
   const all = any ? families : inWords(families)
   if (all.length < 2) return
@@ -803,7 +821,7 @@ function quarrel(families, list, at, any) {
   }
   if (!splits.length || (same < of / 10 && !any)) return
   const first = splits.slice(0, 12).map((s) => s.question)
-  if (!any && reps.some((p) => moody(p, first))) return
+  if (!any) for (const p of reps) if (await moody(p, first)) return
   const show = []
   const told = new Set() // pairs already shown to differ
   while (show.length < 3 && splits.length) {
@@ -829,7 +847,7 @@ function quarrel(families, list, at, any) {
       for (let b = 0; b < a; b++) if (s.lines[a] !== s.lines[b]) told.add(a + ',' + b)
     splits.splice(splits.indexOf(s), 1)
     sameDice()
-    const says = answers(reps, s.question, any)
+    const says = await answers(reps, s.question, any)
     show.push([s.question.q, says])
   }
   blindSpots()
@@ -859,7 +877,7 @@ function trim(says) {
   return says
 }
 // What everybody says to one question. If they only differ on another computer, then that is said along with it.
-function answers(reps, question, sorts) {
+async function answers(reps, question, sorts) {
   let home
   for (const [place, note] of [
     [HOME, {}],
@@ -868,7 +886,11 @@ function answers(reps, question, sorts) {
     [AWAY, { tr: 1, win: 1 }],
   ]) {
     travel(place)
-    const says = reps.map((p) => spell(p, question, 20_000, sorts))
+    const says = []
+    for (const p of reps) {
+      const a = spell(p, question, 20_000, sorts)
+      says.push(a instanceof Promise ? await a : a)
+    }
     travel(HOME)
     if (new Set(says.map((a) => JSON.stringify(a))).size > 1)
       return trim(says.map((a) => ({ ...a, ...note })))
@@ -881,8 +903,9 @@ function answers(reps, question, sorts) {
 async function find(item) {
   const fn = await open(item)
   if (!fn) return null
-  const a = answer(fn, ready(item.q), false)
-  return a && !a.promise && !a.r.e ? { out: a.out } : null
+  let a = answer(fn, ready(item.q), false)
+  if (a instanceof Promise) a = await a
+  return a && !a.r.later && !a.r.e ? { out: a.out } : null
 }
 
 const work = { survey, cross, compare, find }[job.kind]

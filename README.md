@@ -194,9 +194,9 @@ It runs code from your repo, so it locks that code in: a process of its own that
 
 ## What it does not do yet
 
-Async functions, classes, functions inside other functions, React components, and anything that needs the network, the disk or the screen. In a typical repo it can ask about half of the functions at the top level of a file. Other languages than JavaScript and TypeScript are not there yet.
+Classes, functions inside other functions, React components, and anything that needs the network, the disk or the screen. In a typical repo it can ask about half of the functions at the top level of a file. Other languages than JavaScript and TypeScript are not there yet.
 
-[Methods of classes](https://github.com/datonefeed/repolly/issues/1) come first, then [async functions](https://github.com/datonefeed/repolly/issues/2). Do you want to build one of them?
+[Methods of classes](https://github.com/datonefeed/repolly/issues/1) come first. Do you want to build them?
 
 ## Prove it wrong
 
